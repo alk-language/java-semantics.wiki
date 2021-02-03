@@ -10,7 +10,7 @@
     *   [2.2 Preprocessing](#22-preprocessing)
     *   [2.3 Expressions](#23-expressions)
         *   [2.3.1 Data type values](#231-data-type-values)
-            *   [2.3.1a Simple data type values](#213a-simple-data-type-values)
+            *   [2.3.1a Simple data type values](#231a-simple-data-type-values)
                 *   [2.3.1a.1 Integer](#231a1-integer)
                 *   [2.3.1a.2 Float](#231a2-float)
                 *   [2.3.1a.3 Bool](#231a3-bool)
