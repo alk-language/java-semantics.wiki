@@ -58,7 +58,7 @@
             *   [2.6.1.1 Assignment](#2611-assignment)
             *   [2.6.1.2 Function Call](#2612-function-call)
             *   [2.6.1.3 Method Call](#2613-method-call)
-            *   [2.6.1.4 Increment/Decrement](#2613-increment-decrement)
+            *   [2.6.1.4 Increment/Decrement](#2614-incrementdecrement)
         *   [2.6.2 Compound instructions](#262-compound-instructions)
         *   [2.6.3 Conditional instruction - if/else](#263-conditional-instruction)
         *   [2.6.4 Repetitve instructions](#264-repetitive-instructions)
