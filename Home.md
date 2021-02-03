@@ -3,7 +3,7 @@
 <div id="toc_container">
 
 *   [1 Introduction](#1-introduction)
-    *   [1.1 Language motivation](#11-introduction)
+    *   [1.1 Language motivation](#11-language-motivation)
     *   [1.2 Configuration Principle](#12-configuration-priciple)
 *   [2 Language](#2-language)
     *   [2.1 Keywords](#21-keywords)
