@@ -1,5 +1,3 @@
-# Alk Reference Manual
-
 <div id="toc_container">
 
 *   [1 Introduction](#1-introduction)
