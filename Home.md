@@ -22,7 +22,7 @@
                 *   [2.3.1b.4 Structure](#231b4-structure)
         *   [2.3.2 Data type operators](#232-data-type-operators)
             *   [2.3.2.1 Unary](#2321-unary)
-            *   [2.3.2.2 Increment/Decrement](#2322-increment-decrement)
+            *   [2.3.2.2 Increment/Decrement](#2322-incrementdecrement)
             *   [2.3.2.3 Arithmetic](#2323-artihmetic)
             *   [2.3.2.4 Bitwise](#2324-bitwise)
             *   [2.3.2.5 Setwise](#2325-setwise)
