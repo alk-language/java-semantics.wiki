@@ -114,14 +114,14 @@ A configuration refers to a set of mappings between ids and values. Semantically
 
 <tr>
 
-<td>`var-name |-> value`</td>
+<td> var-name |-> value </td>
 
 </tr>
 
 <tr>
 
-<td>`var-name1 |-> value1  
-var-name2 |-> value2`</td>
+<td>var-name1 |-> value1  
+var-name2 |-> value2</td>
 
 </tr>
 
@@ -137,9 +137,9 @@ Alk allows the initialization of the environment through an input configuration,
 
 **Examples:**
 
-*   Configuration with only one component: `a |-> 5`
-*   Configuration with multiple components: `a |-> 5 b |-> 6.5 c |-> "abc" d |-> true e |-> [1, 2, 3] f |-> <1, 2, 3> g |-> {1, 2, 3} h |-> {x -> 1 y -> 2}`
-*   Configuration making use of the Alk interpreter for parsing complex representations: `a |-> [2 * x | x from [1..10]]`
+*   Configuration with only one component: a |-> 5
+*   Configuration with multiple components: a |-> 5 b |-> 6.5 c |-> "abc" d |-> true e |-> [1, 2, 3] f |-> <1, 2, 3> g |-> {1, 2, 3} h |-> {x -> 1 y -> 2}
+*   Configuration making use of the Alk interpreter for parsing complex representations: a |-> [2 * x | x from [1..10]]
 
 </section>
 
@@ -169,193 +169,193 @@ Below there is a table of all the keywords which can be interpreted. Alongside, 
 
 <tr>
 
-<td>`break`</td>
+<td>break</td>
 
-<td>Part of the [break statement](#break-continue)</td>
-
-</tr>
-
-<tr>
-
-<td>`choose`</td>
-
-<td>Part of the [choose statement](#choose-instruction)</td>
+<td>Part of the break statement</td>
 
 </tr>
 
 <tr>
 
-<td>`continue`</td>
+<td>choose</td>
 
-<td>Part of the [continue statement](#break-continue)</td>
-
-</tr>
-
-<tr>
-
-<td>`do`</td>
-
-<td>Part of the [do-while statement](#do-while-intruction)</td>
+<td>Part of the choose statement</td>
 
 </tr>
 
 <tr>
 
-<td>`else`</td>
+<td>continue</td>
 
-<td>Part of the [conditional statement](#conditional-instruction)</td>
-
-</tr>
-
-<tr>
-
-<td>`emptyList`</td>
-
-<td>Used to defined empty [list](#list)</td>
+<td>Part of the continue statement</td>
 
 </tr>
 
 <tr>
 
-<td>`emptySet`</td>
+<td>do</td>
 
-<td>Used to defined empty [set](#set)</td>
-
-</tr>
-
-<tr>
-
-<td>`for`</td>
-
-<td>Part of the [for statement](#for-instruction)</td>
+<td>Part of the do-while statement</td>
 
 </tr>
 
 <tr>
 
-<td>`foreach`</td>
+<td>else</td>
 
-<td>Part of the [foreach statement](#foreach-instruction)</td>
-
-</tr>
-
-<tr>
-
-<td>`from`</td>
-
-<td>Used to represent [specifications](#iterable-data-types)</td>
+<td>Part of the conditional statement</td>
 
 </tr>
 
 <tr>
 
-<td>`failure`</td>
+<td>emptyList</td>
 
-<td>Part of the [failure statement](#success-failure)</td>
-
-</tr>
-
-<tr>
-
-<td>`if`</td>
-
-<td>Part of the [conditional statement](#conditional-instruction)</td>
+<td>Used to defined empty list</td>
 
 </tr>
 
 <tr>
 
-<td>`in`</td>
+<td>emptySet</td>
 
-<td>Used as [inclusive operator](#inclusive-operator)</td>
-
-</tr>
-
-<tr>
-
-<td>`include`</td>
-
-<td>Part of the [include directive](#preprocessing)</td>
+<td>Used to defined empty set</td>
 
 </tr>
 
 <tr>
 
-<td>`modifies`</td>
+<td>for</td>
 
-<td>Used to represent [global references inside functions](#functions)</td>
-
-</tr>
-
-<tr>
-
-<td>`out`</td>
-
-<td>Used to represent [output parameters](#functions)</td>
+<td>Part of the for statement</td>
 
 </tr>
 
 <tr>
 
-<td>`repeat`</td>
+<td>foreach</td>
 
-<td>Part of the [repeat-until statement](#repeat-until)</td>
-
-</tr>
-
-<tr>
-
-<td>`return`</td>
-
-<td>Part of the [return statement](#return-call)</td>
+<td>Part of the foreach statement</td>
 
 </tr>
 
 <tr>
 
-<td>`s.t.`</td>
+<td>from</td>
 
-<td>Part of the [choose statement](#choose-instruction)</td>
-
-</tr>
-
-<tr>
-
-<td>`success`</td>
-
-<td>Part of the [success statement](#success-failure)</td>
+<td>Used to represent specifications</td>
 
 </tr>
 
 <tr>
 
-<td>`uniform`</td>
+<td>failure</td>
 
-<td>Part of the [uniform statement](#uniform-instruction)</td>
-
-</tr>
-
-<tr>
-
-<td>`until`</td>
-
-<td>Part of the [repeat-until statement](#repeat-until)</td>
+<td>Part of the failure statement</td>
 
 </tr>
 
 <tr>
 
-<td>`while`</td>
+<td>if</td>
 
-<td>Part of the [while statement](#while-instruction)</td>
+<td>Part of the conditional statement</td>
 
 </tr>
 
 <tr>
 
-<td>`xor`</td>
+<td>in</td>
 
-<td>Used as [xor operator](#bitwise-operator)</td>
+<td>Used as inclusive operator</td>
+
+</tr>
+
+<tr>
+
+<td>include</td>
+
+<td>Part of the include directive</td>
+
+</tr>
+
+<tr>
+
+<td>modifies</td>
+
+<td>Used to represent global references inside functions</td>
+
+</tr>
+
+<tr>
+
+<td>out</td>
+
+<td>Used to represent output parameters</td>
+
+</tr>
+
+<tr>
+
+<td>repeat</td>
+
+<td>Part of the repeat-until statement</td>
+
+</tr>
+
+<tr>
+
+<td>return</td>
+
+<td>Part of the return statement</td>
+
+</tr>
+
+<tr>
+
+<td>s.t.</td>
+
+<td>Part of the choose statement</td>
+
+</tr>
+
+<tr>
+
+<td>success</td>
+
+<td>Part of the success statement</td>
+
+</tr>
+
+<tr>
+
+<td>uniform</td>
+
+<td>Part of the uniform statement</td>
+
+</tr>
+
+<tr>
+
+<td>until</td>
+
+<td>Part of the repeat-until statement</td>
+
+</tr>
+
+<tr>
+
+<td>while</td>
+
+<td>Part of the while statement</td>
+
+</tr>
+
+<tr>
+
+<td>xor</td>
+
+<td>Used as xor operator</td>
 
 </tr>
 
@@ -383,7 +383,7 @@ The preprocessing is a stage before the visiting one, which handles the directiv
 
 <tr>
 
-<td>`#include "file-path"`</td>
+<td>#include "file-path"</td>
 
 </tr>
 
@@ -403,7 +403,7 @@ The file path should point to a file which should be included in this current co
 
 <th>Initial file</th>
 
-<th>Secondary file (`side.alk`)</th>
+<th>Secondary file (side.alk)</th>
 
 <th>Final configuration</th>
 
@@ -411,39 +411,39 @@ The file path should point to a file which should be included in this current co
 
 <tr>
 
-<td>`#include "side.alk"  
-b = a + 2;`</td>
+<td>#include "side.alk"  
+b = a + 2;</td>
 
-<td>`a = 5;`</td>
+<td>a = 5;</td>
 
-<td>`a |-> 5  
-b |-> 7`</td>
+<td>a |-> 5  
+b |-> 7</td>
 
 </tr>
 
 <tr>
 
-<td>`a = 9;  
+<td>a = 9;  
 #include "side.alk"  
-b = a + 2;`</td>
+b = a + 2;</td>
 
-<td>`a++;`</td>
+<td>a++;</td>
 
-<td>`a |-> 10  
-b |-> 12`</td>
+<td>a |-> 10  
+b |-> 12</td>
 
 </tr>
 
 <tr>
 
-<td>`a = 9;  
+<td>a = 9;  
 b = a + 2;  
-#include "side.alk"`</td>
+#include "side.alk"</td>
 
-<td>`a++;`</td>
+<td>a++;</td>
 
-<td>`a |-> 10  
-b |-> 11`</td>
+<td>a |-> 10  
+b |-> 11</td>
 
 </tr>
 
@@ -470,14 +470,14 @@ b |-> 11`</td>
 ##### 2.3.1a.1 Integer
 
 The integer data type is a numeric type which allows storing data in form of integer numbers. There is no fixed bound for the dimension of one integer, as it is backed by an unlimited data structure designed for numeric usage. The complexity of the operations is dependent upon the size of the integer, thus not all computations should be considered to be working in constant time.  
-To represent an integer, one should just simply write it in the decimal base, as this is the only way Alk can interpret it. For negative integers, the [unary operator](#unary-operator) `-` should be used in the representation.  
+To represent an integer, one should just simply write it in the decimal base, as this is the only way Alk can interpret it. For negative integers, the [unary operator](#unary-operator) - should be used in the representation.  
 
 **Examples:**
 
-*   Integer: `123456789`
-*   Integer with a large number of digits: `1234567891011121314151617181920`
-*   Integer with minus sign: `-123`
-*   Zero integer: `0`
+*   Integer: 123456789
+*   Integer with a large number of digits: 1234567891011121314151617181920
+*   Integer with minus sign: -123
+*   Zero integer: 0
 
 </section>
 
@@ -486,16 +486,16 @@ To represent an integer, one should just simply write it in the decimal base, as
 ##### 2.3.1a.2 Float
 
 The float data type is a numeric type which allows storing data in form of numbers with floating point. There is no fixed bound for the dimension of the integer part, while the fractional part is limited by a _precision_ constant. By default, the precision is set to 10 decimals after the floating point and rounded after a _HALF_EVEN_ strategy. However this can be changed at the command line using the [precision option](#option-p). The complexity of the operations is dependent upon the size of the float, thus not all computations should be considered to be working in constant time.  
-To represent a float, one should write it in the decimal base using a floating point which separates the integer part from the fractional part. These two parts should not be empty. The fractional part shouldn't necessarily respect the precision, it will be automatically trimmed. For negative floats, the [unary operator](#unary-operator) `-` should be used in the representation.  
+To represent a float, one should write it in the decimal base using a floating point which separates the integer part from the fractional part. These two parts should not be empty. The fractional part shouldn't necessarily respect the precision, it will be automatically trimmed. For negative floats, the [unary operator](#unary-operator) - should be used in the representation.  
 
 **Examples:**
 
-*   Float: `1234.098765`
-*   Float with a large number of digits and decimals: `123456789.201918171615141312111`
-*   Float with minus sign: `-123.456`
-*   Float with 0 integer part: `0.123`
-*   Float with 0 fractional part: `123.0`
-*   Zero float: `0.0`
+*   Float: 1234.098765
+*   Float with a large number of digits and decimals: 123456789.201918171615141312111
+*   Float with minus sign: -123.456
+*   Float with 0 integer part: 0.123
+*   Float with 0 fractional part: 123.0
+*   Zero float: 0.0
 
 </section>
 
@@ -503,13 +503,13 @@ To represent a float, one should write it in the decimal base using a floating p
 
 ##### 2.3.1a.3 Bool
 
-The bool data type is a logical type which allows storing data in form of logical primitives. Therefore, a bool can have one out of the two possible values: `true` or `false`. The complexity of the operations with such types should be considered constant.  
-To represent a bool, one should write it using the `true` or `false` keywords.  
+The bool data type is a logical type which allows storing data in form of logical primitives. Therefore, a bool can have one out of the two possible values: true or false. The complexity of the operations with such types should be considered constant.  
+To represent a bool, one should write it using the true or false keywords.  
 
 **Examples:**
 
-*   True bool: `true`
-*   False bool: `false`
+*   True bool: true
+*   False bool: false
 
 </section>
 
@@ -522,10 +522,10 @@ To represent a string, one should enclose a character sequence in double quotes.
 
 **Examples:**
 
-*   String: `"abcxyz"`
-*   String also containing non-alphanumerical characters: `"a1%x]\0 and &p./?"`
-*   String of size 1 (representation of a single character): `"a"`
-*   Empty string: `""`
+*   String: "abcxyz"
+*   String also containing non-alphanumerical characters: "a1%x]\0 and &p./?"
+*   String of size 1 (representation of a single character): "a"
+*   Empty string: ""
 
 </section>
 
@@ -545,11 +545,11 @@ To represent an array, one should choose out of the four possible ways to define
 
 **Examples:**
 
-*   [Expression based representation](#expression-representation): `[1, "abc", true, 0.5, [1..5], < "a", "b" >, {0.5, 0.6}, {x -> 2 y -> 3}]`
-*   [Interval based representation](#interval-representation): `[1..5]`
-*   [Filter specification](#filter-representation): `[x from [1..5] | x % 2 == 1]`
-*   [Map specification](#map-representation): `[2 * x | x from [1..5]]`
-*   Empty array: `[]`
+*   [Expression based representation](#expression-representation): [1, "abc", true, 0.5, [1..5], < "a", "b" >, {0.5, 0.6}, {x -> 2 y -> 3}]
+*   [Interval based representation](#interval-representation): [1..5]
+*   [Filter specification](#filter-representation): [x from [1..5] | x % 2 == 1]
+*   [Map specification](#map-representation): [2 * x | x from [1..5]]
+*   Empty array: []
 
 </section>
 
@@ -559,16 +559,16 @@ To represent an array, one should choose out of the four possible ways to define
 
 A list is a heterogeneous compound data type which can store multiple values in a sequential way with discontinuous allocation. The list is limited in size by a _MAX_SIZE_ constant which is initially set to one billion. This can be however altered by the [size option](#option-z) providing another maximum.  
 The types of values contained in one list can be both simple or compound. Also, it doesn't have a limit in the nesting depth, so one can enclose a unlimited number of values inside the list. The complexities are either linear or constant, depending on the operations.  
-To represent a list, one should choose out of the four possible ways to define an iterable data type. The canonical representation is the expression based one, as is the most comprehensive. In order to represent the empty list, use the `emptyList` keyword, or the simple _open/close_ syntax.  
+To represent a list, one should choose out of the four possible ways to define an iterable data type. The canonical representation is the expression based one, as is the most comprehensive. In order to represent the empty list, use the emptyList keyword, or the simple _open/close_ syntax.  
 
 **Examples:**
 
-*   [Expression based representation](#expression-representation): `< 1, "abc", true, 0.5, [1..5], < "a", "b" >, {0.5, 0.6}, {x -> 2 y -> 3} >`
-*   [Interval based representation](#interval-representation): `< 1..5 >`
-*   [Filter specification](#filter-representation): `< x from [1..5] | x % 2 == 1 >`
-*   [Map specification](#map-representation): `< 2 * x | x from [1..5] >`
-*   Empty list: `emptyList`
-*   Empty list with _open/close_ syntax: `< >`
+*   [Expression based representation](#expression-representation): < 1, "abc", true, 0.5, [1..5], < "a", "b" >, {0.5, 0.6}, {x -> 2 y -> 3} >
+*   [Interval based representation](#interval-representation): < 1..5 >
+*   [Filter specification](#filter-representation): < x from [1..5] | x % 2 == 1 >
+*   [Map specification](#map-representation): < 2 * x | x from [1..5] >
+*   Empty list: emptyList
+*   Empty list with _open/close_ syntax: < >
 
 </section>
 
@@ -578,16 +578,16 @@ To represent a list, one should choose out of the four possible ways to define a
 
 A set is a heterogeneous compound data type which can store multiple unique values in a non-sequential way with discontinuous allocation. The set is limited in size by a _MAX_SIZE_ constant which is initially set to one billion. This can be however altered by the [size option](#option-z) providing another maximum.  
 The types of values contained in one set can be both simple or compound. Also, it doesn't have a limit in the nesting depth, so one can enclose a unlimited number of values inside the set. The complexities are either linear or constant, depending on the operations.  
-To represent a set, one should choose out of the four possible ways to define an iterable data type. The canonical representation is the expression based one, as is the most comprehensive. In order to represent the empty set, use the `emptySet` keyword, or the simple _open/close_ syntax.  
+To represent a set, one should choose out of the four possible ways to define an iterable data type. The canonical representation is the expression based one, as is the most comprehensive. In order to represent the empty set, use the emptySet keyword, or the simple _open/close_ syntax.  
 
 **Examples:**
 
-*   [Expression based representation](#expression-representation): `{1, "abc", true, 0.5, [1..5], < "a", "b" >, {0.5, 0.6}, {x -> 2 y -> 3}}`
-*   [Interval based representation](#interval-representation): `{1..5}`
-*   [Filter specification](#filter-representation): `{x from [1..5] | x % 2 == 1}`
-*   [Map specification](#map-representation): `{2 * x | x from [1..5]}`
-*   Empty set: `emptySet`
-*   Empty set with _open/close_ syntax: `{}`
+*   [Expression based representation](#expression-representation): {1, "abc", true, 0.5, [1..5], < "a", "b" >, {0.5, 0.6}, {x -> 2 y -> 3}}
+*   [Interval based representation](#interval-representation): {1..5}
+*   [Filter specification](#filter-representation): {x from [1..5] | x % 2 == 1}
+*   [Map specification](#map-representation): {2 * x | x from [1..5]}
+*   Empty set: emptySet
+*   Empty set with _open/close_ syntax: {}
 
 </section>
 
@@ -597,12 +597,12 @@ To represent a set, one should choose out of the four possible ways to define an
 
 A structure is a heterogeneous compound data type which can store multiple values based on a unique identifier. The structure is limited in size by a _MAX_SIZE_ constant which is initially set to one billion. This can be however altered by the [size option](#option-z) providing another maximum. The structure is [dynamically allocated](#dynamic-allocation), so there is no need to initialize the structure beforehand.  
 The types of values contained in one structure can be both simple or compound. Also, it doesn't have a limit in the nesting depth, so one can enclose a unlimited number of values inside the structure.  
-To represent a structure, one should enclose in curly braces a sequence of space separated _pair components_ which are of form `key -> value`. An empty structure can't be defined, so it should contain at least one component.  
+To represent a structure, one should enclose in curly braces a sequence of space separated _pair components_ which are of form key -> value. An empty structure can't be defined, so it should contain at least one component.  
 
 **Examples:**
 
-*   Simple structure with two components: `{x -> 2 y -> 5}`
-*   Complex structure: `{a -> 0.5 b -> [1, 2, 3, 4, 5] c -> < "a", "b" > d -> {0.5, 0.6} e -> {x -> 2 y -> 3} x -> 1 y -> "abc" z -> true}`
+*   Simple structure with two components: {x -> 2 y -> 5}
+*   Complex structure: {a -> 0.5 b -> [1, 2, 3, 4, 5] c -> < "a", "b" > d -> {0.5, 0.6} e -> {x -> 2 y -> 3} x -> 1 y -> "abc" z -> true}
 
 </section>
 
@@ -615,8 +615,8 @@ To represent a structure, one should enclose in curly braces a sequence of space
 ### 2.3.2 Data type operators
 
 The majority of the operators are C-like. However there are new sets of operators meant to simplify the operations between certain data types (setwise operators, inclusive operators). In this section, each operator will be explained in terms of behavior, data types and the result of the evaluation. Below it is a table meant to illustrate the priority of operators inside an expression.  
-In the table, if the number in the priority column is lower, then the operator will be executed quicker. For example, the conditional operator will be evaluated at the end. The ones which share the same priority, are executed in the order they appear in the expression. In order to suppress this order of evaluation, one can use the round parenthesis (for example: `(2 + 3) * 4` will result in `20`).  
-To eliminate the confusion, in case of multiple `++` or `--` signs, they are parsed from left to right, which means that in an expression like `2+++3`, the evaluation will consider that there is a postfix operator and a plus sign: `(2++) + 3`. In case of `+++2`, there is a prefix operator and a unary plus sign: `++(+2)`.
+In the table, if the number in the priority column is lower, then the operator will be executed quicker. For example, the conditional operator will be evaluated at the end. The ones which share the same priority, are executed in the order they appear in the expression. In order to suppress this order of evaluation, one can use the round parenthesis (for example: (2 + 3) * 4 will result in 20).  
+To eliminate the confusion, in case of multiple ++ or -- signs, they are parsed from left to right, which means that in an expression like 2+++3, the evaluation will consider that there is a postfix operator and a plus sign: (2++) + 3. In case of +++2, there is a prefix operator and a unary plus sign: ++(+2).
 
 <table border="1">
 
@@ -638,7 +638,7 @@ To eliminate the confusion, in case of multiple `++` or `--` signs, they are par
 
 <td>Unary</td>
 
-<td>`[], .`</td>
+<td>[], .</td>
 
 </tr>
 
@@ -648,7 +648,7 @@ To eliminate the confusion, in case of multiple `++` or `--` signs, they are par
 
 <td>Increment / Decrement</td>
 
-<td>`++ (post), -- (post)`</td>
+<td>++ (post), -- (post)</td>
 
 </tr>
 
@@ -658,7 +658,7 @@ To eliminate the confusion, in case of multiple `++` or `--` signs, they are par
 
 <td>Unary</td>
 
-<td>`+ (unary), - (unary), !`</td>
+<td>+ (unary), - (unary), !</td>
 
 </tr>
 
@@ -668,7 +668,7 @@ To eliminate the confusion, in case of multiple `++` or `--` signs, they are par
 
 <td>Increment / Decrement</td>
 
-<td>`++ (pre), -- (pre)`</td>
+<td>++ (pre), -- (pre)</td>
 
 </tr>
 
@@ -678,7 +678,7 @@ To eliminate the confusion, in case of multiple `++` or `--` signs, they are par
 
 <td>Arithmetic</td>
 
-<td>`*, /, %`</td>
+<td>*, /, %</td>
 
 </tr>
 
@@ -688,7 +688,7 @@ To eliminate the confusion, in case of multiple `++` or `--` signs, they are par
 
 <td>Arithmetic</td>
 
-<td>`+, -`</td>
+<td>+, -</td>
 
 </tr>
 
@@ -698,7 +698,7 @@ To eliminate the confusion, in case of multiple `++` or `--` signs, they are par
 
 <td>Bitwise</td>
 
-<td>`<<, >>`</td>
+<td><<, >></td>
 
 </tr>
 
@@ -708,7 +708,7 @@ To eliminate the confusion, in case of multiple `++` or `--` signs, they are par
 
 <td>Bitwise</td>
 
-<td>`&`</td>
+<td>&</td>
 
 </tr>
 
@@ -718,7 +718,7 @@ To eliminate the confusion, in case of multiple `++` or `--` signs, they are par
 
 <td>Bitwise</td>
 
-<td>`|, xor`</td>
+<td>|, xor</td>
 
 </tr>
 
@@ -728,7 +728,7 @@ To eliminate the confusion, in case of multiple `++` or `--` signs, they are par
 
 <td>Setwise</td>
 
-<td>`U, ^, \`</td>
+<td>U, ^, \</td>
 
 </tr>
 
@@ -738,7 +738,7 @@ To eliminate the confusion, in case of multiple `++` or `--` signs, they are par
 
 <td>Relational</td>
 
-<td>`<, >, <=, >=`</td>
+<td><, >, <=, >=</td>
 
 </tr>
 
@@ -748,7 +748,7 @@ To eliminate the confusion, in case of multiple `++` or `--` signs, they are par
 
 <td>Relational</td>
 
-<td>`==, !=`</td>
+<td>==, !=</td>
 
 </tr>
 
@@ -758,7 +758,7 @@ To eliminate the confusion, in case of multiple `++` or `--` signs, they are par
 
 <td>Inclusive</td>
 
-<td>`in`</td>
+<td>in</td>
 
 </tr>
 
@@ -768,7 +768,7 @@ To eliminate the confusion, in case of multiple `++` or `--` signs, they are par
 
 <td>Logical</td>
 
-<td>`&&`</td>
+<td>&&</td>
 
 </tr>
 
@@ -778,7 +778,7 @@ To eliminate the confusion, in case of multiple `++` or `--` signs, they are par
 
 <td>Logical</td>
 
-<td>`||`</td>
+<td>||</td>
 
 </tr>
 
@@ -788,7 +788,7 @@ To eliminate the confusion, in case of multiple `++` or `--` signs, they are par
 
 <td>Conditional</td>
 
-<td>`?:`</td>
+<td>?:</td>
 
 </tr>
 
@@ -800,7 +800,7 @@ To eliminate the confusion, in case of multiple `++` or `--` signs, they are par
 
 #### 2.3.2.1 Unary
 
-Some unary operators are used in order to suggest the mathematical representations of positive and negative numeric values. Other operators are used for data access (over arrays or structures). The complexity of these operations is constant. The table below explains the behavior of the unary operators when the values _a_ and _x_ are used. Note that in the example below we consider _id_ as a literal identifier.
+Some unary operators are used in order to suggest the mathematical representations of positive and negative numeric values. Other operators are used for data access (over arrays or structures). The complexity of these operations is constant. The table below explains the behavior of the unary operators when the values a and _x_ are used. Note that in the example below we consider _id_ as a literal identifier.
 
 <table border="1">
 
@@ -820,9 +820,9 @@ Some unary operators are used in order to suggest the mathematical representatio
 
 <td>Positive</td>
 
-<td>`+a`</td>
+<td>+a</td>
 
-<td>Keeps the sign of _a_</td>
+<td>Keeps the sign of a</td>
 
 </tr>
 
@@ -830,9 +830,9 @@ Some unary operators are used in order to suggest the mathematical representatio
 
 <td>Negative</td>
 
-<td>`-a`</td>
+<td>-a</td>
 
-<td>Changes the sign of _a_</td>
+<td>Changes the sign of a</td>
 
 </tr>
 
@@ -840,9 +840,9 @@ Some unary operators are used in order to suggest the mathematical representatio
 
 <td>Not</td>
 
-<td>`!a`</td>
+<td>!a</td>
 
-<td>Changes the truth value of the bool value _a_</td>
+<td>Changes the truth value of the bool value a</td>
 
 </tr>
 
@@ -850,9 +850,9 @@ Some unary operators are used in order to suggest the mathematical representatio
 
 <td>Bracket</td>
 
-<td>`a[x]`</td>
+<td>a[x]</td>
 
-<td>Access the xth element of _a_</td>
+<td>Access the xth element of a</td>
 
 </tr>
 
@@ -860,9 +860,9 @@ Some unary operators are used in order to suggest the mathematical representatio
 
 <td>Dot</td>
 
-<td>`a.id`</td>
+<td>a.id</td>
 
-<td>Access the element stored under the _id_ identifier inside _a_</td>
+<td>Access the element stored under the id identifier inside a</td>
 
 </tr>
 
@@ -1002,9 +1002,9 @@ Depending on the operator used and the types of the operands, there can be sever
 
 <td>Integer</td>
 
-<td>`+(-2) is -2`</td>
+<td>+(-2) is -2</td>
 
-<td>`-(-2) is 2`</td>
+<td>-(-2) is 2</td>
 
 <td></td>
 
@@ -1018,9 +1018,9 @@ Depending on the operator used and the types of the operands, there can be sever
 
 <td>Float</td>
 
-<td>`-(+2.2) is -2.2`</td>
+<td>-(+2.2) is -2.2</td>
 
-<td>`+(+2.2) is 2.2`</td>
+<td>+(+2.2) is 2.2</td>
 
 <td></td>
 
@@ -1038,7 +1038,7 @@ Depending on the operator used and the types of the operands, there can be sever
 
 <td></td>
 
-<td>`!true is false`</td>
+<td>!true is false</td>
 
 <td></td>
 
@@ -1056,7 +1056,7 @@ Depending on the operator used and the types of the operands, there can be sever
 
 <td></td>
 
-<td>`[1, 2, 3][2] is 3`</td>
+<td>[1, 2, 3][2] is 3</td>
 
 <td></td>
 
@@ -1074,7 +1074,7 @@ Depending on the operator used and the types of the operands, there can be sever
 
 <td></td>
 
-<td>`{x -> 2 y -> 3}.x is 2`</td>
+<td>{x -> 2 y -> 3}.x is 2</td>
 
 </tr>
 
@@ -1088,7 +1088,7 @@ Depending on the operator used and the types of the operands, there can be sever
 
 #### 2.3.2.2 Increment/Decrement
 
-There are four types of operators to easily increment or decrement a numeric value. The complexity of these operators is constant. The table below explains the behavior of the operators when a numeric value _a_ is used.
+There are four types of operators to easily increment or decrement a numeric value. The complexity of these operators is constant. The table below explains the behavior of the operators when a numeric value a is used.
 
 <table border="1">
 
@@ -1108,9 +1108,9 @@ There are four types of operators to easily increment or decrement a numeric val
 
 <td>Postfix increment</td>
 
-<td>`a++`</td>
+<td>a++</td>
 
-<td>Increases the value of _a_ by 1, but the old value is used in the current expression</td>
+<td>Increases the value of a by 1, but the old value is used in the current expression</td>
 
 </tr>
 
@@ -1118,9 +1118,9 @@ There are four types of operators to easily increment or decrement a numeric val
 
 <td>Postfix decrement</td>
 
-<td>`a--`</td>
+<td>a--</td>
 
-<td>Decreseas the value of _a_ by 1, but the old value is used in the current expression</td>
+<td>Decreseas the value of a by 1, but the old value is used in the current expression</td>
 
 </tr>
 
@@ -1128,9 +1128,9 @@ There are four types of operators to easily increment or decrement a numeric val
 
 <td>Prefix increment</td>
 
-<td>`++a`</td>
+<td>++a</td>
 
-<td>Increases the value of _a_ by 1 and the new value is used in the current expression</td>
+<td>Increases the value of a by 1 and the new value is used in the current expression</td>
 
 </tr>
 
@@ -1138,9 +1138,9 @@ There are four types of operators to easily increment or decrement a numeric val
 
 <td>Prefix decrement</td>
 
-<td>`--a`</td>
+<td>--a</td>
 
-<td>Decreases the value of _a_ by 1 and the new value is used in the current expression</td>
+<td>Decreases the value of a by 1 and the new value is used in the current expression</td>
 
 </tr>
 
@@ -1178,13 +1178,13 @@ Note that only numeric values are valid for this kind of operations. Also, the r
 
 <td>Integer</td>
 
-<td>`3++ is 3`</td>
+<td>3++ is 3</td>
 
-<td>`3-- is 3`</td>
+<td>3-- is 3</td>
 
-<td>`++3 is 4`</td>
+<td>++3 is 4</td>
 
-<td>`--3 is 2`</td>
+<td>--3 is 2</td>
 
 </tr>
 
@@ -1192,13 +1192,13 @@ Note that only numeric values are valid for this kind of operations. Also, the r
 
 <td>Float</td>
 
-<td>`3.2++ is 3.2`</td>
+<td>3.2++ is 3.2</td>
 
-<td>`3.2-- is 3.2`</td>
+<td>3.2-- is 3.2</td>
 
-<td>`++3.2 is 4.2`</td>
+<td>++3.2 is 4.2</td>
 
-<td>`--3.2 is 2.2`</td>
+<td>--3.2 is 2.2</td>
 
 </tr>
 
@@ -1212,8 +1212,8 @@ Note that only numeric values are valid for this kind of operations. Also, the r
 
 #### 2.3.2.3 Arithmetic
 
-There are two subcategories of arithmetic operators: additive (+, -) and multiplicative (*, /, %). The complexity of those operators are theoretically constant. However, the size of the numbers can matter, so the real complexity is in fact `O(N + M)` for additive operators, and `O(N * M)` for the multiplicative operators, where `N` and `M` are the number of digits in the operands.  
-The table below explains the behavior of the operators when two numeric values _a_ and _b_ are used.
+There are two subcategories of arithmetic operators: additive (+, -) and multiplicative (*, /, %). The complexity of those operators are theoretically constant. However, the size of the numbers can matter, so the real complexity is in fact O(N + M) for additive operators, and O(N * M) for the multiplicative operators, where N and M are the number of digits in the operands.  
+The table below explains the behavior of the operators when two numeric values a and b are used.
 
 <table border="1">
 
@@ -1233,9 +1233,9 @@ The table below explains the behavior of the operators when two numeric values _
 
 <td>Addition</td>
 
-<td>`a + b`</td>
+<td>a + b</td>
 
-<td>Computes the sum of _a_ and _b_</td>
+<td>Computes the sum of a and b</td>
 
 </tr>
 
@@ -1243,9 +1243,9 @@ The table below explains the behavior of the operators when two numeric values _
 
 <td>Subtraction</td>
 
-<td>`a - b`</td>
+<td>a - b</td>
 
-<td>Computes the difference between _a_ and _b_</td>
+<td>Computes the difference between a and b</td>
 
 </tr>
 
@@ -1253,9 +1253,9 @@ The table below explains the behavior of the operators when two numeric values _
 
 <td>Multiplication</td>
 
-<td>`a * b`</td>
+<td>a * b</td>
 
-<td>Computes the product of _a_ and _b_</td>
+<td>Computes the product of a and b</td>
 
 </tr>
 
@@ -1263,9 +1263,9 @@ The table below explains the behavior of the operators when two numeric values _
 
 <td>Division</td>
 
-<td>`a / b`</td>
+<td>a / b</td>
 
-<td>Computes the division's result of _a_ and _b_</td>
+<td>Computes the division's result of a and b</td>
 
 </tr>
 
@@ -1273,9 +1273,9 @@ The table below explains the behavior of the operators when two numeric values _
 
 <td>Mod operator</td>
 
-<td>`a % b`</td>
+<td>a % b</td>
 
-<td>Computes the remainder left over when _a_ is divided by _b_</td>
+<td>Computes the remainder left over when a is divided by b</td>
 
 </tr>
 
@@ -1283,7 +1283,7 @@ The table below explains the behavior of the operators when two numeric values _
 
 </table>
 
-The string data type also has an implementation for the addition operator. The complexity of such operation is `O(N) + O(M)`, where `N` and `M` are the lengths of the string operands. The table below explains the behavior of the additive operator when two strings _a_ and _b_ are used.
+The string data type also has an implementation for the addition operator. The complexity of such operation is O(N) + O(M), where N and M are the lengths of the string operands. The table below explains the behavior of the additive operator when two strings a and b are used.
 
 <table border="1">
 
@@ -1303,9 +1303,9 @@ The string data type also has an implementation for the addition operator. The c
 
 <td>Concatenation</td>
 
-<td>`a + b`</td>
+<td>a + b</td>
 
-<td>Computes a string representing the concatenation of _a_ and _b_</td>
+<td>Computes a string representing the concatenation of a and b</td>
 
 </tr>
 
@@ -1313,7 +1313,7 @@ The string data type also has an implementation for the addition operator. The c
 
 </table>
 
-The results of these first operators are numeric, but the exact resulted data type is sometimes dependent upon the operands. It means that it is relevant what data types _a_ and _b_ have: either integer or float. The table below illustrates of what data type the result is depending on the operator and operands. To be noted than an error is thrown when the mod operator works with a float operand.
+The results of these first operators are numeric, but the exact resulted data type is sometimes dependent upon the operands. It means that it is relevant what data types a and b have: either integer or float. The table below illustrates of what data type the result is depending on the operator and operands. To be noted than an error is thrown when the mod operator works with a float operand.
 
 <table border="1">
 
@@ -1413,15 +1413,15 @@ The results of these first operators are numeric, but the exact resulted data ty
 
 <td>Integer</td>
 
-<td>`3 + 2 is 5`</td>
+<td>3 + 2 is 5</td>
 
-<td>`3 - 2 is 1`</td>
+<td>3 - 2 is 1</td>
 
-<td>`3 * 2 is 6`</td>
+<td>3 * 2 is 6</td>
 
-<td>`3 / 2 is 1`</td>
+<td>3 / 2 is 1</td>
 
-<td>`3 % 2 is 1`</td>
+<td>3 % 2 is 1</td>
 
 </tr>
 
@@ -1431,13 +1431,13 @@ The results of these first operators are numeric, but the exact resulted data ty
 
 <td>Float</td>
 
-<td>`3 + 2.2 is 5.2`</td>
+<td>3 + 2.2 is 5.2</td>
 
-<td>`3 - 2.2 is 0.8`</td>
+<td>3 - 2.2 is 0.8</td>
 
-<td>`3 * 2.2 is 6.6`</td>
+<td>3 * 2.2 is 6.6</td>
 
-<td>`3 / 2.2 is 1.3636363636`</td>
+<td>3 / 2.2 is 1.3636363636</td>
 
 <td></td>
 
@@ -1449,13 +1449,13 @@ The results of these first operators are numeric, but the exact resulted data ty
 
 <td>Integer</td>
 
-<td>`3.2 + 2 is 5.2`</td>
+<td>3.2 + 2 is 5.2</td>
 
-<td>`3.2 - 2 is 1.2`</td>
+<td>3.2 - 2 is 1.2</td>
 
-<td>`3.2 * 2 is 6.4`</td>
+<td>3.2 * 2 is 6.4</td>
 
-<td>`3.2 / 2 is 1.6`</td>
+<td>3.2 / 2 is 1.6</td>
 
 <td></td>
 
@@ -1467,13 +1467,13 @@ The results of these first operators are numeric, but the exact resulted data ty
 
 <td>Float</td>
 
-<td>`3.2 + 2.2 is 5.4`</td>
+<td>3.2 + 2.2 is 5.4</td>
 
-<td>`3.2 - 2.2 is 1.0`</td>
+<td>3.2 - 2.2 is 1.0</td>
 
-<td>`3.2 * 2.2 is 7.04`</td>
+<td>3.2 * 2.2 is 7.04</td>
 
-<td>`3.2 / 2.2 is 1.4545454545`</td>
+<td>3.2 / 2.2 is 1.4545454545</td>
 
 <td></td>
 
@@ -1485,7 +1485,7 @@ The results of these first operators are numeric, but the exact resulted data ty
 
 <td>String</td>
 
-<td>`"abc" + "xyz" is "abcxyz"`</td>
+<td>"abc" + "xyz" is "abcxyz"</td>
 
 <td></td>
 
@@ -1507,7 +1507,7 @@ The results of these first operators are numeric, but the exact resulted data ty
 
 #### 2.3.2.4 Bitwise
 
-There are five types of operators which work on the bits of integer values. The complexity of these operators is theoretically constant. However, it can be severely influenced by the size of the numbers used. Therefore we can assume that the real complexity is in fact `max(log(N), log(M))`, where `N` and `M` are the operands. The table below explains the behavior of the operators when the integer values _a_ and _b_ are used.
+There are five types of operators which work on the bits of integer values. The complexity of these operators is theoretically constant. However, it can be severely influenced by the size of the numbers used. Therefore we can assume that the real complexity is in fact max(log(N), log(M)), where N and M are the operands. The table below explains the behavior of the operators when the integer values a and b are used.
 
 <table border="1">
 
@@ -1527,9 +1527,9 @@ There are five types of operators which work on the bits of integer values. The 
 
 <td>Bitwise and</td>
 
-<td>`a & b`</td>
+<td>a & b</td>
 
-<td>Computes the result of a bitwise and operation between _a_ and _b_</td>
+<td>Computes the result of a bitwise and operation between a and b</td>
 
 </tr>
 
@@ -1537,9 +1537,9 @@ There are five types of operators which work on the bits of integer values. The 
 
 <td>Bitwise or</td>
 
-<td>`a | b`</td>
+<td>a | b</td>
 
-<td>Computes the result of a bitwise or operation between _a_ and _b_</td>
+<td>Computes the result of a bitwise or operation between a and b</td>
 
 </tr>
 
@@ -1547,9 +1547,9 @@ There are five types of operators which work on the bits of integer values. The 
 
 <td>Bitwise xor</td>
 
-<td>`a xor b`</td>
+<td>a xor b</td>
 
-<td>Computes the result of an bitwise xor operation between _a_ and _b_</td>
+<td>Computes the result of an bitwise xor operation between a and b</td>
 
 </tr>
 
@@ -1557,9 +1557,9 @@ There are five types of operators which work on the bits of integer values. The 
 
 <td>Left shift</td>
 
-<td>`a << b`</td>
+<td>a << b</td>
 
-<td>Computes the result after a bit shift of _a_ with _b_ bits to the left</td>
+<td>Computes the result after a bit shift of a with b bits to the left</td>
 
 </tr>
 
@@ -1567,9 +1567,9 @@ There are five types of operators which work on the bits of integer values. The 
 
 <td>Right shift</td>
 
-<td>`a >> b`</td>
+<td>a >> b</td>
 
-<td>Computes the result after a bit shift of _a_ with _b_ bits to the right</td>
+<td>Computes the result after a bit shift of a with b bits to the right</td>
 
 </tr>
 
@@ -1608,15 +1608,15 @@ Note that only integer operands are valid for this kind of operations. Also, the
 
 <td>Integer</td>
 
-<td>`12 & 10 is 8`</td>
+<td>12 & 10 is 8</td>
 
-<td>`12 | 10 is 14`</td>
+<td>12 | 10 is 14</td>
 
-<td>`12 xor 10 is 6`</td>
+<td>12 xor 10 is 6</td>
 
-<td>`12 << 10 is 12288`</td>
+<td>12 << 10 is 12288</td>
 
-<td>`12 >> 2 is 3`</td>
+<td>12 >> 2 is 3</td>
 
 </tr>
 
@@ -1630,7 +1630,7 @@ Note that only integer operands are valid for this kind of operations. Also, the
 
 #### 2.3.2.5 Setwise
 
-There are three types of operators which work exclusively on sets and represent the mathematical set operators. The complexity of these operators is linear, so we can consider the complexity class `O(max(|A|, |B|))`, where `A` and `B` are the set operands. The table below explains the behavior of the operators when the set values _a_ and _b_ are used.
+There are three types of operators which work exclusively on sets and represent the mathematical set operators. The complexity of these operators is linear, so we can consider the complexity class O(max(|A|, |B|)), where A and B are the set operands. The table below explains the behavior of the operators when the set values a and b are used.
 
 <table border="1">
 
@@ -1650,9 +1650,9 @@ There are three types of operators which work exclusively on sets and represent 
 
 <td>Union</td>
 
-<td>`a U b`</td>
+<td>a U b</td>
 
-<td>Computes the union of the represented sets by _a_ and _b_</td>
+<td>Computes the union of the represented sets by a and b</td>
 
 </tr>
 
@@ -1660,9 +1660,9 @@ There are three types of operators which work exclusively on sets and represent 
 
 <td>Intersection</td>
 
-<td>`a ^ b`</td>
+<td>a ^ b</td>
 
-<td>Computes the intersection of the represented sets by _a_ and _b_</td>
+<td>Computes the intersection of the represented sets by a and b</td>
 
 </tr>
 
@@ -1670,9 +1670,9 @@ There are three types of operators which work exclusively on sets and represent 
 
 <td>Difference</td>
 
-<td>`a \ b`</td>
+<td>a \ b</td>
 
-<td>Computes the difference of the represented sets by _a_ and _b_</td>
+<td>Computes the difference of the represented sets by a and b</td>
 
 </tr>
 
@@ -1707,11 +1707,11 @@ Note that the result of these operators is always a set and the operands should 
 
 <td>Set</td>
 
-<td>`{1, 2, 3} U {2, 3, 4} is {1, 2, 3, 4}`</td>
+<td>{1, 2, 3} U {2, 3, 4} is {1, 2, 3, 4}</td>
 
-<td>`{1, 2, 3} ^ {2, 3, 4} is {2, 3}`</td>
+<td>{1, 2, 3} ^ {2, 3, 4} is {2, 3}</td>
 
-<td>`{1, 2, 3} \ {2, 3, 4} is {1}`</td>
+<td>{1, 2, 3} \ {2, 3, 4} is {1}</td>
 
 </tr>
 
@@ -1726,7 +1726,7 @@ Note that the result of these operators is always a set and the operands should 
 #### 2.3.2.6 Relational
 
 There are two subcategories of relational operators: equality (==, !=) and comparing (<, <=, >=, >).  
-There are six types of operators which work on multiple type of values in order to evaluate relational expressions. The complexity of these operators is linear over the size of the operands. For some simple data types, the complexity is `O(max(N, M))` where `N` and `M` are the number of digits in the numeric operands or the length of the string operands. In case of bool types, the complexity is linear. For compound structures, the complexity is the same, but it multiplies with the complexity of checking for the equality of each member. The table below explains the behavior of the operators when the values _a_ and _b_ are used.
+There are six types of operators which work on multiple type of values in order to evaluate relational expressions. The complexity of these operators is linear over the size of the operands. For some simple data types, the complexity is O(max(N, M)) where N and M are the number of digits in the numeric operands or the length of the string operands. In case of bool types, the complexity is linear. For compound structures, the complexity is the same, but it multiplies with the complexity of checking for the equality of each member. The table below explains the behavior of the operators when the values a and b are used.
 
 <table border="1">
 
@@ -1746,9 +1746,9 @@ There are six types of operators which work on multiple type of values in order 
 
 <td>Equal</td>
 
-<td>`a == b`</td>
+<td>a == b</td>
 
-<td>Checks if _a_ and _b_ have equal values</td>
+<td>Checks if a and b have equal values</td>
 
 </tr>
 
@@ -1756,9 +1756,9 @@ There are six types of operators which work on multiple type of values in order 
 
 <td>Not equal</td>
 
-<td>`a != b`</td>
+<td>a != b</td>
 
-<td>Checks if _a_ and _b_ don't have equal values</td>
+<td>Checks if a and b don't have equal values</td>
 
 </tr>
 
@@ -1766,9 +1766,9 @@ There are six types of operators which work on multiple type of values in order 
 
 <td>Lower than</td>
 
-<td>`a < b`</td>
+<td>a < b</td>
 
-<td>Checks if _a_ has a value lower than _b_</td>
+<td>Checks if a has a value lower than b</td>
 
 </tr>
 
@@ -1776,9 +1776,9 @@ There are six types of operators which work on multiple type of values in order 
 
 <td>Lower than or equal</td>
 
-<td>`a <= b`</td>
+<td>a <= b</td>
 
-<td>Checks if _a_ has a value lower than _b_ or if _a_ and _b_ have equal values</td>
+<td>Checks if a has a value lower than b or if a and b have equal values</td>
 
 </tr>
 
@@ -1786,9 +1786,9 @@ There are six types of operators which work on multiple type of values in order 
 
 <td>Greater than or equal</td>
 
-<td>`a >= b`</td>
+<td>a >= b</td>
 
-<td>Checks if _a_ has a value greater than _b_ or if _a_ and _b_ have equal values</td>
+<td>Checks if a has a value greater than b or if a and b have equal values</td>
 
 </tr>
 
@@ -1796,9 +1796,9 @@ There are six types of operators which work on multiple type of values in order 
 
 <td>Greater than</td>
 
-<td>`a > b`</td>
+<td>a > b</td>
 
-<td>Checks if _a_ has a value greater than _b_</td>
+<td>Checks if a has a value greater than b</td>
 
 </tr>
 
@@ -1968,17 +1968,17 @@ These kind of operations have different meanings depending on the data types use
 
 <td>Integer</td>
 
-<td>`1 == 5 is false`</td>
+<td>1 == 5 is false</td>
 
-<td>`1 != 5 is true`</td>
+<td>1 != 5 is true</td>
 
-<td>`1 < 5 is true`</td>
+<td>1 < 5 is true</td>
 
-<td>`1 <= 5 is true`</td>
+<td>1 <= 5 is true</td>
 
-<td>`1 >= 5 is false`</td>
+<td>1 >= 5 is false</td>
 
-<td>`1 > 5 is false`</td>
+<td>1 > 5 is false</td>
 
 </tr>
 
@@ -1988,17 +1988,17 @@ These kind of operations have different meanings depending on the data types use
 
 <td>Float</td>
 
-<td>`1 == 1.0 is true`</td>
+<td>1 == 1.0 is true</td>
 
-<td>`1 != 1.0 is false`</td>
+<td>1 != 1.0 is false</td>
 
-<td>`1 < 1.0 is false`</td>
+<td>1 < 1.0 is false</td>
 
-<td>`1 <= 1.0 is true`</td>
+<td>1 <= 1.0 is true</td>
 
-<td>`1 >= 1.0 is true`</td>
+<td>1 >= 1.0 is true</td>
 
-<td>`1 > 1.0 is false`</td>
+<td>1 > 1.0 is false</td>
 
 </tr>
 
@@ -2008,17 +2008,17 @@ These kind of operations have different meanings depending on the data types use
 
 <td>Integer</td>
 
-<td>`1.2 == 1 is false`</td>
+<td>1.2 == 1 is false</td>
 
-<td>`1.2 != 1 is true`</td>
+<td>1.2 != 1 is true</td>
 
-<td>`1.2 < 1 is false`</td>
+<td>1.2 < 1 is false</td>
 
-<td>`1.2 <= 1 is false`</td>
+<td>1.2 <= 1 is false</td>
 
-<td>`1.2 >= 1 is true`</td>
+<td>1.2 >= 1 is true</td>
 
-<td>`1.2 > 1 is true`</td>
+<td>1.2 > 1 is true</td>
 
 </tr>
 
@@ -2028,17 +2028,17 @@ These kind of operations have different meanings depending on the data types use
 
 <td>Float</td>
 
-<td>`1.2 == 1.3 is false`</td>
+<td>1.2 == 1.3 is false</td>
 
-<td>`1.2 != 1.3 is true`</td>
+<td>1.2 != 1.3 is true</td>
 
-<td>`1.2 < 1.3 is true`</td>
+<td>1.2 < 1.3 is true</td>
 
-<td>`1.2 <= 1.3 is true`</td>
+<td>1.2 <= 1.3 is true</td>
 
-<td>`1.2 >= 1.3 is false`</td>
+<td>1.2 >= 1.3 is false</td>
 
-<td>`1.2 > 1.3 is false`</td>
+<td>1.2 > 1.3 is false</td>
 
 </tr>
 
@@ -2048,17 +2048,17 @@ These kind of operations have different meanings depending on the data types use
 
 <td>String</td>
 
-<td>`"abc" == "xyz" is false`</td>
+<td>"abc" == "xyz" is false</td>
 
-<td>`"abc" != "xyz" is true`</td>
+<td>"abc" != "xyz" is true</td>
 
-<td>`"abc" < "xyz" is true`</td>
+<td>"abc" < "xyz" is true</td>
 
-<td>`"abc" <= "xyz" is true`</td>
+<td>"abc" <= "xyz" is true</td>
 
-<td>`"abc" >= "xyz" is false`</td>
+<td>"abc" >= "xyz" is false</td>
 
-<td>`"abc" > "xyz" is false`</td>
+<td>"abc" > "xyz" is false</td>
 
 </tr>
 
@@ -2068,9 +2068,9 @@ These kind of operations have different meanings depending on the data types use
 
 <td>Bool</td>
 
-<td>`true == false is false`</td>
+<td>true == false is false</td>
 
-<td>`true != false is true`</td>
+<td>true != false is true</td>
 
 <td></td>
 
@@ -2088,9 +2088,9 @@ These kind of operations have different meanings depending on the data types use
 
 <td>Array</td>
 
-<td>`[1, "abc"] == [1, "abc"] is true`</td>
+<td>[1, "abc"] == [1, "abc"] is true</td>
 
-<td>`[1, "abc"] != [1, "abc"] is false`</td>
+<td>[1, "abc"] != [1, "abc"] is false</td>
 
 <td></td>
 
@@ -2108,9 +2108,9 @@ These kind of operations have different meanings depending on the data types use
 
 <td>List</td>
 
-<td>`<1, "abc"> == <1.1, "abc"> is false`</td>
+<td><1, "abc"> == <1.1, "abc"> is false</td>
 
-<td>`<1, "abc"> != <1.1, "abc"> is true`</td>
+<td><1, "abc"> != <1.1, "abc"> is true</td>
 
 <td></td>
 
@@ -2128,9 +2128,9 @@ These kind of operations have different meanings depending on the data types use
 
 <td>Set</td>
 
-<td>`{1, "abc"} == {1, "abc"} is true`</td>
+<td>{1, "abc"} == {1, "abc"} is true</td>
 
-<td>`{1, "abc"} != {1, "abc"} is false`</td>
+<td>{1, "abc"} != {1, "abc"} is false</td>
 
 <td></td>
 
@@ -2148,9 +2148,9 @@ These kind of operations have different meanings depending on the data types use
 
 <td>Structure</td>
 
-<td>`{x->1.1 y->"abc"} == {x->"abc" y->1.1} is false`</td>
+<td>{x->1.1 y->"abc"} == {x->"abc" y->1.1} is false</td>
 
-<td>`{x->1.1 y->"abc"} != {x->"abc" y->1.1} is true`</td>
+<td>{x->1.1 y->"abc"} != {x->"abc" y->1.1} is true</td>
 
 <td></td>
 
@@ -2172,7 +2172,7 @@ These kind of operations have different meanings depending on the data types use
 
 #### 2.3.2.7 Inclusive
 
-The inclusive operator is used in order to detect if a specific element is contained by an iterable data type. The complexity is linear as each element in the iterable structure is checked against the probe, so we can consider `O(N * X)`, where `N` is the size of the structure and `X` is the complexity to test equality. The table below explains the behavior of the inclusive operator when the value _a_ and iterable value _b_ are used.
+The inclusive operator is used in order to detect if a specific element is contained by an iterable data type. The complexity is linear as each element in the iterable structure is checked against the probe, so we can consider O(N * X), where N is the size of the structure and X is the complexity to test equality. The table below explains the behavior of the inclusive operator when the value a and iterable value b are used.
 
 <table border="1">
 
@@ -2192,9 +2192,9 @@ The inclusive operator is used in order to detect if a specific element is conta
 
 <td>Inclusive</td>
 
-<td>`a in b`</td>
+<td>a in b</td>
 
-<td>Checks if _a_ is contained in _b_ or not.</td>
+<td>Checks if a is contained in b or not.</td>
 
 </tr>
 
@@ -2202,7 +2202,7 @@ The inclusive operator is used in order to detect if a specific element is conta
 
 </table>
 
-Note that the inclusive operator always returns a bool value. Also, _b_ should always evaluate to an iterable data type. In order to check the inclusion, the equal operator is used.  
+Note that the inclusive operator always returns a bool value. Also, b should always evaluate to an iterable data type. In order to check the inclusion, the equal operator is used.  
 **Examples:**
 
 <table border="1">
@@ -2225,11 +2225,11 @@ Note that the inclusive operator always returns a bool value. Also, _b_ should a
 
 <td>Integer</td>
 
-<td>`2 in [1, 2, 3] is true`</td>
+<td>2 in [1, 2, 3] is true</td>
 
-<td>`4 in <1, 2, 3> is false`</td>
+<td>4 in <1, 2, 3> is false</td>
 
-<td>`4 in {1, 2, 3} is false`</td>
+<td>4 in {1, 2, 3} is false</td>
 
 </tr>
 
@@ -2237,11 +2237,11 @@ Note that the inclusive operator always returns a bool value. Also, _b_ should a
 
 <td>Float</td>
 
-<td>`2.2 in [1, 2, 3] is false`</td>
+<td>2.2 in [1, 2, 3] is false</td>
 
-<td>`2.0 in <1, 2, 3> is true`</td>
+<td>2.0 in <1, 2, 3> is true</td>
 
-<td>`2.0 in {1, 2, 3} is true`</td>
+<td>2.0 in {1, 2, 3} is true</td>
 
 </tr>
 
@@ -2249,11 +2249,11 @@ Note that the inclusive operator always returns a bool value. Also, _b_ should a
 
 <td>Bool</td>
 
-<td>`true in [false] is false`</td>
+<td>true in [false] is false</td>
 
-<td>`true in < true, false > is true`</td>
+<td>true in < true, false > is true</td>
 
-<td>`true in {true, false} is true`</td>
+<td>true in {true, false} is true</td>
 
 </tr>
 
@@ -2261,11 +2261,11 @@ Note that the inclusive operator always returns a bool value. Also, _b_ should a
 
 <td>String</td>
 
-<td>`"abc" in ["abc", "xyz"] is true`</td>
+<td>"abc" in ["abc", "xyz"] is true</td>
 
-<td>`"abc" in <"Abc", "xyz"> is false`</td>
+<td>"abc" in <"Abc", "xyz"> is false</td>
 
-<td>`"abc" in {"Abc", "xyz"} is false`</td>
+<td>"abc" in {"Abc", "xyz"} is false</td>
 
 </tr>
 
@@ -2273,11 +2273,11 @@ Note that the inclusive operator always returns a bool value. Also, _b_ should a
 
 <td>Array</td>
 
-<td>`[1, 2] in [1, [1, 2.2], 3] is false`</td>
+<td>[1, 2] in [1, [1, 2.2], 3] is false</td>
 
-<td>`[1, 2] in <1, [1, 2.0], 3> is true`</td>
+<td>[1, 2] in <1, [1, 2.0], 3> is true</td>
 
-<td>`[1, 2] in {1, [1, 2], 3} is true`</td>
+<td>[1, 2] in {1, [1, 2], 3} is true</td>
 
 </tr>
 
@@ -2285,11 +2285,11 @@ Note that the inclusive operator always returns a bool value. Also, _b_ should a
 
 <td>List</td>
 
-<td>`<1, 2> in [1, <1, 2.2>, 3] is false`</td>
+<td><1, 2> in [1, <1, 2.2>, 3] is false</td>
 
-<td>`<1, 2> in <1, <1, 2.0>, 3> is true`</td>
+<td><1, 2> in <1, <1, 2.0>, 3> is true</td>
 
-<td>`<1, 2> in {1, <1, 2>, 3} is true`</td>
+<td><1, 2> in {1, <1, 2>, 3} is true</td>
 
 </tr>
 
@@ -2297,11 +2297,11 @@ Note that the inclusive operator always returns a bool value. Also, _b_ should a
 
 <td>Set</td>
 
-<td>`{1, 2} in [1, {1, 2.2}, 3] is false`</td>
+<td>{1, 2} in [1, {1, 2.2}, 3] is false</td>
 
-<td>`{1, 2} in <1, {1, 2.0}, 3> is true`</td>
+<td>{1, 2} in <1, {1, 2.0}, 3> is true</td>
 
-<td>`{1, 2} in {1, {1, 2}, 3} is true`</td>
+<td>{1, 2} in {1, {1, 2}, 3} is true</td>
 
 </tr>
 
@@ -2309,11 +2309,11 @@ Note that the inclusive operator always returns a bool value. Also, _b_ should a
 
 <td>Structure</td>
 
-<td>`{x->2 y->3} in [1, {x->2.2 y->3}, 3] is false`</td>
+<td>{x->2 y->3} in [1, {x->2.2 y->3}, 3] is false</td>
 
-<td>`{x->2 y->3} in <1, {x->2.0 y->3}, 3> is true`</td>
+<td>{x->2 y->3} in <1, {x->2.0 y->3}, 3> is true</td>
 
-<td>`{x->2 y->3} in {1, {x->2 y->3}, 3} is true`</td>
+<td>{x->2 y->3} in {1, {x->2 y->3}, 3} is true</td>
 
 </tr>
 
@@ -2327,7 +2327,7 @@ Note that the inclusive operator always returns a bool value. Also, _b_ should a
 
 #### 2.3.2.8 Logical
 
-There are three types of operators which work on the bool values in order to evaluate logical expressions. The complexity for these operands is constant. The table below explains the behavior of the operators when the bool values _a_ and _b_ are used.
+There are three types of operators which work on the bool values in order to evaluate logical expressions. The complexity for these operands is constant. The table below explains the behavior of the operators when the bool values a and b are used.
 
 <table border="1">
 
@@ -2347,9 +2347,9 @@ There are three types of operators which work on the bool values in order to eva
 
 <td>Logical and</td>
 
-<td>`a && b`</td>
+<td>a && b</td>
 
-<td>Computes the result of a logical and operation between _a_ and _b_</td>
+<td>Computes the result of a logical and operation between a and b</td>
 
 </tr>
 
@@ -2357,9 +2357,9 @@ There are three types of operators which work on the bool values in order to eva
 
 <td>Logical or</td>
 
-<td>`a || b`</td>
+<td>a || b</td>
 
-<td>Computes the result of a logical or operation between _a_ and _b_</td>
+<td>Computes the result of a logical or operation between a and b</td>
 
 </tr>
 
@@ -2392,9 +2392,9 @@ Note that only bool values are valid for this kind of operations. Also, the resu
 
 <td>Bool</td>
 
-<td>`true && false is false`</td>
+<td>true && false is false</td>
 
-<td>`true || false is true`</td>
+<td>true || false is true</td>
 
 </tr>
 
@@ -2408,7 +2408,7 @@ Note that only bool values are valid for this kind of operations. Also, the resu
 
 #### 2.3.2.9 Conditional
 
-The conditional operator is used as an inline conditional statement and is the only ternary operator by now. The complexity for this operator is constant. The table below explains the behavior of the operator when the bool value _a_ and other values _b_ and _c_ are used.
+The conditional operator is used as an inline conditional statement and is the only ternary operator by now. The complexity for this operator is constant. The table below explains the behavior of the operator when the bool value a and other values b and _c_ are used.
 
 <table border="1">
 
@@ -2428,9 +2428,9 @@ The conditional operator is used as an inline conditional statement and is the o
 
 <td>Conditional</td>
 
-<td>`a ? b : c`</td>
+<td>a ? b : c</td>
 
-<td>Evaluates to _b_ only if _a_ is true, otherwise it evaluates to _c_</td>
+<td>Evaluates to b only if a is true, otherwise it evaluates to _c_</td>
 
 </tr>
 
@@ -2438,7 +2438,7 @@ The conditional operator is used as an inline conditional statement and is the o
 
 </table>
 
-Note that _a_ should always evaluate to a bool value, while there is no restriction over the data types of _b_ and _c_. The result is either _b_ or _c_.  
+Note that a should always evaluate to a bool value, while there is no restriction over the data types of b and _c_. The result is either b or _c_.  
 **Examples:**
 
 <table border="1">
@@ -2465,7 +2465,7 @@ Note that _a_ should always evaluate to a bool value, while there is no restrict
 
 <td>String</td>
 
-<td>`true ? 5 : "abc" is 5`</td>
+<td>true ? 5 : "abc" is 5</td>
 
 </tr>
 
@@ -2477,7 +2477,7 @@ Note that _a_ should always evaluate to a bool value, while there is no restrict
 
 <td>Bool</td>
 
-<td>`false ? 2.5 : true is true`</td>
+<td>false ? 2.5 : true is true</td>
 
 </tr>
 
@@ -2489,7 +2489,7 @@ Note that _a_ should always evaluate to a bool value, while there is no restrict
 
 <td>List</td>
 
-<td>`true ? [1, 2, 3] : <4, 5, 6> is [1, 2, 3]`</td>
+<td>true ? [1, 2, 3] : <4, 5, 6> is [1, 2, 3]</td>
 
 </tr>
 
@@ -2501,7 +2501,7 @@ Note that _a_ should always evaluate to a bool value, while there is no restrict
 
 <td>Structure</td>
 
-<td>`false ? {1, 2, 3} : {x->2 y->3} is {x->2 y->3}`</td>
+<td>false ? {1, 2, 3} : {x->2 y->3} is {x->2 y->3}</td>
 
 </tr>
 
@@ -2523,7 +2523,7 @@ The builtin functions have the highest priority as long as they can be seen as p
 
 #### 2.3.3.1 Mathematical
 
-There are several mathematical builtin functions. All of them work with numeric types and also evaluate to numeric values. The table below explains the behavior of the mathematical builtin functions when the numeric values _a_ and _b_ are used.
+There are several mathematical builtin functions. All of them work with numeric types and also evaluate to numeric values. The table below explains the behavior of the mathematical builtin functions when the numeric values a and b are used.
 
 <table border="1">
 
@@ -2543,9 +2543,9 @@ There are several mathematical builtin functions. All of them work with numeric 
 
 <td>Sin</td>
 
-<td>`sin(a)`</td>
+<td>sin(a)</td>
 
-<td>Returns the sine of _a_, where _a_ is a numeric value representing radian units</td>
+<td>Returns the sine of a, where a is a numeric value representing radian units</td>
 
 </tr>
 
@@ -2553,9 +2553,9 @@ There are several mathematical builtin functions. All of them work with numeric 
 
 <td>Cos</td>
 
-<td>`cos(a)`</td>
+<td>cos(a)</td>
 
-<td>Returns the cosine of _a_, where _a_ is a numeric value representing radian units</td>
+<td>Returns the cosine of a, where a is a numeric value representing radian units</td>
 
 </tr>
 
@@ -2563,9 +2563,9 @@ There are several mathematical builtin functions. All of them work with numeric 
 
 <td>Tan</td>
 
-<td>`tan(a)`</td>
+<td>tan(a)</td>
 
-<td>Returns the tangent of _a_, where _a_ is a numeric value representing radian units</td>
+<td>Returns the tangent of a, where a is a numeric value representing radian units</td>
 
 </tr>
 
@@ -2573,9 +2573,9 @@ There are several mathematical builtin functions. All of them work with numeric 
 
 <td>Asin</td>
 
-<td>`asin(a)`</td>
+<td>asin(a)</td>
 
-<td>Returns the inverse sine of _a_, where _a_ is a numeric value which should be in _[-1, 1]_ interval</td>
+<td>Returns the inverse sine of a, where a is a numeric value which should be in _[-1, 1]_ interval</td>
 
 </tr>
 
@@ -2583,9 +2583,9 @@ There are several mathematical builtin functions. All of them work with numeric 
 
 <td>Acos</td>
 
-<td>`acos(a)`</td>
+<td>acos(a)</td>
 
-<td>Returns the inverse cosine of _a_, where _a_ is a numeric value which should be in _[-1, 1]_ interval</td>
+<td>Returns the inverse cosine of a, where a is a numeric value which should be in _[-1, 1]_ interval</td>
 
 </tr>
 
@@ -2593,9 +2593,9 @@ There are several mathematical builtin functions. All of them work with numeric 
 
 <td>Atan</td>
 
-<td>`atan(a)`</td>
+<td>atan(a)</td>
 
-<td>Returns the inverse tangent of _a_, where _a_ is a numeric value which should be in _[-1, 1]_ interval</td>
+<td>Returns the inverse tangent of a, where a is a numeric value which should be in _[-1, 1]_ interval</td>
 
 </tr>
 
@@ -2603,9 +2603,9 @@ There are several mathematical builtin functions. All of them work with numeric 
 
 <td>Log</td>
 
-<td>`log(a)`</td>
+<td>log(a)</td>
 
-<td>Returns the natural logarithm of _a_, where _a_ is a positive numeric value</td>
+<td>Returns the natural logarithm of a, where a is a positive numeric value</td>
 
 </tr>
 
@@ -2613,9 +2613,9 @@ There are several mathematical builtin functions. All of them work with numeric 
 
 <td>Pow</td>
 
-<td>`pow(a, b)`</td>
+<td>pow(a, b)</td>
 
-<td>Returns _a_ power _b_</td>
+<td>Returns a power b</td>
 
 </tr>
 
@@ -2623,9 +2623,9 @@ There are several mathematical builtin functions. All of them work with numeric 
 
 <td>Sqrt</td>
 
-<td>`sqrt(a)`</td>
+<td>sqrt(a)</td>
 
-<td>Returns the square root of _a_</td>
+<td>Returns the square root of a</td>
 
 </tr>
 
@@ -2633,7 +2633,7 @@ There are several mathematical builtin functions. All of them work with numeric 
 
 <td>Pi</td>
 
-<td>`pi()`</td>
+<td>pi()</td>
 
 <td>Returns the value of _π_</td>
 
@@ -2643,9 +2643,9 @@ There are several mathematical builtin functions. All of them work with numeric 
 
 <td>Abs</td>
 
-<td>`abs(a)`</td>
+<td>abs(a)</td>
 
-<td>Returns the absolute value of _a_</td>
+<td>Returns the absolute value of a</td>
 
 </tr>
 
@@ -2710,7 +2710,7 @@ Note that all the functions above are working with numeric type values: integer 
 
 <td></td>
 
-<td>`pow(2, 3) is 8.0`</td>
+<td>pow(2, 3) is 8.0</td>
 
 <td></td>
 
@@ -2740,7 +2740,7 @@ Note that all the functions above are working with numeric type values: integer 
 
 <td></td>
 
-<td>`pow(2, 3.2) is 11.313`</td>
+<td>pow(2, 3.2) is 11.313</td>
 
 <td></td>
 
@@ -2770,7 +2770,7 @@ Note that all the functions above are working with numeric type values: integer 
 
 <td></td>
 
-<td>`pow(2.5, 3) is 15.625`</td>
+<td>pow(2.5, 3) is 15.625</td>
 
 <td></td>
 
@@ -2800,7 +2800,7 @@ Note that all the functions above are working with numeric type values: integer 
 
 <td></td>
 
-<td>`pow(2.5, 3.5) is 24.705`</td>
+<td>pow(2.5, 3.5) is 24.705</td>
 
 <td></td>
 
@@ -2816,27 +2816,27 @@ Note that all the functions above are working with numeric type values: integer 
 
 <td></td>
 
-<td>`sin(2) is 0.909`</td>
+<td>sin(2) is 0.909</td>
 
-<td>`cos(2) is -0.412`</td>
+<td>cos(2) is -0.412</td>
 
-<td>`tan(2) is -2.185`</td>
+<td>tan(2) is -2.185</td>
 
-<td>`asin(1) is 1.570`</td>
+<td>asin(1) is 1.570</td>
 
-<td>`acos(-1) is 3.141`</td>
+<td>acos(-1) is 3.141</td>
 
-<td>`atan(1) is 0.785`</td>
+<td>atan(1) is 0.785</td>
 
-<td>`log(2) is 0.693`</td>
-
-<td></td>
-
-<td>`sqrt(2) is 1.414`</td>
+<td>log(2) is 0.693</td>
 
 <td></td>
 
-<td>`abs(2) is 2.0`</td>
+<td>sqrt(2) is 1.414</td>
+
+<td></td>
+
+<td>abs(2) is 2.0</td>
 
 </tr>
 
@@ -2846,27 +2846,27 @@ Note that all the functions above are working with numeric type values: integer 
 
 <td></td>
 
-<td>`sin(-2.5) is -0.598`</td>
+<td>sin(-2.5) is -0.598</td>
 
-<td>`cos(-2.5) is -0.801`</td>
+<td>cos(-2.5) is -0.801</td>
 
-<td>`tan(-2.5) is 0.747`</td>
+<td>tan(-2.5) is 0.747</td>
 
-<td>`asin(-0.5) is -0.523`</td>
+<td>asin(-0.5) is -0.523</td>
 
-<td>`acos(-0.5) is 2.094`</td>
+<td>acos(-0.5) is 2.094</td>
 
-<td>`atan(-0.5) is -0.463`</td>
+<td>atan(-0.5) is -0.463</td>
 
-<td>`log(0.5) is -0.693`</td>
-
-<td></td>
-
-<td>`sqrt(0.5) is 0.707`</td>
+<td>log(0.5) is -0.693</td>
 
 <td></td>
 
-<td>`abs(-0.5) is 0.5`</td>
+<td>sqrt(0.5) is 0.707</td>
+
+<td></td>
+
+<td>abs(-0.5) is 0.5</td>
 
 </tr>
 
@@ -2894,7 +2894,7 @@ Note that all the functions above are working with numeric type values: integer 
 
 <td></td>
 
-<td>`pi() is 3.141`</td>
+<td>pi() is 3.141</td>
 
 <td></td>
 
@@ -2910,7 +2910,7 @@ Note that all the functions above are working with numeric type values: integer 
 
 #### 2.3.3.2 Conversion
 
-There are only two conversion builtin functions while are used in order to change the data type of one numerical value from float to integer or from integer to float. The table below explains the behavior of the conversion builtin functions when the numeric value _a_ is used.
+There are only two conversion builtin functions while are used in order to change the data type of one numerical value from float to integer or from integer to float. The table below explains the behavior of the conversion builtin functions when the numeric value a is used.
 
 <table border="1">
 
@@ -2930,9 +2930,9 @@ There are only two conversion builtin functions while are used in order to chang
 
 <td>Int</td>
 
-<td>`int(a)`</td>
+<td>int(a)</td>
 
-<td>Converts the numeric value of _a_ to an integer representation.</td>
+<td>Converts the numeric value of a to an integer representation.</td>
 
 </tr>
 
@@ -2940,9 +2940,9 @@ There are only two conversion builtin functions while are used in order to chang
 
 <td>Float</td>
 
-<td>`float(a)`</td>
+<td>float(a)</td>
 
-<td>Converts the numeric value of _a_ to a float representation.</td>
+<td>Converts the numeric value of a to a float representation.</td>
 
 </tr>
 
@@ -2950,7 +2950,7 @@ There are only two conversion builtin functions while are used in order to chang
 
 </table>
 
-Note that the int function can produce data loss if _a_ has a non-zero fractional part. Also, the only data type allowed for _a_ is either float or integer.  
+Note that the int function can produce data loss if a has a non-zero fractional part. Also, the only data type allowed for a is either float or integer.  
 **Examples:**
 
 <table border="1">
@@ -2971,9 +2971,9 @@ Note that the int function can produce data loss if _a_ has a non-zero fractiona
 
 <td>Integer</td>
 
-<td>`int(2) is 2`</td>
+<td>int(2) is 2</td>
 
-<td>`float(2) is 2.0`</td>
+<td>float(2) is 2.0</td>
 
 </tr>
 
@@ -2981,9 +2981,9 @@ Note that the int function can produce data loss if _a_ has a non-zero fractiona
 
 <td>Float</td>
 
-<td>`int(2.5) is 2`</td>
+<td>int(2.5) is 2</td>
 
-<td>`float(2.5) is 2.5`</td>
+<td>float(2.5) is 2.5</td>
 
 </tr>
 
@@ -2997,7 +2997,7 @@ Note that the int function can produce data loss if _a_ has a non-zero fractiona
 
 #### 2.3.3.3 String based
 
-There is only one string based function which is used in order to determine the size of a string. The table below explains the behavior of the string based builtin function when the string value _a_ is used.
+There is only one string based function which is used in order to determine the size of a string. The table below explains the behavior of the string based builtin function when the string value a is used.
 
 <table border="1">
 
@@ -3017,9 +3017,9 @@ There is only one string based function which is used in order to determine the 
 
 <td>Len</td>
 
-<td>`len(a)`</td>
+<td>len(a)</td>
 
-<td>Returns the size of the string _a_ in number of characters.</td>
+<td>Returns the size of the string a in number of characters.</td>
 
 </tr>
 
@@ -3046,7 +3046,7 @@ Note that the len builtin function returns a positive integer and the only valid
 
 <td>String</td>
 
-<td>`len("abc") is 3`</td>
+<td>len("abc") is 3</td>
 
 </tr>
 
@@ -3060,7 +3060,7 @@ Note that the len builtin function returns a positive integer and the only valid
 
 #### 2.3.3.4 IO
 
-There is only one IO function which is used in order to print to the terminal a provided value. The table below explains the behavior of the IO builtin function when the value _a_ is used.
+There is only one IO function which is used in order to print to the terminal a provided value. The table below explains the behavior of the IO builtin function when the value a is used.
 
 <table border="1">
 
@@ -3080,9 +3080,9 @@ There is only one IO function which is used in order to print to the terminal a 
 
 <td>Print</td>
 
-<td>`print(a)`</td>
+<td>print(a)</td>
 
-<td>Writes to the terminal a string which represents the value _a_</td>
+<td>Writes to the terminal a string which represents the value a</td>
 
 </tr>
 
@@ -3109,7 +3109,7 @@ Note than any kind of value is valid for the print function as all data types do
 
 <td>Integer</td>
 
-<td>`print(2) prints 2`</td>
+<td>print(2) prints 2</td>
 
 </tr>
 
@@ -3117,7 +3117,7 @@ Note than any kind of value is valid for the print function as all data types do
 
 <td>Float</td>
 
-<td>`print(2.5) prints 2.5`</td>
+<td>print(2.5) prints 2.5</td>
 
 </tr>
 
@@ -3125,7 +3125,7 @@ Note than any kind of value is valid for the print function as all data types do
 
 <td>Bool</td>
 
-<td>`print(true) prints true`</td>
+<td>print(true) prints true</td>
 
 </tr>
 
@@ -3133,7 +3133,7 @@ Note than any kind of value is valid for the print function as all data types do
 
 <td>String</td>
 
-<td>`print("abc") prints true`</td>
+<td>print("abc") prints true</td>
 
 </tr>
 
@@ -3141,7 +3141,7 @@ Note than any kind of value is valid for the print function as all data types do
 
 <td>Array</td>
 
-<td>`print([1, 2, 3]) prints [1, 2, 3]`</td>
+<td>print([1, 2, 3]) prints [1, 2, 3]</td>
 
 </tr>
 
@@ -3149,7 +3149,7 @@ Note than any kind of value is valid for the print function as all data types do
 
 <td>List</td>
 
-<td>`print(< 1, 2, 3 >) prints < 1, 2, 3 >`</td>
+<td>print(< 1, 2, 3 >) prints < 1, 2, 3 ></td>
 
 </tr>
 
@@ -3157,7 +3157,7 @@ Note than any kind of value is valid for the print function as all data types do
 
 <td>Set</td>
 
-<td>`print({1, 2, 3}) prints {1, 2, 3}`</td>
+<td>print({1, 2, 3}) prints {1, 2, 3}</td>
 
 </tr>
 
@@ -3165,7 +3165,7 @@ Note than any kind of value is valid for the print function as all data types do
 
 <td>Structure</td>
 
-<td>`print({x -> 2 y -> 5}) prints {x -> 2 y -> 5}`</td>
+<td>print({x -> 2 y -> 5}) prints {x -> 2 y -> 5}</td>
 
 </tr>
 
@@ -3179,7 +3179,7 @@ Note than any kind of value is valid for the print function as all data types do
 
 #### 2.3.3.5 Probabilistic
 
-There is only one probabilistic function which is used to randomly generate an integer value using an uniform distribution. The table below explains the behavior of the probabilistic builtin function when the integer value _a_ is used.
+There is only one probabilistic function which is used to randomly generate an integer value using an uniform distribution. The table below explains the behavior of the probabilistic builtin function when the integer value a is used.
 
 <table border="1">
 
@@ -3199,9 +3199,9 @@ There is only one probabilistic function which is used to randomly generate an i
 
 <td>Random</td>
 
-<td>`random(a)`</td>
+<td>random(a)</td>
 
-<td>Returns a random integer number which is strictly less than _a_ and greater than or equal to 0</td>
+<td>Returns a random integer number which is strictly less than a and greater than or equal to 0</td>
 
 </tr>
 
@@ -3228,7 +3228,7 @@ Note than only integer values are valid for the operand. Also, the use of this f
 
 <td>Integer</td>
 
-<td>`random(4) returns a value in {0, 1, 2, 3} with uniform probability`</td>
+<td>random(4) returns a value in {0, 1, 2, 3} with uniform probability</td>
 
 </tr>
 
@@ -3242,7 +3242,7 @@ Note than only integer values are valid for the operand. Also, the use of this f
 
 #### 2.3.3.6 Structural
 
-There is only one structural function which is used to compute a set containing a single element. The table below explains the behavior of the structural builtin function when the value _a_ is used.
+There is only one structural function which is used to compute a set containing a single element. The table below explains the behavior of the structural builtin function when the value a is used.
 
 <table border="1">
 
@@ -3262,9 +3262,9 @@ There is only one structural function which is used to compute a set containing 
 
 <td>SingletonSet</td>
 
-<td>`singletonSet(a)`</td>
+<td>singletonSet(a)</td>
 
-<td>Returns a set containing a single element _a_</td>
+<td>Returns a set containing a single element a</td>
 
 </tr>
 
@@ -3272,7 +3272,7 @@ There is only one structural function which is used to compute a set containing 
 
 </table>
 
-Note that this function always return a set and the operand data type is irrelevant. This can also be reproduced with a simpler syntax `{a}`, where a is the only element in the set.  
+Note that this function always return a set and the operand data type is irrelevant. This can also be reproduced with a simpler syntax {a}, where a is the only element in the set.  
 **Examples:**
 
 <table border="1">
@@ -3291,7 +3291,7 @@ Note that this function always return a set and the operand data type is irrelev
 
 <td>Integer</td>
 
-<td>`singletonSet(2) is {2}`</td>
+<td>singletonSet(2) is {2}</td>
 
 </tr>
 
@@ -3299,7 +3299,7 @@ Note that this function always return a set and the operand data type is irrelev
 
 <td>Float</td>
 
-<td>`singletonSet(2.5) is {2.5}`</td>
+<td>singletonSet(2.5) is {2.5}</td>
 
 </tr>
 
@@ -3307,7 +3307,7 @@ Note that this function always return a set and the operand data type is irrelev
 
 <td>Bool</td>
 
-<td>`singletonSet(true) is {true}`</td>
+<td>singletonSet(true) is {true}</td>
 
 </tr>
 
@@ -3315,7 +3315,7 @@ Note that this function always return a set and the operand data type is irrelev
 
 <td>String</td>
 
-<td>`singletonSet("abc") is {"abc"}`</td>
+<td>singletonSet("abc") is {"abc"}</td>
 
 </tr>
 
@@ -3323,7 +3323,7 @@ Note that this function always return a set and the operand data type is irrelev
 
 <td>Array</td>
 
-<td>`singletonSet([1, 2, 3]) is {[1, 2, 3]}`</td>
+<td>singletonSet([1, 2, 3]) is {[1, 2, 3]}</td>
 
 </tr>
 
@@ -3331,7 +3331,7 @@ Note that this function always return a set and the operand data type is irrelev
 
 <td>List</td>
 
-<td>`singletonSet(<1, 2, 3>) is {<1, 2, 3>}`</td>
+<td>singletonSet(<1, 2, 3>) is {<1, 2, 3>}</td>
 
 </tr>
 
@@ -3339,7 +3339,7 @@ Note that this function always return a set and the operand data type is irrelev
 
 <td>Set</td>
 
-<td>`singletonSet({1, 2, 3}) is {{1, 2, 3}}`</td>
+<td>singletonSet({1, 2, 3}) is {{1, 2, 3}}</td>
 
 </tr>
 
@@ -3347,7 +3347,7 @@ Note that this function always return a set and the operand data type is irrelev
 
 <td>Structure</td>
 
-<td>`singletonSet({x -> 2 y -> 3}) is {{x -> 2 y -> 3}}`</td>
+<td>singletonSet({x -> 2 y -> 3}) is {{x -> 2 y -> 3}}</td>
 
 </tr>
 
@@ -3377,7 +3377,7 @@ The builtin methods have a high priority; in fact they have the same priority as
 
 <tr>
 
-<td>`reference.method-name(method-parameters)`</td>
+<td>reference.method-name(method-parameters)</td>
 
 </tr>
 
@@ -3390,13 +3390,13 @@ The reference usually has to point to a specific location which should be alread
 **Method-name:**  
 The methods are all builtin, meaning that the method-name should be chosen from a predefined list of names, depending upon the desired behavior. Custom methods are not supported at the moment.  
 **Method-parameters:**  
-The method-parameters component is a list of comma separated expressions. The number of expressions should match the number of parameters requested by the builtin method. Also, depending on the method, the evaluation data type values should match the parameters constraints (ex: `at` method works only with specific integers)  
+The method-parameters component is a list of comma separated expressions. The number of expressions should match the number of parameters requested by the builtin method. Also, depending on the method, the evaluation data type values should match the parameters constraints (ex: at method works only with specific integers)  
 
 <section id="query-builtin-methods">
 
 #### 2.3.4.1 Query
 
-There are several query methods which are used in order to get information about some values (strings or compound). They do not modify the value. The table below explains the behavior of the query builtin methods when the target value _a_, the integer value _x_ and the string value _y_ are used.
+There are several query methods which are used in order to get information about some values (strings or compound). They do not modify the value. The table below explains the behavior of the query builtin methods when the target value a, the integer value _x_ and the string value _y_ are used.
 
 <table border="1">
 
@@ -3416,9 +3416,9 @@ There are several query methods which are used in order to get information about
 
 <td>At</td>
 
-<td>`a.at(x)`</td>
+<td>a.at(x)</td>
 
-<td>Evaluates to the element on the xth position in the compound value _a_. _x_ should be greater than 0 and less than the size</td>
+<td>Evaluates to the element on the xth position in the compound value a. _x_ should be greater than 0 and less than the size</td>
 
 </tr>
 
@@ -3426,9 +3426,9 @@ There are several query methods which are used in order to get information about
 
 <td>Size</td>
 
-<td>`a.size()`</td>
+<td>a.size()</td>
 
-<td>Computes the size of _a_ in constant time</td>
+<td>Computes the size of a in constant time</td>
 
 </tr>
 
@@ -3436,9 +3436,9 @@ There are several query methods which are used in order to get information about
 
 <td>TopBack</td>
 
-<td>`a.topBack()`</td>
+<td>a.topBack()</td>
 
-<td>Evaluates to the last element in the value _a_</td>
+<td>Evaluates to the last element in the value a</td>
 
 </tr>
 
@@ -3446,9 +3446,9 @@ There are several query methods which are used in order to get information about
 
 <td>TopFront</td>
 
-<td>`a.topFront()`</td>
+<td>a.topFront()</td>
 
-<td>Evaluates to the first element in the value _a_</td>
+<td>Evaluates to the first element in the value a</td>
 
 </tr>
 
@@ -3456,9 +3456,9 @@ There are several query methods which are used in order to get information about
 
 <td>Split</td>
 
-<td>`a.split()`</td>
+<td>a.split()</td>
 
-<td>Returns an array of characters resulted after spliting the string _a_</td>
+<td>Returns an array of characters resulted after spliting the string a</td>
 
 </tr>
 
@@ -3466,9 +3466,9 @@ There are several query methods which are used in order to get information about
 
 <td>Split with regex</td>
 
-<td>`a.split(y)`</td>
+<td>a.split(y)</td>
 
-<td>Returns an array of strings resulted after splitting the string _a_ with a regular expression _y_</td>
+<td>Returns an array of strings resulted after splitting the string a with a regular expression _y_</td>
 
 </tr>
 
@@ -3623,17 +3623,17 @@ For the at method, one should provide a valid integer value _x_.
 
 <td>String</td>
 
-<td>`"abc".at(2) is "c"`</td>
+<td>"abc".at(2) is "c"</td>
 
-<td>`"abc".size() is 3`</td>
-
-<td></td>
+<td>"abc".size() is 3</td>
 
 <td></td>
 
-<td>`"abc".split() is ["a", "b", "c"]`</td>
+<td></td>
 
-<td>`"a c".split(" ") is ["a", "c"]`</td>
+<td>"abc".split() is ["a", "b", "c"]</td>
+
+<td>"a c".split(" ") is ["a", "c"]</td>
 
 </tr>
 
@@ -3641,9 +3641,9 @@ For the at method, one should provide a valid integer value _x_.
 
 <td>Array</td>
 
-<td>`[5, 7, 10].at(1) is 7`</td>
+<td>[5, 7, 10].at(1) is 7</td>
 
-<td>`[5, 7, 10].size() is 3`</td>
+<td>[5, 7, 10].size() is 3</td>
 
 <td></td>
 
@@ -3659,13 +3659,13 @@ For the at method, one should provide a valid integer value _x_.
 
 <td>List</td>
 
-<td>`<5, 7, 10>.at(1) is 7`</td>
+<td><5, 7, 10>.at(1) is 7</td>
 
-<td>`<5, 7, 10>.size() is 3`</td>
+<td><5, 7, 10>.size() is 3</td>
 
-<td>`<5, 7, 10>.topBack() is 10`</td>
+<td><5, 7, 10>.topBack() is 10</td>
 
-<td>`<5, 7, 10>.topFront() is 6`</td>
+<td><5, 7, 10>.topFront() is 6</td>
 
 <td></td>
 
@@ -3679,7 +3679,7 @@ For the at method, one should provide a valid integer value _x_.
 
 <td></td>
 
-<td>`{5, 7, 10}.size() is 3`</td>
+<td>{5, 7, 10}.size() is 3</td>
 
 <td></td>
 
@@ -3701,7 +3701,7 @@ For the at method, one should provide a valid integer value _x_.
 
 #### 2.3.4.2 Update
 
-There are several update methods which are used in order to modify some values (string or compound). They do modify the value and return a reference to the modified object. The table below explains the behavior of the query builtin methods when the target value _a_ and values _x_, _y_ are used.
+There are several update methods which are used in order to modify some values (string or compound). They do modify the value and return a reference to the modified object. The table below explains the behavior of the query builtin methods when the target value a and values _x_, _y_ are used.
 
 <table border="1">
 
@@ -3721,9 +3721,9 @@ There are several update methods which are used in order to modify some values (
 
 <td>Non-Sequential Insert</td>
 
-<td>`a.insert(x)`</td>
+<td>a.insert(x)</td>
 
-<td>Insert value _x_ into a non-sequential value _a_</td>
+<td>Insert value _x_ into a non-sequential value a</td>
 
 </tr>
 
@@ -3731,9 +3731,9 @@ There are several update methods which are used in order to modify some values (
 
 <td>Sequential Insert</td>
 
-<td>`a.insert(x, y)`</td>
+<td>a.insert(x, y)</td>
 
-<td>Insert value _y_ into a sequential value _a_ at position _x_</td>
+<td>Insert value _y_ into a sequential value a at position _x_</td>
 
 </tr>
 
@@ -3741,9 +3741,9 @@ There are several update methods which are used in order to modify some values (
 
 <td>PopBack</td>
 
-<td>`a.popBack()`</td>
+<td>a.popBack()</td>
 
-<td>Remove the last element in a sequential value _a_</td>
+<td>Remove the last element in a sequential value a</td>
 
 </tr>
 
@@ -3751,9 +3751,9 @@ There are several update methods which are used in order to modify some values (
 
 <td>PopFront</td>
 
-<td>`a.popFront()`</td>
+<td>a.popFront()</td>
 
-<td>Remove the first element in a sequential value _a_</td>
+<td>Remove the first element in a sequential value a</td>
 
 </tr>
 
@@ -3761,9 +3761,9 @@ There are several update methods which are used in order to modify some values (
 
 <td>PushBack</td>
 
-<td>`a.pushBack(x)`</td>
+<td>a.pushBack(x)</td>
 
-<td>Add the value _x_ as the last element of a sequential value _a_</td>
+<td>Add the value _x_ as the last element of a sequential value a</td>
 
 </tr>
 
@@ -3771,9 +3771,9 @@ There are several update methods which are used in order to modify some values (
 
 <td>PushFront</td>
 
-<td>`a.pushFront(x)`</td>
+<td>a.pushFront(x)</td>
 
-<td>Add the value _x_ as the first element of a sequential value _a_</td>
+<td>Add the value _x_ as the first element of a sequential value a</td>
 
 </tr>
 
@@ -3781,9 +3781,9 @@ There are several update methods which are used in order to modify some values (
 
 <td>Remove</td>
 
-<td>`a.remove(x)`</td>
+<td>a.remove(x)</td>
 
-<td>Removes value _x_ from a non-sequential value _a_</td>
+<td>Removes value _x_ from a non-sequential value a</td>
 
 </tr>
 
@@ -3791,9 +3791,9 @@ There are several update methods which are used in order to modify some values (
 
 <td>RemoveAt</td>
 
-<td>`a.removeAt(x)`</td>
+<td>a.removeAt(x)</td>
 
-<td>Removes the element at position _x_ from a sequential value _a_</td>
+<td>Removes the element at position _x_ from a sequential value a</td>
 
 </tr>
 
@@ -3801,9 +3801,9 @@ There are several update methods which are used in order to modify some values (
 
 <td>RemoveAllEqTo</td>
 
-<td>`a.removeAllEqTo(x)`</td>
+<td>a.removeAllEqTo(x)</td>
 
-<td>Removes all elements equal to _x_ from value _a_</td>
+<td>Removes all elements equal to _x_ from value a</td>
 
 </tr>
 
@@ -3811,9 +3811,9 @@ There are several update methods which are used in order to modify some values (
 
 <td>Update</td>
 
-<td>`a.update(x, y)`</td>
+<td>a.update(x, y)</td>
 
-<td>Updates the value from position _x_ to value _y_ inside the sequential value _a_</td>
+<td>Updates the value from position _x_ to value _y_ inside the sequential value a</td>
 
 </tr>
 
@@ -3963,7 +3963,7 @@ Note that there is a distinction between the sequential (array, list) values and
 
 </table>
 
-Note that all these methods return the modified value (which is the same as the target value used). This means that multiple methods can be chained: `a.pushBack(x).popBack()` is a valid expression.  
+Note that all these methods return the modified value (which is the same as the target value used). This means that multiple methods can be chained: a.pushBack(x).popBack() is a valid expression.  
 **Examples:**
 
 <table border="1">
@@ -3990,7 +3990,7 @@ Note that all these methods return the modified value (which is the same as the 
 
 <td></td>
 
-<td>`{1, 2, 3}.insert(4) is {1, 2, 3, 4}`</td>
+<td>{1, 2, 3}.insert(4) is {1, 2, 3, 4}</td>
 
 </tr>
 
@@ -3998,9 +3998,9 @@ Note that all these methods return the modified value (which is the same as the 
 
 <td>Insert</td>
 
-<td>`[1, 2, 3].insert(1, 4) is [1, 4, 2, 3]`</td>
+<td>[1, 2, 3].insert(1, 4) is [1, 4, 2, 3]</td>
 
-<td>`<1, 2, 3>.insert(1, 4) is <1, 4, 2, 3>`</td>
+<td><1, 2, 3>.insert(1, 4) is <1, 4, 2, 3></td>
 
 <td></td>
 
@@ -4010,9 +4010,9 @@ Note that all these methods return the modified value (which is the same as the 
 
 <td>PopBack</td>
 
-<td>`[1, 2, 3].popBack() is [1, 2]`</td>
+<td>[1, 2, 3].popBack() is [1, 2]</td>
 
-<td>`<1, 2, 3>.popBack() is <1, 2>`</td>
+<td><1, 2, 3>.popBack() is <1, 2></td>
 
 <td></td>
 
@@ -4022,9 +4022,9 @@ Note that all these methods return the modified value (which is the same as the 
 
 <td>PopFront</td>
 
-<td>`[1, 2, 3].popFront() is [2, 3]`</td>
+<td>[1, 2, 3].popFront() is [2, 3]</td>
 
-<td>`<1, 2, 3>.popFront() is <2, 3>`</td>
+<td><1, 2, 3>.popFront() is <2, 3></td>
 
 <td></td>
 
@@ -4034,9 +4034,9 @@ Note that all these methods return the modified value (which is the same as the 
 
 <td>PushBack</td>
 
-<td>`[1, 2, 3].pushBack(4) is [1, 2, 3, 4]`</td>
+<td>[1, 2, 3].pushBack(4) is [1, 2, 3, 4]</td>
 
-<td>`<1, 2, 3>.pushBack(4) is <1, 2, 3, 4>`</td>
+<td><1, 2, 3>.pushBack(4) is <1, 2, 3, 4></td>
 
 <td></td>
 
@@ -4046,9 +4046,9 @@ Note that all these methods return the modified value (which is the same as the 
 
 <td>PushFront</td>
 
-<td>`[1, 2, 3].pushFront(4) is [4, 1, 2, 3]`</td>
+<td>[1, 2, 3].pushFront(4) is [4, 1, 2, 3]</td>
 
-<td>`<1, 2, 3>.pushFront(4) is <4, 1, 2, 3>`</td>
+<td><1, 2, 3>.pushFront(4) is <4, 1, 2, 3></td>
 
 <td></td>
 
@@ -4062,7 +4062,7 @@ Note that all these methods return the modified value (which is the same as the 
 
 <td></td>
 
-<td>`{1, 2, 3}.remove(2) is {1, 3}`</td>
+<td>{1, 2, 3}.remove(2) is {1, 3}</td>
 
 </tr>
 
@@ -4070,9 +4070,9 @@ Note that all these methods return the modified value (which is the same as the 
 
 <td>RemoveAt</td>
 
-<td>`[1, 2, 3].removeAt(1) is [1, 3]`</td>
+<td>[1, 2, 3].removeAt(1) is [1, 3]</td>
 
-<td>`<1, 2, 3>.removeAt(1) is <1, 3>`</td>
+<td><1, 2, 3>.removeAt(1) is <1, 3></td>
 
 <td></td>
 
@@ -4082,9 +4082,9 @@ Note that all these methods return the modified value (which is the same as the 
 
 <td>RemoveAllEqTo</td>
 
-<td>`[1, 2, 1].removeAllEqTo(1) is [2]`</td>
+<td>[1, 2, 1].removeAllEqTo(1) is [2]</td>
 
-<td>`<1, 2, 1>.removeAllEqTo(1) is <2>`</td>
+<td><1, 2, 1>.removeAllEqTo(1) is <2></td>
 
 <td></td>
 
@@ -4094,9 +4094,9 @@ Note that all these methods return the modified value (which is the same as the 
 
 <td>Update</td>
 
-<td>`[1, 2, 3].update(1, 4) is [1, 4, 3]`</td>
+<td>[1, 2, 3].update(1, 4) is [1, 4, 3]</td>
 
-<td>`<1, 2, 3>.update(1, 4) is <1, 4, 3>`</td>
+<td><1, 2, 3>.update(1, 4) is <1, 4, 3></td>
 
 <td></td>
 
@@ -4128,7 +4128,7 @@ However, there is a similar concept to the default values present in Alk. The id
 ### 2.4.2 Dynamic allocation
 
 There is an important feature of Alk regarding the allocation. Due to the fact that one wants to use uninitialized compound data values, Alk offers support for dynamically allocation arrays/structures such that the references used do make sense and point to a valid memory address.  
-For this matter, imagine the following example: `a[2].x = 5;`. Note that this is the only instruction in the parsed algorithm. As variables should not be declared, this statement should work without any other specifications. For this job, Alk will automatically assign to the variable `a` an array data type value, which will have the size of 3, in order to allow the use of the bracket operator. Furthermore, at the index 2, a structure should be allocated in order to match the dot operator. Finally, after those two enclosed values were created, the assignment will work as Alk will automatically allocate a component with id `x` which will be assigned to 5. However, the process above has a practical flow: what happens to the extra allocated space? In the example above, what values will be assigned to `a[0]` and `a[1]`. For this matter, Alk uses a special kind of representation, the `?` character which will symbolize that the specified additional space is unusable in the current state. So any usage of `a[0]` or `a[1]` will result in an error. However, one can assign new values to these references in order to properly access them afterwards.  
+For this matter, imagine the following example: a[2].x = 5;. Note that this is the only instruction in the parsed algorithm. As variables should not be declared, this statement should work without any other specifications. For this job, Alk will automatically assign to the variable a an array data type value, which will have the size of 3, in order to allow the use of the bracket operator. Furthermore, at the index 2, a structure should be allocated in order to match the dot operator. Finally, after those two enclosed values were created, the assignment will work as Alk will automatically allocate a component with id x which will be assigned to 5. However, the process above has a practical flow: what happens to the extra allocated space? In the example above, what values will be assigned to a[0] and a[1]. For this matter, Alk uses a special kind of representation, the ? character which will symbolize that the specified additional space is unusable in the current state. So any usage of a[0] or a[1] will result in an error. However, one can assign new values to these references in order to properly access them afterwards.  
 **Examples:**
 
 <table border="1">
@@ -4145,25 +4145,25 @@ For this matter, imagine the following example: `a[2].x = 5;`. Note that this is
 
 <tr>
 
-<td>`a[2][3].x.y[1].z = 2;`</td>
+<td>a[2][3].x.y[1].z = 2;</td>
 
-<td>`a |-> [?, ?, [?, ?, ?, {x -> {y -> [?, {z -> 2}]}}]]`</td>
-
-</tr>
-
-<tr>
-
-<td>`a[0][1][2][3][4] = 2;`</td>
-
-<td>`a |-> [[?, [?, ?, [?, ?, ?, [?, ?, ?, ?, 2]]]]]`</td>
+<td>a |-> [?, ?, [?, ?, ?, {x -> {y -> [?, {z -> 2}]}}]]</td>
 
 </tr>
 
 <tr>
 
-<td>`a.x.y.z = 2;`</td>
+<td>a[0][1][2][3][4] = 2;</td>
 
-<td>`a |-> {x -> {y -> {z -> 2}}}`</td>
+<td>a |-> [[?, [?, ?, [?, ?, ?, [?, ?, ?, ?, 2]]]]]</td>
+
+</tr>
+
+<tr>
+
+<td>a.x.y.z = 2;</td>
+
+<td>a |-> {x -> {y -> {z -> 2}}}</td>
 
 </tr>
 
@@ -4198,25 +4198,25 @@ The expression based definitions are the basic way to define one iterable data t
 
 <tr>
 
-<td>`a = [1+1, {1, 2, 3} U {2, 3, 4}, 1.2/2];`</td>
+<td>a = [1+1, {1, 2, 3} U {2, 3, 4}, 1.2/2];</td>
 
-<td>`a |-> [2, {1, 2, 3, 4}, 0.6]`</td>
-
-</tr>
-
-<tr>
-
-<td>`a = <1+1, {1, 2, 3} U {2, 3, 4}, 1.2/2>;`</td>
-
-<td>`a |-> <2, {1, 2, 3, 4}, 0.6>`</td>
+<td>a |-> [2, {1, 2, 3, 4}, 0.6]</td>
 
 </tr>
 
 <tr>
 
-<td>`a = {1+1, {1, 2, 3} U {2, 3, 4}, 1.2/2};`</td>
+<td>a = <1+1, {1, 2, 3} U {2, 3, 4}, 1.2/2>;</td>
 
-<td>`a |-> {0.6, 2, {1, 2, 3, 4}}`</td>
+<td>a |-> <2, {1, 2, 3, 4}, 0.6></td>
+
+</tr>
+
+<tr>
+
+<td>a = {1+1, {1, 2, 3} U {2, 3, 4}, 1.2/2};</td>
+
+<td>a |-> {0.6, 2, {1, 2, 3, 4}}</td>
 
 </tr>
 
@@ -4247,25 +4247,25 @@ The interval based definition provides a way to easily instantiate an iterable d
 
 <tr>
 
-<td>`a = [1..5];`</td>
+<td>a = [1..5];</td>
 
-<td>`a |-> [1, 2, 3, 4, 5]`</td>
-
-</tr>
-
-<tr>
-
-<td>`a = <1..5>;`</td>
-
-<td>`a |-> <1, 2, 3, 4, 5>`</td>
+<td>a |-> [1, 2, 3, 4, 5]</td>
 
 </tr>
 
 <tr>
 
-<td>`a = {1..5};`</td>
+<td>a = <1..5>;</td>
 
-<td>`a |-> {1, 2, 3, 4, 5}`</td>
+<td>a |-> <1, 2, 3, 4, 5></td>
+
+</tr>
+
+<tr>
+
+<td>a = {1..5};</td>
+
+<td>a |-> {1, 2, 3, 4, 5}</td>
 
 </tr>
 
@@ -4296,25 +4296,25 @@ This type of representation is well suited in scenarios in which one wants to ap
 
 <tr>
 
-<td>`a = [x from [1..5] | x % 2 == 0];`</td>
+<td>a = [x from [1..5] | x % 2 == 0];</td>
 
-<td>`a |-> [2, 4]`</td>
-
-</tr>
-
-<tr>
-
-<td>`a = < x from [1..5] | x % 2 == 1 >;`</td>
-
-<td>`a |-> <1, 3, 5>`</td>
+<td>a |-> [2, 4]</td>
 
 </tr>
 
 <tr>
 
-<td>`a = {x from [1..5] | x % 2 == 0};`</td>
+<td>a = < x from [1..5] | x % 2 == 1 >;</td>
 
-<td>`a |-> {2, 4}`</td>
+<td>a |-> <1, 3, 5></td>
+
+</tr>
+
+<tr>
+
+<td>a = {x from [1..5] | x % 2 == 0};</td>
+
+<td>a |-> {2, 4}</td>
 
 </tr>
 
@@ -4345,25 +4345,25 @@ This type of representation is well suited in scenarios in which one wants to ap
 
 <tr>
 
-<td>`a = [2 * x | x from [1..5]];`</td>
+<td>a = [2 * x | x from [1..5]];</td>
 
-<td>`a |-> [2, 4, 6, 8, 10]`</td>
-
-</tr>
-
-<tr>
-
-<td>`a = <2 * x | x from [1..5]>;`</td>
-
-<td>`a |-> <2, 4, 6, 8, 10>`</td>
+<td>a |-> [2, 4, 6, 8, 10]</td>
 
 </tr>
 
 <tr>
 
-<td>`a = {2 * x | x from [1..5]};`</td>
+<td>a = <2 * x | x from [1..5]>;</td>
 
-<td>`a |-> {2, 4, 6, 8, 10}`</td>
+<td>a |-> <2, 4, 6, 8, 10></td>
+
+</tr>
+
+<tr>
+
+<td>a = {2 * x | x from [1..5]};</td>
+
+<td>a |-> {2, 4, 6, 8, 10}</td>
 
 </tr>
 
@@ -4394,41 +4394,41 @@ There are several ways to instantiate an empty iterable data type value. Note th
 
 <tr>
 
-<td>`a = [];`</td>
+<td>a = [];</td>
 
-<td>`a |-> []`</td>
-
-</tr>
-
-<tr>
-
-<td>`a = < >;`</td>
-
-<td>`a |-> < >`</td>
+<td>a |-> []</td>
 
 </tr>
 
 <tr>
 
-<td>`a = {};`</td>
+<td>a = < >;</td>
 
-<td>`a |-> {}`</td>
-
-</tr>
-
-<tr>
-
-<td>`a = emptyList;`</td>
-
-<td>`a |-> < >`</td>
+<td>a |-> < ></td>
 
 </tr>
 
 <tr>
 
-<td>`a = emptySet;`</td>
+<td>a = {};</td>
 
-<td>`a |-> {}`</td>
+<td>a |-> {}</td>
+
+</tr>
+
+<tr>
+
+<td>a = emptyList;</td>
+
+<td>a |-> < ></td>
+
+</tr>
+
+<tr>
+
+<td>a = emptySet;</td>
+
+<td>a |-> {}</td>
 
 </tr>
 
@@ -4462,25 +4462,25 @@ Functions can be declared anywhere inside the algorithm and their score is globa
 
 <tr>
 
-<td>`function-name(param-list) modifies global-list`</td>
+<td>function-name(param-list) modifies global-list</td>
 
 </tr>
 
 <tr>
 
-<td>`function-name(param-list)`</td>
+<td>function-name(param-list)</td>
 
 </tr>
 
 <tr>
 
-<td>`function-name()`</td>
+<td>function-name()</td>
 
 </tr>
 
 <tr>
 
-<td>`function-name() modifies global-list`</td>
+<td>function-name() modifies global-list</td>
 
 </tr>
 
@@ -4507,7 +4507,7 @@ The parameters list is a component which should be replaced with a list of comma
 
 <tr>
 
-<td>`param-name`</td>
+<td>param-name</td>
 
 <td>input parameter</td>
 
@@ -4515,7 +4515,7 @@ The parameters list is a component which should be replaced with a list of comma
 
 <tr>
 
-<td>`out param-name`</td>
+<td>out param-name</td>
 
 <td>Output parameter</td>
 
@@ -4544,7 +4544,7 @@ The list which is after the modifies keyword is a list of variables from the glo
 
 <tr>
 
-<td>`func(a, b, c)  
+<td>func(a, b, c)  
 {  
    c = a + b;  
    print(c);  
@@ -4553,16 +4553,16 @@ a = 2;
 b = 3;  
 c = 4;  
 func(a, b, c);  
-print(c);`</td>
+print(c);</td>
 
-<td>`5  
-4`</td>
+<td>5  
+4</td>
 
 </tr>
 
 <tr>
 
-<td>`func(a, b, out c)  
+<td>func(a, b, out c)  
 {  
    c = a + b;  
    print(c);  
@@ -4571,16 +4571,16 @@ a = 2;
 b = 3;  
 c = 4;  
 func(a, b, c);  
-print(c);`</td>
+print(c);</td>
 
-<td>`5  
-5`</td>
+<td>5  
+5</td>
 
 </tr>
 
 <tr>
 
-<td>`func(a, b) modifies c  
+<td>func(a, b) modifies c  
 {  
    c = a + b;  
    print(c);  
@@ -4589,16 +4589,16 @@ a = 2;
 b = 3;  
 c = 4;  
 func(a, b);  
-print(c);`</td>
+print(c);</td>
 
-<td>`5  
-5`</td>
+<td>5  
+5</td>
 
 </tr>
 
 <tr>
 
-<td>`func(a, b)  
+<td>func(a, b)  
 {  
    c = a + b;  
    print(c);  
@@ -4607,10 +4607,10 @@ a = 2;
 b = 3;  
 c = 4;  
 func(a, b);  
-print(c);`</td>
+print(c);</td>
 
-<td>`5  
-4`</td>
+<td>5  
+4</td>
 
 </tr>
 
@@ -4646,13 +4646,13 @@ In order to make a function return a value, the return statement should be used.
 
 <tr>
 
-<td>`return;`</td>
+<td>return;</td>
 
 </tr>
 
 <tr>
 
-<td>`return expression;`</td>
+<td>return expression;</td>
 
 </tr>
 
@@ -4679,35 +4679,35 @@ The expression component should evaluate to a valid value which is meant to be s
 
 <tr>
 
-<td>`func(a, b)  
+<td>func(a, b)  
 {  
    return a + b;  
 }  
 a = 2;  
 b = 3;  
-print(func(a, b));`</td>
+print(func(a, b));</td>
 
-<td>`5`</td>
+<td>5</td>
 
 </tr>
 
 <tr>
 
-<td>`func() modifies a  
+<td>func() modifies a  
 {  
    return 2 * a;  
 }  
 a = 2;  
 a += func() * 2;  
-print(a);`</td>
+print(a);</td>
 
-<td>`10`</td>
+<td>10</td>
 
 </tr>
 
 <tr>
 
-<td>`func(out a, out b)  
+<td>func(out a, out b)  
 {  
    a = 2  
    return ;  
@@ -4717,10 +4717,10 @@ a = 5;
 b = 5;  
 func(a, b);  
 print(a);  
-print(b);`</td>
+print(b);</td>
 
-<td>`2  
-5`</td>
+<td>2  
+5</td>
 
 </tr>
 
@@ -4758,7 +4758,7 @@ The assignment statement is a way to directly assign a specific value to a refer
 
 <tr>
 
-<td>`reference assignment-operator expression;`</td>
+<td>reference assignment-operator expression;</td>
 
 </tr>
 
@@ -4769,7 +4769,7 @@ The assignment statement is a way to directly assign a specific value to a refer
 **Reference:**  
 The reference usually has to point to a specific location in the store which eventually can be created by the [dynamic allocation](#dynamic-allocation) procedure for arrays and structures. The most basic type of reference is an identifier which already exists or will be automatically created in the environment. A more complex reference is composed out of an identifier and a sequence of brackets and dot operators to indicate a specific location inside a compound data type value.  
 **Assignment-operator:**  
-There are several assignment operators which behave suggestively to their representation. The most basic assignment operator is represented through an equal sign `=`, denoting that the value in the right side will be simply copied to the location suggested by the reference in the left side. The table below shows all the assignment operators and their behaviors:
+There are several assignment operators which behave suggestively to their representation. The most basic assignment operator is represented through an equal sign =, denoting that the value in the right side will be simply copied to the location suggested by the reference in the left side. The table below shows all the assignment operators and their behaviors:
 
 <table border="1">
 
@@ -4789,7 +4789,7 @@ There are several assignment operators which behave suggestively to their repres
 
 <td>Simple assign</td>
 
-<td>`=`</td>
+<td>=</td>
 
 <td>Assigns the value without modifing it</td>
 
@@ -4799,7 +4799,7 @@ There are several assignment operators which behave suggestively to their repres
 
 <td>Addition assign</td>
 
-<td>`+=`</td>
+<td>+=</td>
 
 <td>Assigns the result from the addition operation between the left-value and the specified right-value</td>
 
@@ -4809,7 +4809,7 @@ There are several assignment operators which behave suggestively to their repres
 
 <td>Subtraction assign</td>
 
-<td>`-=`</td>
+<td>-=</td>
 
 <td>Assigns the result from the subtraction operation between the left-value and the specified right-value</td>
 
@@ -4819,7 +4819,7 @@ There are several assignment operators which behave suggestively to their repres
 
 <td>Multiplication assign</td>
 
-<td>`*=`</td>
+<td>*=</td>
 
 <td>Assigns the result from the multiplication operation between the left-value and the specified right-value</td>
 
@@ -4829,7 +4829,7 @@ There are several assignment operators which behave suggestively to their repres
 
 <td>Division assign</td>
 
-<td>`/=`</td>
+<td>/=</td>
 
 <td>Assigns the result from the division operation between the left-value and the specified right-value</td>
 
@@ -4839,7 +4839,7 @@ There are several assignment operators which behave suggestively to their repres
 
 <td>Mod assign</td>
 
-<td>`%=`</td>
+<td>%=</td>
 
 <td>Assigns the result from the mod operation between the left-value and right-value</td>
 
@@ -4849,7 +4849,7 @@ There are several assignment operators which behave suggestively to their repres
 
 <td>Left shift assign</td>
 
-<td>`<<=`</td>
+<td><<=</td>
 
 <td>Assigns the result from the left shift operation between the left-value and right-value</td>
 
@@ -4859,7 +4859,7 @@ There are several assignment operators which behave suggestively to their repres
 
 <td>Right shift assign</td>
 
-<td>`>>=`</td>
+<td>>>=</td>
 
 <td>Assigns the result from the right shift operation between the left-value and right-value</td>
 
@@ -4869,7 +4869,7 @@ There are several assignment operators which behave suggestively to their repres
 
 <td>Bitwise and assign</td>
 
-<td>`&=`</td>
+<td>&=</td>
 
 <td>Assigns the result from the bitwise and operation between the left-value and right-value</td>
 
@@ -4879,7 +4879,7 @@ There are several assignment operators which behave suggestively to their repres
 
 <td>Bitwise or assign</td>
 
-<td>`|=`</td>
+<td>|=</td>
 
 <td>Assigns the result from the bitwise or operation between the left-value and right-value</td>
 
@@ -4909,141 +4909,141 @@ The expression should evaluate to the value which is desired to be assigned to t
 
 <tr>
 
-<td>`a |-> [1, 2, 3]`</td>
+<td>a |-> [1, 2, 3]</td>
 
-<td>`a = true;`</td>
+<td>a = true;</td>
 
-<td>`a |-> true`</td>
-
-</tr>
-
-<tr>
-
-<td>`a |-> "abc"`</td>
-
-<td>`a += "def";`</td>
-
-<td>`a |-> "abcdef"`</td>
+<td>a |-> true</td>
 
 </tr>
 
 <tr>
 
-<td>`a |-> 10.4`</td>
+<td>a |-> "abc"</td>
 
-<td>`a -= 2.7 * 2;`</td>
+<td>a += "def";</td>
 
-<td>`a |-> 5.0`</td>
-
-</tr>
-
-<tr>
-
-<td>`a |-> 2`</td>
-
-<td>`a *= (1 << 1) + 1;`</td>
-
-<td>`a |-> 6`</td>
+<td>a |-> "abcdef"</td>
 
 </tr>
 
 <tr>
 
-<td>`a |-> 13`</td>
+<td>a |-> 10.4</td>
 
-<td>`a /= (6 >> 1);`</td>
+<td>a -= 2.7 * 2;</td>
 
-<td>`a |-> 4`</td>
-
-</tr>
-
-<tr>
-
-<td>`a |-> 13`</td>
-
-<td>`a %= 1 + 1 + 1;`</td>
-
-<td>`a |-> 1`</td>
+<td>a |-> 5.0</td>
 
 </tr>
 
 <tr>
 
-<td>`a |-> 5`</td>
+<td>a |-> 2</td>
 
-<td>`a <<= 6 * 2 / 4;`</td>
+<td>a *= (1 << 1) + 1;</td>
 
-<td>`a |-> 40`</td>
-
-</tr>
-
-<tr>
-
-<td>`a |-> 47`</td>
-
-<td>`a >>= 8 % 5;`</td>
-
-<td>`a |-> 5`</td>
+<td>a |-> 6</td>
 
 </tr>
 
 <tr>
 
-<td>`a |-> 5`</td>
+<td>a |-> 13</td>
 
-<td>`a &= a + 1;`</td>
+<td>a /= (6 >> 1);</td>
 
-<td>`a |-> 4`</td>
-
-</tr>
-
-<tr>
-
-<td>`a |-> 6`</td>
-
-<td>`a |= a - 1;`</td>
-
-<td>`a |-> 7`</td>
+<td>a |-> 4</td>
 
 </tr>
 
 <tr>
 
-<td>`a |-> [1, 2, 3, 4]`</td>
+<td>a |-> 13</td>
 
-<td>`a[2] = 5;`</td>
+<td>a %= 1 + 1 + 1;</td>
 
-<td>`a |-> [1, 2, 5, 4]`</td>
-
-</tr>
-
-<tr>
-
-<td>`a |-> {x -> 3 y -> 2}`</td>
-
-<td>`a.x = 7;`</td>
-
-<td>`a |-> {x -> 7 y -> 2}`</td>
+<td>a |-> 1</td>
 
 </tr>
 
 <tr>
 
-<td>`a |-> [1, {x -> 3 y -> 2}, 2, 3]`</td>
+<td>a |-> 5</td>
 
-<td>`a[1].y = 7;`</td>
+<td>a <<= 6 * 2 / 4;</td>
 
-<td>`a |-> [1, {x -> 3 y -> 7}, 2, 3]`</td>
+<td>a |-> 40</td>
 
 </tr>
 
 <tr>
 
-<td>`a |-> {x -> [1, 2, 3] y -> 2}`</td>
+<td>a |-> 47</td>
 
-<td>`a.x[1] = 7;`</td>
+<td>a >>= 8 % 5;</td>
 
-<td>`a |-> {x -> [1, 7, 3] y -> 2}`</td>
+<td>a |-> 5</td>
+
+</tr>
+
+<tr>
+
+<td>a |-> 5</td>
+
+<td>a &= a + 1;</td>
+
+<td>a |-> 4</td>
+
+</tr>
+
+<tr>
+
+<td>a |-> 6</td>
+
+<td>a |= a - 1;</td>
+
+<td>a |-> 7</td>
+
+</tr>
+
+<tr>
+
+<td>a |-> [1, 2, 3, 4]</td>
+
+<td>a[2] = 5;</td>
+
+<td>a |-> [1, 2, 5, 4]</td>
+
+</tr>
+
+<tr>
+
+<td>a |-> {x -> 3 y -> 2}</td>
+
+<td>a.x = 7;</td>
+
+<td>a |-> {x -> 7 y -> 2}</td>
+
+</tr>
+
+<tr>
+
+<td>a |-> [1, {x -> 3 y -> 2}, 2, 3]</td>
+
+<td>a[1].y = 7;</td>
+
+<td>a |-> [1, {x -> 3 y -> 7}, 2, 3]</td>
+
+</tr>
+
+<tr>
+
+<td>a |-> {x -> [1, 2, 3] y -> 2}</td>
+
+<td>a.x[1] = 7;</td>
+
+<td>a |-> {x -> [1, 7, 3] y -> 2}</td>
 
 </tr>
 
@@ -5051,9 +5051,9 @@ The expression should evaluate to the value which is desired to be assigned to t
 
 <td></td>
 
-<td>`a[0][2].x[2].y = 7;`</td>
+<td>a[0][2].x[2].y = 7;</td>
 
-<td>`a |-> [[?, ?, {x -> [?, ?, {y -> 7}]}]]`</td>
+<td>a |-> [[?, ?, {x -> [?, ?, {y -> 7}]}]]</td>
 
 </tr>
 
@@ -5067,7 +5067,7 @@ The expression should evaluate to the value which is desired to be assigned to t
 
 #### 2.6.1.2 Function Call
 
-The function call statement is used in order to execute a specific function whose return value is not intended to be used in any expression. It is recommended to run in this way only the functions which do not return values. As any function call, this should respect the norms described in the [function-call](#function-call-stmt) section: match the name of the function, the number of parameters and pass only references to output parameters. Note that this statement can be used in order to also call [builtin functions](#builtin-functions) like `print`.
+The function call statement is used in order to execute a specific function whose return value is not intended to be used in any expression. It is recommended to run in this way only the functions which do not return values. As any function call, this should respect the norms described in the [function-call](#function-call-stmt) section: match the name of the function, the number of parameters and pass only references to output parameters. Note that this statement can be used in order to also call [builtin functions](#builtin-functions) like print.
 
 <table border="1">
 
@@ -5081,7 +5081,7 @@ The function call statement is used in order to execute a specific function whos
 
 <tr>
 
-<td>`function-call;`</td>
+<td>function-call;</td>
 
 </tr>
 
@@ -5113,9 +5113,9 @@ This is the only part of the statement which should be defined. The definition i
 
 <td></td>
 
-<td>`print([1, 2, 3]);`</td>
+<td>print([1, 2, 3]);</td>
 
-<td>Use the print builtin function in order to print `[1, 2, 3]`</td>
+<td>Use the print builtin function in order to print [1, 2, 3]</td>
 
 <td></td>
 
@@ -5123,37 +5123,37 @@ This is the only part of the statement which should be defined. The definition i
 
 <tr>
 
-<td>`a |-> 15 b |-> 12 c |-> 0`</td>
+<td>a |-> 15 b |-> 12 c |-> 0</td>
 
-<td>`gcd(a, b);`</td>
+<td>gcd(a, b);</td>
 
-<td>Presume that the custom gcd function computes the greatest common division of _a_ and _b_ and assigns it to _c_</td>
+<td>Presume that the custom gcd function computes the greatest common division of a and b and assigns it to _c_</td>
 
-<td>`a |-> 15 b |-> 12 c |-> 3`</td>
-
-</tr>
-
-<tr>
-
-<td>`a |-> 2 b |-> 3`</td>
-
-<td>`swap(a, b);`</td>
-
-<td>Presume that the custom swap function interchanges the values of _a_ and _b_</td>
-
-<td>`a |-> 3 b |-> 2`</td>
+<td>a |-> 15 b |-> 12 c |-> 3</td>
 
 </tr>
 
 <tr>
 
-<td>`a |-> [5, 2, 4, 1, 3]`</td>
+<td>a |-> 2 b |-> 3</td>
 
-<td>`sort(a);`</td>
+<td>swap(a, b);</td>
 
-<td>Presume that the custom sort function sorts the elements of _a_ in-place</td>
+<td>Presume that the custom swap function interchanges the values of a and b</td>
 
-<td>`a |-> [1, 2, 3, 4, 5]`</td>
+<td>a |-> 3 b |-> 2</td>
+
+</tr>
+
+<tr>
+
+<td>a |-> [5, 2, 4, 1, 3]</td>
+
+<td>sort(a);</td>
+
+<td>Presume that the custom sort function sorts the elements of a in-place</td>
+
+<td>a |-> [1, 2, 3, 4, 5]</td>
 
 </tr>
 
@@ -5181,7 +5181,7 @@ The method call statement is used in order to execute a specific [builtin method
 
 <tr>
 
-<td>`method-call;`</td>
+<td>method-call;</td>
 
 </tr>
 
@@ -5209,31 +5209,31 @@ This is the only part of the statement which should be defined. The definition i
 
 <tr>
 
-<td>`a |-> [1, 2, 3]`</td>
+<td>a |-> [1, 2, 3]</td>
 
-<td>`a.pushBack(4);`</td>
+<td>a.pushBack(4);</td>
 
-<td>`a |-> [1, 2, 3, 4]`</td>
-
-</tr>
-
-<tr>
-
-<td>`a |-> [1, <1, 2, 3>, 3]`</td>
-
-<td>`a[1].popBack();`</td>
-
-<td>`a |-> [1, <1, 2>, 3]`</td>
+<td>a |-> [1, 2, 3, 4]</td>
 
 </tr>
 
 <tr>
 
-<td>`a |-> {x -> [1, 2, 3] y -> [1]}`</td>
+<td>a |-> [1, <1, 2, 3>, 3]</td>
 
-<td>`a.x.popFront();`</td>
+<td>a[1].popBack();</td>
 
-<td>`a |-> {x -> [2, 3] y -> [1]}`</td>
+<td>a |-> [1, <1, 2>, 3]</td>
+
+</tr>
+
+<tr>
+
+<td>a |-> {x -> [1, 2, 3] y -> [1]}</td>
+
+<td>a.x.popFront();</td>
+
+<td>a |-> {x -> [2, 3] y -> [1]}</td>
 
 </tr>
 
@@ -5261,25 +5261,25 @@ The increment/decrement statement is a sugar syntax for a simple assignment. Thi
 
 <tr>
 
-<td>`reference++;`</td>
+<td>reference++;</td>
 
 </tr>
 
 <tr>
 
-<td>`reference--;`</td>
+<td>reference--;</td>
 
 </tr>
 
 <tr>
 
-<td>`++reference;`</td>
+<td>++reference;</td>
 
 </tr>
 
 <tr>
 
-<td>`--reference;`</td>
+<td>--reference;</td>
 
 </tr>
 
@@ -5309,41 +5309,41 @@ The reference usually has to point to a specific location in the store which eve
 
 <tr>
 
-<td>`a |-> 5`</td>
+<td>a |-> 5</td>
 
-<td>`a++;`</td>
+<td>a++;</td>
 
-<td>`a |-> 6`</td>
-
-</tr>
-
-<tr>
-
-<td>`a |-> 5.5`</td>
-
-<td>`++a;`</td>
-
-<td>`a |-> 6.5`</td>
+<td>a |-> 6</td>
 
 </tr>
 
 <tr>
 
-<td>`a |-> 5.5`</td>
+<td>a |-> 5.5</td>
 
-<td>`a--;`</td>
+<td>++a;</td>
 
-<td>`a |-> 4.5`</td>
+<td>a |-> 6.5</td>
 
 </tr>
 
 <tr>
 
-<td>`a |-> 5`</td>
+<td>a |-> 5.5</td>
 
-<td>`--a;`</td>
+<td>a--;</td>
 
-<td>`a |-> 4`</td>
+<td>a |-> 4.5</td>
+
+</tr>
+
+<tr>
+
+<td>a |-> 5</td>
+
+<td>--a;</td>
+
+<td>a |-> 4</td>
 
 </tr>
 
@@ -5371,7 +5371,7 @@ Compound instructions are used in order to group several statement into a single
 
 <tr>
 
-<td>`{ statements }`</td>
+<td>{ statements }</td>
 
 </tr>
 
@@ -5398,28 +5398,28 @@ The statement component is a list of statements which are meant to be grouped in
 
 <tr>
 
-<td>`a |-> 5`</td>
+<td>a |-> 5</td>
 
-<td>`{  
+<td>{  
    a = 5;  
    a = 8;  
-}`</td>
+}</td>
 
-<td>`a |-> 8`</td>
+<td>a |-> 8</td>
 
 </tr>
 
 <tr>
 
-<td>`a |-> 5.5`</td>
+<td>a |-> 5.5</td>
 
-<td>`{  
+<td>{  
    a += 1;  
    print(a);  
    a -= 2;  
-}`</td>
+}</td>
 
-<td>`a |-> 4.5`</td>
+<td>a |-> 4.5</td>
 
 </tr>
 
@@ -5433,7 +5433,7 @@ The statement component is a list of statements which are meant to be grouped in
 
 ### 2.6.3 Conditional instruction - if/else
 
-The conditional instruction is used in order to put a condition over the execution of a statement (or implicitly a sequence of statements if the compound instruction is used). The conditioning is based on an expression which should evaluate to a bool value (the use of any other kind of data type value will result into an error). In case the execution should choose between two statements based on a condition, the `if` and `else` keywords should be used. Otherwise, meaning that only one statement should be be executed or not, it is enough to use only the `if` keyword.
+The conditional instruction is used in order to put a condition over the execution of a statement (or implicitly a sequence of statements if the compound instruction is used). The conditioning is based on an expression which should evaluate to a bool value (the use of any other kind of data type value will result into an error). In case the execution should choose between two statements based on a condition, the if and else keywords should be used. Otherwise, meaning that only one statement should be be executed or not, it is enough to use only the if keyword.
 
 <table border="1">
 
@@ -5447,13 +5447,13 @@ The conditional instruction is used in order to put a condition over the executi
 
 <tr>
 
-<td>`if (bool-expression) statement1`</td>
+<td>if (bool-expression) statement1</td>
 
 </tr>
 
 <tr>
 
-<td>`if (bool-expression) statement1 else statement2`</td>
+<td>if (bool-expression) statement1 else statement2</td>
 
 </tr>
 
@@ -5462,9 +5462,9 @@ The conditional instruction is used in order to put a condition over the executi
 </table>
 
 **Bool-expression:**  
-The bool-expression component refers to the condition used for the conditional instruction. It is clear the fact that this expression should evaluate to a bool value. In case the expression evaluates to `true`, then `statement1` will be executed. Otherwise, it depends upon the syntax used. If no `else` keyword is used, then nothing happens (the expression evaluates to `false`). In case the `else` keyword is used and the expression evaluates to `false`, then `statement2` will be executed.  
+The bool-expression component refers to the condition used for the conditional instruction. It is clear the fact that this expression should evaluate to a bool value. In case the expression evaluates to true, then statement1 will be executed. Otherwise, it depends upon the syntax used. If no else keyword is used, then nothing happens (the expression evaluates to false). In case the else keyword is used and the expression evaluates to false, then statement2 will be executed.  
 **Statement1 and statement2:**  
-Statement1 refers to the statement which will be executed in case the expression evaluates to `true`. This can be any kind of statement (compound instruction included and even recommended). Statement2 refers to the statement which will be executed in case the `else` keyword is used and the expression evaluates to `false`. This also can represent any kind of statement (compound instruction included and even recommended).  
+Statement1 refers to the statement which will be executed in case the expression evaluates to true. This can be any kind of statement (compound instruction included and even recommended). Statement2 refers to the statement which will be executed in case the else keyword is used and the expression evaluates to false. This also can represent any kind of statement (compound instruction included and even recommended).  
 **Examples:**
 
 <table border="1">
@@ -5483,76 +5483,76 @@ Statement1 refers to the statement which will be executed in case the expression
 
 <tr>
 
-<td>`a |-> 5`</td>
+<td>a |-> 5</td>
 
-<td>`if (a % 2 == 0)  
+<td>if (a % 2 == 0)  
    b = "a is even";  
 else  
-   b = "a is odd";`</td>
+   b = "a is odd";</td>
 
-<td>`a |-> 5  
-b |-> "a is odd"`</td>
+<td>a |-> 5  
+b |-> "a is odd"</td>
 
 </tr>
 
 <tr>
 
-<td>`a |-> 10`</td>
+<td>a |-> 10</td>
 
-<td>`if (a % 2 == 0)  
+<td>if (a % 2 == 0)  
    b = "a is even";  
 else  
-   b = "a is odd";`</td>
+   b = "a is odd";</td>
 
-<td>`a |-> 5  
-b |-> "a is even"`</td>
-
-</tr>
-
-<tr>
-
-<td>`a |-> 12345`</td>
-
-<td>`if (a > 100)  
-   a = 100;`</td>
-
-<td>`a |-> 100`</td>
+<td>a |-> 5  
+b |-> "a is even"</td>
 
 </tr>
 
 <tr>
 
-<td>`a |-> 24`</td>
+<td>a |-> 12345</td>
 
-<td>`if (a > 100)  
-   a = 100;`</td>
+<td>if (a > 100)  
+   a = 100;</td>
 
-<td>`a |-> 24`</td>
+<td>a |-> 100</td>
 
 </tr>
 
 <tr>
 
-<td>`a |-> 2  
-b |-> 5`</td>
+<td>a |-> 24</td>
 
-<td>`if (a > 0 && b > 0)  
+<td>if (a > 100)  
+   a = 100;</td>
+
+<td>a |-> 24</td>
+
+</tr>
+
+<tr>
+
+<td>a |-> 2  
+b |-> 5</td>
+
+<td>if (a > 0 && b > 0)  
 {  
    a = -a;  
    b = -b;  
-}`</td>
+}</td>
 
-<td>`a |-> -2  
-b |-> -5`</td>
+<td>a |-> -2  
+b |-> -5</td>
 
 </tr>
 
 <tr>
 
-<td>`a |-> -2  
-b |-> -100`</td>
+<td>a |-> -2  
+b |-> -100</td>
 
-<td>`if (a > 0 && b > 0)  
+<td>if (a > 0 && b > 0)  
 {  
    a = -a;  
    b = -b;  
@@ -5561,10 +5561,10 @@ else
 {  
    a = 0;  
    b = 1;  
-}`</td>
+}</td>
 
-<td>`a |-> 0  
-b |-> 1`</td>
+<td>a |-> 0  
+b |-> 1</td>
 
 </tr>
 
@@ -5582,7 +5582,7 @@ b |-> 1`</td>
 
 #### 2.6.4.1 While instruction
 
-The while instruction is a repetitive statement with initial check which will execute a specific statement multiple times until a given condition evaluates to `false`. Note that the condition provided should always evaluate to a bool value, otherwise an error will be displayed. The statement can be of any type as there is no restriction over it (the statement can be even a compound instruction which is in fact recommended).
+The while instruction is a repetitive statement with initial check which will execute a specific statement multiple times until a given condition evaluates to false. Note that the condition provided should always evaluate to a bool value, otherwise an error will be displayed. The statement can be of any type as there is no restriction over it (the statement can be even a compound instruction which is in fact recommended).
 
 <table border="1">
 
@@ -5596,7 +5596,7 @@ The while instruction is a repetitive statement with initial check which will ex
 
 <tr>
 
-<td>`while (bool-expression) statement`</td>
+<td>while (bool-expression) statement</td>
 
 </tr>
 
@@ -5605,9 +5605,9 @@ The while instruction is a repetitive statement with initial check which will ex
 </table>
 
 **Bool-expression:**  
-The bool-expression component refers to the condition used for the while instruction. It is clear that this expression should evaluate to a bool value. Before the first iteration, the expression is evaluated. In case it evaluates to `true` then the statement is executed. Otherwise the process is halted and the while instruction is skipped. After each iteration, the condition is re-evaluated following the same behavior: if the condition evaluates to `true` the next iteration is triggered. Otherwise, the looping process ends and the while instruction is skipped.  
+The bool-expression component refers to the condition used for the while instruction. It is clear that this expression should evaluate to a bool value. Before the first iteration, the expression is evaluated. In case it evaluates to true then the statement is executed. Otherwise the process is halted and the while instruction is skipped. After each iteration, the condition is re-evaluated following the same behavior: if the condition evaluates to true the next iteration is triggered. Otherwise, the looping process ends and the while instruction is skipped.  
 **Statement:**  
-Statement refers to the component which should be executed every time the expression evaluates to `true`. Note that the statement can be of any kind. Due to instruction's definition, there are cases in which this statement will never be executed.  
+Statement refers to the component which should be executed every time the expression evaluates to true. Note that the statement can be of any kind. Due to instruction's definition, there are cases in which this statement will never be executed.  
 **Examples:**
 
 <table border="1">
@@ -5626,57 +5626,57 @@ Statement refers to the component which should be executed every time the expres
 
 <tr>
 
-<td>`a |-> 156`</td>
+<td>a |-> 156</td>
 
-<td>`while (a > 100)  
-   a--;`</td>
+<td>while (a > 100)  
+   a--;</td>
 
-<td>`a |-> 100`</td>
-
-</tr>
-
-<tr>
-
-<td>`a |-> 28`</td>
-
-<td>`while (a > 100)  
-   a--;`</td>
-
-<td>`a |-> 28`</td>
+<td>a |-> 100</td>
 
 </tr>
 
 <tr>
 
-<td>`a |-> 1  
-b |-> 10`</td>
+<td>a |-> 28</td>
 
-<td>`while (abs(a - b) > 5 && a < b)  
+<td>while (a > 100)  
+   a--;</td>
+
+<td>a |-> 28</td>
+
+</tr>
+
+<tr>
+
+<td>a |-> 1  
+b |-> 10</td>
+
+<td>while (abs(a - b) > 5 && a < b)  
 {  
    a++;  
    b--;  
-}`</td>
+}</td>
 
-<td>`a |-> 3  
-b |-> 8`</td>
+<td>a |-> 3  
+b |-> 8</td>
 
 </tr>
 
 <tr>
 
-<td>`a |-> 15  
-b |-> 12`</td>
+<td>a |-> 15  
+b |-> 12</td>
 
-<td>`while (b > 0)  
+<td>while (b > 0)  
 {  
    r = a % b;  
    a = b;  
    b = r;  
-}`</td>
+}</td>
 
-<td>`a |-> 3  
+<td>a |-> 3  
 b |-> 0  
-r |-> 0`</td>
+r |-> 0</td>
 
 </tr>
 
@@ -5690,7 +5690,7 @@ r |-> 0`</td>
 
 #### 2.6.4.2 Do-while instruction
 
-The do-while instrucion is a repetitive statement with final check which will execute a specific statement multiple times until a given condition evaluates to `false`. Note that the condition provided should always evaluate to a bool value, otherwise an error will be displayed. The statement can be of any type as there is no restriction over it (the statement can be even a compound instruction which is in fact recommended). Comparing to a simple while instruction, the do-while instruction evaluates the condition only at the end. This means that the statement will be executed at least once.
+The do-while instrucion is a repetitive statement with final check which will execute a specific statement multiple times until a given condition evaluates to false. Note that the condition provided should always evaluate to a bool value, otherwise an error will be displayed. The statement can be of any type as there is no restriction over it (the statement can be even a compound instruction which is in fact recommended). Comparing to a simple while instruction, the do-while instruction evaluates the condition only at the end. This means that the statement will be executed at least once.
 
 <table border="1">
 
@@ -5704,7 +5704,7 @@ The do-while instrucion is a repetitive statement with final check which will ex
 
 <tr>
 
-<td>`do statement while (bool-expression);`</td>
+<td>do statement while (bool-expression);</td>
 
 </tr>
 
@@ -5713,9 +5713,9 @@ The do-while instrucion is a repetitive statement with final check which will ex
 </table>
 
 **Bool-expression:**  
-The bool-expression component refers to the condition used for the do-while instruction. It is clear the fact that this expression should evaluate to a bool value. The first iteration will be done without checking the condition. After each iteration, the condition is evaluated: if the condition evaluates to `true` the next iteration is triggered. Otherwise, the looping process ends and the while instruction is skipped.  
+The bool-expression component refers to the condition used for the do-while instruction. It is clear the fact that this expression should evaluate to a bool value. The first iteration will be done without checking the condition. After each iteration, the condition is evaluated: if the condition evaluates to true the next iteration is triggered. Otherwise, the looping process ends and the while instruction is skipped.  
 **Statement:**  
-Statement refers to the component which should be executed every time the expression evaluates to `true`. Note that the statement can be of any kind. Due to instruction's definition, the statement will execute at least once no matter the condition.  
+Statement refers to the component which should be executed every time the expression evaluates to true. Note that the statement can be of any kind. Due to instruction's definition, the statement will execute at least once no matter the condition.  
 **Examples:**
 
 <table border="1">
@@ -5734,61 +5734,61 @@ Statement refers to the component which should be executed every time the expres
 
 <tr>
 
-<td>`a |-> 156`</td>
+<td>a |-> 156</td>
 
-<td>`do  
+<td>do  
    a--;  
-while (a > 100);`</td>
+while (a > 100);</td>
 
-<td>`a |-> 100`</td>
+<td>a |-> 100</td>
 
 </tr>
 
 <tr>
 
-<td>`a |-> 28`</td>
+<td>a |-> 28</td>
 
-<td>`do  
+<td>do  
    a--;  
-while (a > 100);`</td>
+while (a > 100);</td>
 
-<td>`a |-> 27`</td>
+<td>a |-> 27</td>
 
 </tr>
 
 <tr>
 
-<td>`a |-> 5  
-b |-> 5`</td>
+<td>a |-> 5  
+b |-> 5</td>
 
-<td>`do  
+<td>do  
 {  
    a++;  
    b--;  
 }  
-while (abs(a - b) > 5 && a < b);`</td>
+while (abs(a - b) > 5 && a < b);</td>
 
-<td>`a |-> 6  
-b |-> 4`</td>
+<td>a |-> 6  
+b |-> 4</td>
 
 </tr>
 
 <tr>
 
-<td>`a |-> 15  
-b |-> 12`</td>
+<td>a |-> 15  
+b |-> 12</td>
 
-<td>`do  
+<td>do  
 {  
    r = a % b;  
    a = b;  
    b = r;  
 }  
-while (b > 0);`</td>
+while (b > 0);</td>
 
-<td>`a |-> 3  
+<td>a |-> 3  
 b |-> 0  
-r |-> 0`</td>
+r |-> 0</td>
 
 </tr>
 
@@ -5802,7 +5802,7 @@ r |-> 0`</td>
 
 #### 2.6.4.3 Repeat-until intruction
 
-The repeat-until instruction is a repetitive statement with final check which will execute a specific statement multiple times until a given condition evaluates to `true`. Note that the condition provided should always evaluate to a bool value, otherwise an error will be displayed. The statement can be of any type as there is no restriction over it (the statement can be even a compound instruction which is in fact recommended). Comparing to a do-while instruction, the do-while is halted when the condition evaluates to `false`. The repeat-until statement is halted when the condition is evaluated to `true`
+The repeat-until instruction is a repetitive statement with final check which will execute a specific statement multiple times until a given condition evaluates to true. Note that the condition provided should always evaluate to a bool value, otherwise an error will be displayed. The statement can be of any type as there is no restriction over it (the statement can be even a compound instruction which is in fact recommended). Comparing to a do-while instruction, the do-while is halted when the condition evaluates to false. The repeat-until statement is halted when the condition is evaluated to true
 
 <table border="1">
 
@@ -5816,7 +5816,7 @@ The repeat-until instruction is a repetitive statement with final check which wi
 
 <tr>
 
-<td>`repeat statement until (bool-expression);`</td>
+<td>repeat statement until (bool-expression);</td>
 
 </tr>
 
@@ -5825,9 +5825,9 @@ The repeat-until instruction is a repetitive statement with final check which wi
 </table>
 
 **Bool-expression:**  
-The bool-expression component refers to the condition used for the repeat-until instruction. It is clear the fact that this expression should evaluate to a bool value. The first iteration will be done without checking the condition. After each iteration, the condition is evaluated: if the condition evaluates to `false` the next iteration is triggered. Otherwise, the looping process ends and the while instruction is skipped.  
+The bool-expression component refers to the condition used for the repeat-until instruction. It is clear the fact that this expression should evaluate to a bool value. The first iteration will be done without checking the condition. After each iteration, the condition is evaluated: if the condition evaluates to false the next iteration is triggered. Otherwise, the looping process ends and the while instruction is skipped.  
 **Statement:**  
-Statement refers to the component which should be executed every time the expression evaluates to `false`. Note that the statement can be of any kind. Due to instruction's definition, the statement will execute at least once no matter the condition.  
+Statement refers to the component which should be executed every time the expression evaluates to false. Note that the statement can be of any kind. Due to instruction's definition, the statement will execute at least once no matter the condition.  
 **Examples:**
 
 <table border="1">
@@ -5846,61 +5846,61 @@ Statement refers to the component which should be executed every time the expres
 
 <tr>
 
-<td>`a |-> 156`</td>
+<td>a |-> 156</td>
 
-<td>`repeat  
+<td>repeat  
    a--;  
-until (a > 100);`</td>
+until (a > 100);</td>
 
-<td>`a |-> 155`</td>
+<td>a |-> 155</td>
 
 </tr>
 
 <tr>
 
-<td>`a |-> 234`</td>
+<td>a |-> 234</td>
 
-<td>`repeat  
+<td>repeat  
    a--;  
-until (a == 100);`</td>
+until (a == 100);</td>
 
-<td>`a |-> 100`</td>
+<td>a |-> 100</td>
 
 </tr>
 
 <tr>
 
-<td>`a |-> -10  
-b |-> 10`</td>
+<td>a |-> -10  
+b |-> 10</td>
 
-<td>`repeat  
+<td>repeat  
 {  
    a++;  
    b--;  
 }  
-until (abs(a - b) < 5);`</td>
+until (abs(a - b) < 5);</td>
 
-<td>`a |-> -2  
-b |-> 2`</td>
+<td>a |-> -2  
+b |-> 2</td>
 
 </tr>
 
 <tr>
 
-<td>`a |-> 15  
-b |-> 12`</td>
+<td>a |-> 15  
+b |-> 12</td>
 
-<td>`repeat  
+<td>repeat  
 {  
    r = a % b;  
    a = b;  
    b = r;  
 }  
-until (b == 0);`</td>
+until (b == 0);</td>
 
-<td>`a |-> 3  
+<td>a |-> 3  
 b |-> 0  
-r |-> 0`</td>
+r |-> 0</td>
 
 </tr>
 
@@ -5914,7 +5914,7 @@ r |-> 0`</td>
 
 #### 2.6.4.4 For instruction
 
-The for instruction is a repetitive statement with initial check which will execute a specific statement multiple times until a given condition evaluates to `true`. Note that the condition provided should always evaluate to a bool value, otherwise an error will be displayed. The statement can be of any type as there is no restriction over it (the statement can be even a compound instruction which is in fact recommended). Comparing to a while instruction, the for instruction also provides support for initial assignment (oftenly used for initializing an iterator) and support for intermediary assignment or increase/decrease (oftenly used to change the iterator).
+The for instruction is a repetitive statement with initial check which will execute a specific statement multiple times until a given condition evaluates to true. Note that the condition provided should always evaluate to a bool value, otherwise an error will be displayed. The statement can be of any type as there is no restriction over it (the statement can be even a compound instruction which is in fact recommended). Comparing to a while instruction, the for instruction also provides support for initial assignment (oftenly used for initializing an iterator) and support for intermediary assignment or increase/decrease (oftenly used to change the iterator).
 
 <table border="1">
 
@@ -5928,13 +5928,7 @@ The for instruction is a repetitive statement with initial check which will exec
 
 <tr>
 
-<td>`for (initial-assign; bool-expression; intermediary-assign) statement`</td>
-
-</tr>
-
-<tr>
-
-<td>`for (initial-assign; bool-expression; increase/decrease) statement`</td>
+<td>for (initial-expression; bool-expression; intermediary-expression) statement</td>
 
 </tr>
 
@@ -5943,15 +5937,13 @@ The for instruction is a repetitive statement with initial check which will exec
 </table>
 
 **Bool-expression:**  
-The bool-expression component refers to the condition used for the for instruction. It is clear the fact that this expression should evaluate to a bool value. At first, the `initial-assign` is executed. Before the first iteration, the expression is evaluated. In case it evaluates to `true` then the statement is executed. Otherwise the process is halted and the for instruction is skipped. After each iteration, the condition is re-evaluated following the same behavior: if the condition evaluates to `true` the next iteration is triggered. Otherwise, the looping process ends and the while instruction is skipped. Note that before the expression is re-evaluated, the `intermediary-assign` is executed.  
-**Initial-assign:**  
-The initial assign is used in order to assign to an eventual iterator a value. This will be executed before anything else. Note that the initial assign can be omitted.  
-**Intermediary-assign:**  
-The intermediary assign is executed after each loop before the expression is re-evaluated. This should be used in order to change the iterator in a more complex way than an increase/decrease (which can be done with the other syntax version).  
-**Increase/Decrease:**  
-The increase/decrease is semantically the same thing as a intermediary-assign. Instead of using the assignment specific syntax, this component implies that one can change the iterator with a simple increase/decrease operator.  
+The bool-expression component refers to the condition used for the for instruction. It is clear the fact that this expression should evaluate to a bool value. At first, the initial-assign is executed. Before the first iteration, the expression is evaluated. In case it evaluates to true then the statement is executed. Otherwise the process is halted and the for instruction is skipped. After each iteration, the condition is re-evaluated following the same behavior: if the condition evaluates to true the next iteration is triggered. Otherwise, the looping process ends and the while instruction is skipped. Note that before the expression is re-evaluated, the intermediary-assign is executed.  
+**Initial-expression:**  
+The initial expression is used in order to assign to an eventual iterator a value. This will be executed before anything else. Note that the initial assign can be omitted.  
+**Intermediary-expression:**  
+The intermediary expression is executed after each loop before the expression is re-evaluated. This should be used in order to change the iterator in a more complex way than an increase/decrease (which can be done with the other syntax version).
 **Statement:**  
-Statement refers to the component which should be executed every time the expression evaluates to `true`. Note that the statement can be of any kind. Due to instruction's definition, there are cases in which this `statement` will never be executed.  
+Statement refers to the component which should be executed every time the expression evaluates to true. Note that the statement can be of any kind. Due to instruction's definition, there are cases in which this statement will never be executed.  
 **Examples:**
 
 <table border="1">
@@ -5970,48 +5962,48 @@ Statement refers to the component which should be executed every time the expres
 
 <tr>
 
-<td>`s |-> 0`</td>
+<td>s |-> 0</td>
 
-<td>`for(i = 1; i <= 10; i++)  
-   s += i;`</td>
+<td>for(i = 1; i <= 10; i++)  
+   s += i;</td>
 
-<td>`s |-> 55  
-i |-> 11`</td>
-
-</tr>
-
-<tr>
-
-<td>`s |-> 0`</td>
-
-<td>`for(; s < 10; s++)  
-   s *= 2;`</td>
-
-<td>`s |-> 15`</td>
+<td>s |-> 55  
+i |-> 11</td>
 
 </tr>
 
 <tr>
 
-<td>`s |-> 0`</td>
+<td>s |-> 0</td>
 
-<td>`for(i = 1; i <= 10; i += 2)  
-   s += i;`</td>
+<td>for(; s < 10; s++)  
+   s *= 2;</td>
 
-<td>`s |-> 25  
-i |-> 11`</td>
+<td>s |-> 15</td>
 
 </tr>
 
 <tr>
 
-<td>`s |-> 0`</td>
+<td>s |-> 0</td>
 
-<td>`for(i = 1; i != 5 && i < 100; i++)  
-   s += i;`</td>
+<td>for(i = 1; i <= 10; i += 2)  
+   s += i;</td>
 
-<td>`s |-> 10  
-i |-> 5`</td>
+<td>s |-> 25  
+i |-> 11</td>
+
+</tr>
+
+<tr>
+
+<td>s |-> 0</td>
+
+<td>for(i = 1; i != 5 && i < 100; i++)  
+   s += i;</td>
+
+<td>s |-> 10  
+i |-> 5</td>
 
 </tr>
 
@@ -6019,26 +6011,26 @@ i |-> 5`</td>
 
 <td></td>
 
-<td>`for(s = 0; false; s = 10)  
-   s += 2;`</td>
+<td>for(s = 0; false; s = 10)  
+   s += 2;</td>
 
-<td>`s |-> 0`</td>
+<td>s |-> 0</td>
 
 </tr>
 
 <tr>
 
-<td>`s |-> 0`</td>
+<td>s |-> 0</td>
 
-<td>`for(i = 10; i >= 1; i--)  
+<td>for(i = 10; i >= 1; i--)  
 {  
    s += i;  
    s *= 2;  
 }  
-`</td>
+</td>
 
-<td>`s |-> 18434  
-i |-> 0`</td>
+<td>s |-> 18434  
+i |-> 0</td>
 
 </tr>
 
@@ -6066,7 +6058,7 @@ The foreach instruction is a repetitive statement which does not depend upon a g
 
 <tr>
 
-<td>`foreach id in iterable statement`</td>
+<td>foreach id from iterable statement</td>
 
 </tr>
 
@@ -6079,7 +6071,7 @@ The id represent the variable which is meant to be used in order to access the g
 **Iterable:**  
 The iterable component represent the value which is meant to be iterated. There are only three data type values which are eligible for this operation: array, list and set. The order in which the elements will be iterated depends upon the way in which they are stored. For the array and list data types, the elements will be iterated normally from the lower index to the higher index. The sets however are iterated randomly (however, multiple iterations can iterate the set in the same order).  
 **Statement:**  
-Statement refers to the component which will be executed multiple types. Note that there is no limitation on the type of the statement (it can be a compound instruction). The number of executions is equal to the size of the iterated value. Each iteration will change the environment (as the iterator itself will be changed) so the statement will work on different values of `id` each time.  
+Statement refers to the component which will be executed multiple types. Note that there is no limitation on the type of the statement (it can be a compound instruction). The number of executions is equal to the size of the iterated value. Each iteration will change the environment (as the iterator itself will be changed) so the statement will work on different values of id each time.  
 **Examples:**
 
 <table border="1">
@@ -6098,60 +6090,60 @@ Statement refers to the component which will be executed multiple types. Note th
 
 <tr>
 
-<td>`A |-> [1, 2, 3]  
-s |-> 0`</td>
+<td>A |-> [1, 2, 3]  
+s |-> 0</td>
 
-<td>`foreach x in A  
-   s += x;`</td>
+<td>foreach x from A  
+   s += x;</td>
 
-<td>`A |-> [1, 2, 3]  
+<td>A |-> [1, 2, 3]  
 s |-> 6  
-x |-> 3`</td>
+x |-> 3</td>
 
 </tr>
 
 <tr>
 
-<td>`s |-> 0`</td>
+<td>s |-> 0</td>
 
-<td>`foreach x in {5, 2, 3, 4}  
-   s = s * 10 + x;`</td>
+<td>foreach x from {5, 2, 3, 4}  
+   s = s * 10 + x;</td>
 
-<td>`s |-> 2354  
-x |-> 4`</td>
+<td>s |-> 2354  
+x |-> 4</td>
 
 </tr>
 
 <tr>
 
-<td>`s |-> 0`</td>
+<td>s |-> 0</td>
 
-<td>`foreach x in <5, 2, 3, 4>  
+<td>foreach x from <5, 2, 3, 4>  
 {  
    s = s * 10 + x;  
    A[x] = 1;  
-}`</td>
+}</td>
 
-<td>`A |-> [?, ?, 1, 1, 1, 1]  
+<td>A |-> [?, ?, 1, 1, 1, 1]  
 s |-> 5234  
-x |-> 4`</td>
+x |-> 4</td>
 
 </tr>
 
 <tr>
 
-<td>`s |-> 0  
-A |-> [0, 0, 0, 0, 0]`</td>
+<td>s |-> 0  
+A |-> [0, 0, 0, 0, 0]</td>
 
-<td>`foreach x in {1, 2, 3} U {2, 3, 4}  
+<td>foreach x from {1, 2, 3} U {2, 3, 4}  
 {  
    s += x;  
    A[x]++;  
-}`</td>
+}</td>
 
-<td>`A |-> [0, 1, 1, 1, 1]  
+<td>A |-> [0, 1, 1, 1, 1]  
 s |-> 10  
-x |-> 1`</td>
+x |-> 1</td>
 
 </tr>
 
@@ -6179,13 +6171,13 @@ The break and continue instructions are not repetitive statements themselves. Th
 
 <tr>
 
-<td>`continue;`</td>
+<td>continue;</td>
 
 </tr>
 
 <tr>
 
-<td>`break;`</td>
+<td>break;</td>
 
 </tr>
 
@@ -6211,45 +6203,45 @@ The break and continue instructions are not repetitive statements themselves. Th
 
 <tr>
 
-<td>`s |-> 0`</td>
+<td>s |-> 0</td>
 
-<td>`while (s < 10)  
+<td>while (s < 10)  
 {  
    s++;  
    if (s == 5)  
    {  
       break;  
    }  
-}`</td>
+}</td>
 
-<td>`s |-> 5`</td>
+<td>s |-> 5</td>
 
 </tr>
 
 <tr>
 
-<td>`s |-> 0`</td>
+<td>s |-> 0</td>
 
-<td>`for (i = 1; i < 5; i++)  
+<td>for (i = 1; i < 5; i++)  
 {  
    if (i == 3)  
    {  
       continue;  
    }  
    s = s * 10 + i;  
-}`</td>
+}</td>
 
-<td>`s |-> 124  
-i |-> 5`</td>
+<td>s |-> 124  
+i |-> 5</td>
 
 </tr>
 
 <tr>
 
-<td>`s |-> 0  
-i |-> 1`</td>
+<td>s |-> 0  
+i |-> 1</td>
 
-<td>`do  
+<td>do  
 {  
    if (i == 3)  
    {  
@@ -6258,19 +6250,19 @@ i |-> 1`</td>
    s = s * 10 + i;  
    i++;  
 }  
-while (i < 5);`</td>
+while (i < 5);</td>
 
-<td>`s |-> 12  
-i |-> 3`</td>
+<td>s |-> 12  
+i |-> 3</td>
 
 </tr>
 
 <tr>
 
-<td>`s |-> 0  
-i |-> 1`</td>
+<td>s |-> 0  
+i |-> 1</td>
 
-<td>`repeat  
+<td>repeat  
 {  
    i++;  
    if (i == 3)  
@@ -6279,30 +6271,30 @@ i |-> 1`</td>
    }  
    s = s * 10 + i;  
 }  
-until (i == 5);`</td>
+until (i == 5);</td>
 
-<td>`s |-> 245  
-i |-> 5`</td>
+<td>s |-> 245  
+i |-> 5</td>
 
 </tr>
 
 <tr>
 
-<td>`s |-> 0  
-A |-> [5, 7, 2, 3, 9]`</td>
+<td>s |-> 0  
+A |-> [5, 7, 2, 3, 9]</td>
 
-<td>`foreach x in A  
+<td>foreach x in A  
 {  
    if (i == 3)  
    {  
       break;  
    }  
    s = s * 10 + x;  
-}`</td>
+}</td>
 
-<td>`A |-> [5, 7, 2, 3, 9]  
+<td>A |-> [5, 7, 2, 3, 9]  
 s |-> 572  
-x |-> 3`</td>
+x |-> 3</td>
 
 </tr>
 
@@ -6336,13 +6328,13 @@ The choose statement is the main tool to trigger a nondeterministic execution. A
 
 <tr>
 
-<td>`choose id in iterable;`</td>
+<td>choose id from iterable;</td>
 
 </tr>
 
 <tr>
 
-<td>`choose id in iterable s.t. expression;`</td>
+<td>choose id from iterable s.t. expression;</td>
 
 </tr>
 
@@ -6350,13 +6342,13 @@ The choose statement is the main tool to trigger a nondeterministic execution. A
 
 </table>
 
-We can consider the first syntax version as a sugar syntax for the case when one doesn't want to put constraints on the selected element: `choose id in iterable s.t. true;` is equivalent to `choose id in iterable;`  
+We can consider the first syntax version as a sugar syntax for the case when one doesn't want to put constraints on the selected element: choose id in iterable s.t. true; is equivalent to choose id in iterable;  
 **Id:**  
 The id is the component which defines the variable which will be used to store the chosen value selected by the choose statement from the iterable value.  
 **Iterable:**  
 The iterable is a compound data type value which can be normally iterated and is valid for such operation: array, list and set. The data type used for this is totally irrelevant. However, an empty iterable will always cause a failure in the execution. For the choose to succeed, one should provide a non-empty iterable which eventually has at least one element satisfying the such that clause.  
 **Expression:**  
-The expression is not mandatory as it can be seen in the first syntax version. If such expression is defined, the choose statement will only assign the given variable a value which also makes the expression evaluate to `true`. If the expression invalidates all the elements from the list, the execution will fail.  
+The expression is not mandatory as it can be seen in the first syntax version. If such expression is defined, the choose statement will only assign the given variable a value which also makes the expression evaluate to true. If the expression invalidates all the elements from the list, the execution will fail.  
 **Examples:**
 
 <table border="1">
@@ -6379,36 +6371,11 @@ The expression is not mandatory as it can be seen in the first syntax version. I
 
 <td></td>
 
-<td>`choose x in {1, 2, 3} U {2, 3, 4};`</td>
+<td>choose x in {1, 2, 3} U {2, 3, 4};</td>
 
-<td>`x |-> 3`</td>
+<td>x |-> 3</td>
 
-<td>`success`</td>
-
-</tr>
-
-<tr>
-
-<td></td>
-
-<td>`choose x in {};`</td>
-
-<td></td>
-
-<td>`failure`</td>
-
-</tr>
-
-<tr>
-
-<td>`A |-> [1, 2, 3, 4, 5]`</td>
-
-<td>`choose x in A;`</td>
-
-<td>`A |-> [1, 2, 3, 4, 5]  
-x |-> 1`</td>
-
-<td>`success`</td>
+<td>success</td>
 
 </tr>
 
@@ -6416,11 +6383,24 @@ x |-> 1`</td>
 
 <td></td>
 
-<td>`choose x in <1..10> s.t. x % 2 == 0;`</td>
+<td>choose x in {};</td>
 
-<td>`x |-> 6`</td>
+<td></td>
 
-<td>`success`</td>
+<td>failure</td>
+
+</tr>
+
+<tr>
+
+<td>A |-> [1, 2, 3, 4, 5]</td>
+
+<td>choose x in A;</td>
+
+<td>A |-> [1, 2, 3, 4, 5]  
+x |-> 1</td>
+
+<td>success</td>
 
 </tr>
 
@@ -6428,23 +6408,11 @@ x |-> 1`</td>
 
 <td></td>
 
-<td>`choose x in {1, 3, 5, 7} s.t. x % 2 == 0;`</td>
+<td>choose x in <1..10> s.t. x % 2 == 0;</td>
 
-<td></td>
+<td>x |-> 6</td>
 
-<td>`failure`</td>
-
-</tr>
-
-<tr>
-
-<td></td>
-
-<td>`choose x in <1..10> s.t. x % 2 == 1;`</td>
-
-<td>`x |-> 5`</td>
-
-<td>`success`</td>
+<td>success</td>
 
 </tr>
 
@@ -6452,11 +6420,35 @@ x |-> 1`</td>
 
 <td></td>
 
-<td>`choose x in [4, 3, 2, 1] s.t. x > 4;`</td>
+<td>choose x in {1, 3, 5, 7} s.t. x % 2 == 0;</td>
 
 <td></td>
 
-<td>`failure`</td>
+<td>failure</td>
+
+</tr>
+
+<tr>
+
+<td></td>
+
+<td>choose x in <1..10> s.t. x % 2 == 1;</td>
+
+<td>x |-> 5</td>
+
+<td>success</td>
+
+</tr>
+
+<tr>
+
+<td></td>
+
+<td>choose x in [4, 3, 2, 1] s.t. x > 4;</td>
+
+<td></td>
+
+<td>failure</td>
 
 </tr>
 
@@ -6484,13 +6476,13 @@ The success and failure statements are used to halt the entire execution of a pr
 
 <tr>
 
-<td>`failure;`</td>
+<td>failure;</td>
 
 </tr>
 
 <tr>
 
-<td>`success;`</td>
+<td>success;</td>
 
 </tr>
 
@@ -6520,16 +6512,16 @@ The success and failure statements are used to halt the entire execution of a pr
 
 <td></td>
 
-<td>`choose x in {1, 2, 3, 4};  
+<td>choose x in {1, 2, 3, 4};  
 if (x <= 2)  
    failure;  
 a = x;  
 x = -2;  
-success;`</td>
+success;</td>
 
-<td>`x |-> 1`</td>
+<td>x |-> 1</td>
 
-<td>`failure`</td>
+<td>failure</td>
 
 </tr>
 
@@ -6537,17 +6529,17 @@ success;`</td>
 
 <td></td>
 
-<td>`choose x in {1, 2, 3, 4};  
+<td>choose x in {1, 2, 3, 4};  
 if (x <= 2)  
    failure;  
 a = x;  
 x = -2;  
-success;`</td>
+success;</td>
 
-<td>`a |-> 3  
-x |-> -2`</td>
+<td>a |-> 3  
+x |-> -2</td>
 
-<td>`success`</td>
+<td>success</td>
 
 </tr>
 
@@ -6567,7 +6559,7 @@ x |-> -2`</td>
 
 #### 2.6.6.1 Random builtin function
 
-Beside the classic [builtin functions](#builtin-functions), which are used in deterministic executions, the `random` builtin function is the main way to trigger a probabilistic execution. It is used to get a number in a specified range with uniform distribution. That being said, this is a returning function so it should be used inside expressions.  
+Beside the classic [builtin functions](#builtin-functions), which are used in deterministic executions, the random builtin function is the main way to trigger a probabilistic execution. It is used to get a number in a specified range with uniform distribution. That being said, this is a returning function so it should be used inside expressions.  
 
 <table border="1">
 
@@ -6581,7 +6573,7 @@ Beside the classic [builtin functions](#builtin-functions), which are used in de
 
 <tr>
 
-<td>`random(right-limit)`</td>
+<td>random(right-limit)</td>
 
 </tr>
 
@@ -6611,9 +6603,9 @@ This limit represents the upper bound of the selection interval. Note that the l
 
 <td></td>
 
-<td>`x = random(5);`</td>
+<td>x = random(5);</td>
 
-<td>`x |-> 1 with 20% probability`</td>
+<td>x |-> 1 with 20% probability</td>
 
 </tr>
 
@@ -6621,20 +6613,20 @@ This limit represents the upper bound of the selection interval. Note that the l
 
 <td></td>
 
-<td>`x = random(5);`</td>
+<td>x = random(5);</td>
 
-<td>`x |-> 4 with 20% probability`</td>
+<td>x |-> 4 with 20% probability</td>
 
 </tr>
 
 <tr>
 
-<td>`a |-> 1`</td>
+<td>a |-> 1</td>
 
-<td>`c = random(a);`</td>
+<td>c = random(a);</td>
 
-<td>`a |-> 1  
-c |-> 1 with 100% probability`</td>
+<td>a |-> 1  
+c |-> 1 with 100% probability</td>
 
 </tr>
 
@@ -6662,13 +6654,13 @@ The uniform instruction is the probabilistic version of the nondeterministic cho
 
 <tr>
 
-<td>`uniform id in iterable;`</td>
+<td>uniform id from iterable;</td>
 
 </tr>
 
 <tr>
 
-<td>`uniform id in iterable s.t. expression;`</td>
+<td>uniform id from iterable s.t. expression;</td>
 
 </tr>
 
@@ -6676,13 +6668,13 @@ The uniform instruction is the probabilistic version of the nondeterministic cho
 
 </table>
 
-We can consider the first syntax version as a sugar syntax for the case when one doesn't want to put constraints on the selected element: `uniform id in iterable s.t. true;` is equivalent to `uniform id in iterable;`  
+We can consider the first syntax version as a sugar syntax for the case when one doesn't want to put constraints on the selected element: uniform id in iterable s.t. true; is equivalent to uniform id in iterable;  
 **Id:**  
 The id is the component which defines the variable which will be used to store the value selected by the uniform statement from the iterable value.  
 **Iterable:**  
 The iterable is a compound data type value which can be normally iterated and is valid for such operation: array, list and set. The data type used for this is totally irrelevant. However, an empty iterable will always cause a failure in the execution. For the uniform to succeed, one should provide a non-empty iterable which eventually has at least one element satisfying the such that clause.  
 **Expression:**  
-The expression is not mandatory as it can be seen in the first syntax version. If such expression is defined, the uniform statement will only assign the given variable a value which also makes the expression evaluate to `true`. If the expression invalidates all elements from the list, the execution will fail.  
+The expression is not mandatory as it can be seen in the first syntax version. If such expression is defined, the uniform statement will only assign the given variable a value which also makes the expression evaluate to true. If the expression invalidates all elements from the list, the execution will fail.  
 **Examples:**
 
 <table border="1">
@@ -6703,30 +6695,20 @@ The expression is not mandatory as it can be seen in the first syntax version. I
 
 <td></td>
 
-<td>`uniform x in {1, 2, 3} U {2, 3, 4};`</td>
+<td>uniform x from {1, 2, 3} U {2, 3, 4};</td>
 
-<td>`x |-> 3 with 25% probability`</td>
-
-</tr>
-
-<tr>
-
-<td>`A |-> [1, 2, 3, 4, 5]`</td>
-
-<td>`uniform x in A;`</td>
-
-<td>`A |-> [1, 2, 3, 4, 5]  
-x |-> 1 with 20% probability`</td>
+<td>x |-> 3 with 25% probability</td>
 
 </tr>
 
 <tr>
 
-<td></td>
+<td>A |-> [1, 2, 3, 4, 5]</td>
 
-<td>`uniform x in <1..10> s.t. x % 2 == 0;`</td>
+<td>uniform x from A;</td>
 
-<td>`x |-> 6 with 20% probability`</td>
+<td>A |-> [1, 2, 3, 4, 5]  
+x |-> 1 with 20% probability</td>
 
 </tr>
 
@@ -6734,9 +6716,19 @@ x |-> 1 with 20% probability`</td>
 
 <td></td>
 
-<td>`uniform x in <1..10> s.t. x % 2 == 1;`</td>
+<td>uniform x from <1..10> s.t. x % 2 == 0;</td>
 
-<td>`x |-> 5 with 20% probability`</td>
+<td>x |-> 6 with 20% probability</td>
+
+</tr>
+
+<tr>
+
+<td></td>
+
+<td>uniform x from <1..10> s.t. x % 2 == 1;</td>
+
+<td>x |-> 5 with 20% probability</td>
 
 </tr>
 
@@ -6774,7 +6766,7 @@ This option is the most important as it defines the file which should be parsed.
 
 <tr>
 
-<td>`-a "file-path"`</td>
+<td>-a "file-path"</td>
 
 </tr>
 
@@ -6800,33 +6792,33 @@ This component should be replaced with a proper path toward a file containing an
 
 <tr>
 
-<td>`./alki.sh -a "main.alk"`</td>
+<td>./alki.sh -a "main.alk"</td>
 
-<td>the option will tell the interpreter to start interpreting the `main.alk` file (Linux/Mac)</td>
-
-</tr>
-
-<tr>
-
-<td>`./alki.sh -a "/home/user/work/main.alk"`</td>
-
-<td>the option will tell the interpreter to start interpreting the `/home/user/work/main.alk` file (Linux/Mac)</td>
+<td>the option will tell the interpreter to start interpreting the main.alk file (Linux/Mac)</td>
 
 </tr>
 
 <tr>
 
-<td>`alki.bat -a "main.alk"`</td>
+<td>./alki.sh -a "/home/user/work/main.alk"</td>
 
-<td>the option will tell the interpreter to start interpreting the `main.alk` file (Windows)</td>
+<td>the option will tell the interpreter to start interpreting the /home/user/work/main.alk file (Linux/Mac)</td>
 
 </tr>
 
 <tr>
 
-<td>`alki.bat -a "C:\work\main.alk"`</td>
+<td>alki.bat -a "main.alk"</td>
 
-<td>the option will tell the interpreter to start interpreting the `C:\work\main.alk` file (Windows)</td>
+<td>the option will tell the interpreter to start interpreting the main.alk file (Windows)</td>
+
+</tr>
+
+<tr>
+
+<td>alki.bat -a "C:\work\main.alk"</td>
+
+<td>the option will tell the interpreter to start interpreting the C:\work\main.alk file (Windows)</td>
 
 </tr>
 
@@ -6854,13 +6846,13 @@ The initial configuration option will allow the user to set a starting environme
 
 <tr>
 
-<td>`-i "configuration"`</td>
+<td>-i "configuration"</td>
 
 </tr>
 
 <tr>
 
-<td>`-i "file-path"`</td>
+<td>-i "file-path"</td>
 
 </tr>
 
@@ -6872,7 +6864,7 @@ The initial configuration option will allow the user to set a starting environme
 The configuration can be written inline. This means that the interpreter will parse the value of the option in order to retrieve the configuration. Note that no spaces should be used inside and the string quotes should be skipped using the backslash character.  
 **File-path:**  
 As an alternative, one can pass the path to a file containing the initial configuration. This is in fact the recommended version as it is more flexible in terms of syntax. The path can be either absolute or relative. If the relative path is used, the origin is the working directory.  
-Note that in the examples below, the -a option is required in order to specify an entry-point file and trigger the execution. Also, the extension for the file used as input doesn't matter (in the examples the fictive `.in` extension is used).  
+Note that in the examples below, the -a option is required in order to specify an entry-point file and trigger the execution. Also, the extension for the file used as input doesn't matter (in the examples the fictive .in extension is used).  
 **Examples:**
 
 <table border="1">
@@ -6889,7 +6881,7 @@ Note that in the examples below, the -a option is required in order to specify a
 
 <tr>
 
-<td>`./alki.sh -a "main.alk" -i "a|->12b|->15"`</td>
+<td>./alki.sh -a "main.alk" -i "a|->12b|->15"</td>
 
 <td>the option will tell the interpreter to use the specified starting configuration (Linux/Mac)</td>
 
@@ -6897,23 +6889,23 @@ Note that in the examples below, the -a option is required in order to specify a
 
 <tr>
 
-<td>`./alki.sh -a "main.alk" -i "main.in"`</td>
+<td>./alki.sh -a "main.alk" -i "main.in"</td>
 
-<td>the option will tell the interpreter to use the content in the `main.in` as starting configuration (Linux/Mac)</td>
-
-</tr>
-
-<tr>
-
-<td>`./alki.sh -a "main.alk" -i "/home/user/work/main.in"`</td>
-
-<td>the option will tell the interpreter to use the content in the `/home/user/work/main.in` as starting configuration (Linux/Mac)</td>
+<td>the option will tell the interpreter to use the content in the main.in as starting configuration (Linux/Mac)</td>
 
 </tr>
 
 <tr>
 
-<td>`alki.bat -a "main.alk" -i "a|->12b|->15"`</td>
+<td>./alki.sh -a "main.alk" -i "/home/user/work/main.in"</td>
+
+<td>the option will tell the interpreter to use the content in the /home/user/work/main.in as starting configuration (Linux/Mac)</td>
+
+</tr>
+
+<tr>
+
+<td>alki.bat -a "main.alk" -i "a|->12b|->15"</td>
 
 <td>the option will tell the interpreter to use the specified starting configuration (Windows)</td>
 
@@ -6921,17 +6913,17 @@ Note that in the examples below, the -a option is required in order to specify a
 
 <tr>
 
-<td>`alki.bat -a "main.alk" -i "main.in"`</td>
+<td>alki.bat -a "main.alk" -i "main.in"</td>
 
-<td>the option will tell the interpreter to use the content in the `main.in` as starting configuration (Windows)</td>
+<td>the option will tell the interpreter to use the content in the main.in as starting configuration (Windows)</td>
 
 </tr>
 
 <tr>
 
-<td>`alki.bat -a "main.alk" -i "C:\work\main.in"`</td>
+<td>alki.bat -a "main.alk" -i "C:\work\main.in"</td>
 
-<td>the option will tell the interpreter to use the content in the `C:\work\main.in` as starting configuration (Windows)</td>
+<td>the option will tell the interpreter to use the content in the C:\work\main.in as starting configuration (Windows)</td>
 
 </tr>
 
@@ -6959,7 +6951,7 @@ The precision option is used in order to specify the number of digits which shou
 
 <tr>
 
-<td>`-p digits`</td>
+<td>-p digits</td>
 
 </tr>
 
@@ -6985,7 +6977,7 @@ The digits component should be replaced with a valid positive integer. The numbe
 
 <tr>
 
-<td>`./alki.sh -a "main.alk" -p 2`</td>
+<td>./alki.sh -a "main.alk" -p 2</td>
 
 <td>the option will tell the interpreter to use a precision of 2 decimals after the floating point (Linux/Mac)</td>
 
@@ -6993,7 +6985,7 @@ The digits component should be replaced with a valid positive integer. The numbe
 
 <tr>
 
-<td>`./alki.sh -a "main.alk" -p 200`</td>
+<td>./alki.sh -a "main.alk" -p 200</td>
 
 <td>the option will tell the interpreter to use a precision of 200 decimals after the floating point (Linux/Mac)</td>
 
@@ -7001,7 +6993,7 @@ The digits component should be replaced with a valid positive integer. The numbe
 
 <tr>
 
-<td>`./alki.sh -a "main.alk"`</td>
+<td>./alki.sh -a "main.alk"</td>
 
 <td>the lack of this option will tell the interpreter to use a precision of 10 decimals after the floating point (Linux/Mac)</td>
 
@@ -7009,7 +7001,7 @@ The digits component should be replaced with a valid positive integer. The numbe
 
 <tr>
 
-<td>`alki.bat -a "main.alk" -p 2`</td>
+<td>alki.bat -a "main.alk" -p 2</td>
 
 <td>the option will tell the interpreter to use a precision of 2 decimals after the floating point (Windows)</td>
 
@@ -7017,7 +7009,7 @@ The digits component should be replaced with a valid positive integer. The numbe
 
 <tr>
 
-<td>`alki.bat -a "main.alk" -p 200`</td>
+<td>alki.bat -a "main.alk" -p 200</td>
 
 <td>the option will tell the interpreter to use a precision of 200 decimals after the floating point (Windows)</td>
 
@@ -7025,7 +7017,7 @@ The digits component should be replaced with a valid positive integer. The numbe
 
 <tr>
 
-<td>`alki.bat -a "main.alk"`</td>
+<td>alki.bat -a "main.alk"</td>
 
 <td>the lack of this option will tell the interpreter to use a precision of 10 decimals after the floating point (Windows)</td>
 
@@ -7055,7 +7047,7 @@ This option is used in order to trigger the metadata showing. The metadata repre
 
 <tr>
 
-<td>`-m`</td>
+<td>-m</td>
 
 </tr>
 
@@ -7071,7 +7063,7 @@ This option is used in order to trigger the metadata showing. The metadata repre
 
 <tr>
 
-<th>Algorithm stored in `main.alk`</th>
+<th>Algorithm stored in main.alk</th>
 
 <th>Command line</th>
 
@@ -7083,107 +7075,107 @@ This option is used in order to trigger the metadata showing. The metadata repre
 
 <tr>
 
-<td>`a = 8;  
+<td>a = 8;  
 b = 10;  
 c = a * b;  
-print("abc");`</td>
+print("abc");</td>
 
-<td>`./alki.sh -a "main.alk" -m`</td>
+<td>./alki.sh -a "main.alk" -m</td>
 
 <td>Linux/Mac</td>
 
-<td>`"abc"  
+<td>"abc"  
 a |-> 8  
 b |-> 10  
-c |-> 80`</td>
+c |-> 80</td>
 
 </tr>
 
 <tr>
 
-<td>`a = 8;  
+<td>a = 8;  
 choose x in [1..a];  
-print(x);`</td>
+print(x);</td>
 
-<td>`./alki.sh -a "main.alk" -m`</td>
+<td>./alki.sh -a "main.alk" -m</td>
 
 <td>Linux/Mac</td>
 
-<td>`5  
+<td>5  
 a |-> 8  
 x |-> 5  
-Note that the executed algorithm is nondeterministic.`</td>
+Note that the executed algorithm is nondeterministic.</td>
 
 </tr>
 
 <tr>
 
-<td>`a = 8;  
+<td>a = 8;  
 x = random(a);  
-print(x);`</td>
+print(x);</td>
 
-<td>`./alki.sh -a "main.alk" -m`</td>
+<td>./alki.sh -a "main.alk" -m</td>
 
 <td>Linux/Mac</td>
 
-<td>`5  
+<td>5  
 a |-> 8  
 x |-> 5  
 Note that the executed algorithm is probabilistic.  
-The probability for this execution is: 0.125`</td>
+The probability for this execution is: 0.125</td>
 
 </tr>
 
 <tr>
 
-<td>`a = 8;  
+<td>a = 8;  
 b = 10;  
 c = a * b;  
-print("abc");`</td>
+print("abc");</td>
 
-<td>`alki.bat -a "main.alk" -m`</td>
+<td>alki.bat -a "main.alk" -m</td>
 
 <td>Windows</td>
 
-<td>`"abc"  
+<td>"abc"  
 a |-> 8  
 b |-> 10  
-c |-> 80`</td>
+c |-> 80</td>
 
 </tr>
 
 <tr>
 
-<td>`a = 8;  
+<td>a = 8;  
 choose x in [1..a];  
-print(x);`</td>
+print(x);</td>
 
-<td>`alki.bat -a "main.alk" -m`</td>
+<td>alki.bat -a "main.alk" -m</td>
 
 <td>Windows</td>
 
-<td>`5  
+<td>5  
 a |-> 8  
 x |-> 5  
-Note that the executed algorithm is nondeterministic.`</td>
+Note that the executed algorithm is nondeterministic.</td>
 
 </tr>
 
 <tr>
 
-<td>`a = 8;  
+<td>a = 8;  
 x = random(a);  
-print(x);`</td>
+print(x);</td>
 
-<td>`alki.bat -a "main.alk" -m`</td>
+<td>alki.bat -a "main.alk" -m</td>
 
 <td>Windows</td>
 
-<td>`5  
+<td>5  
 a |-> 8  
 x |-> 5  
 Note that the executed algorithm is probabilistic.  
-The probability for this execution is: 0.125`</td>
+The probability for this execution is: 0.125</td>
 
 </tr>
 
@@ -7211,7 +7203,7 @@ This option allows the increasing of the maximum allocation size of one compound
 
 <tr>
 
-<td>`-z size`</td>
+<td>-z size</td>
 
 </tr>
 
@@ -7237,7 +7229,7 @@ The size component should be replaced with a valid positive integer number which
 
 <tr>
 
-<td>`./alki.sh -a "main.alk" -z 2`</td>
+<td>./alki.sh -a "main.alk" -z 2</td>
 
 <td>the option will tell the interpreter to allow the compound data values to store at most two elements (Linux/Mac)</td>
 
@@ -7245,7 +7237,7 @@ The size component should be replaced with a valid positive integer number which
 
 <tr>
 
-<td>`./alki.sh -a "main.alk" -p 2000000000`</td>
+<td>./alki.sh -a "main.alk" -p 2000000000</td>
 
 <td>the option will tell the interpreter to allow the compound data values to store at most 2 billion elements (Linux/Mac)</td>
 
@@ -7253,7 +7245,7 @@ The size component should be replaced with a valid positive integer number which
 
 <tr>
 
-<td>`./alki.sh -a "main.alk"`</td>
+<td>./alki.sh -a "main.alk"</td>
 
 <td>the lac of this option will tell the interpreter to allow the compound data values to store at most 1 billion elements (Linux/Mac)</td>
 
@@ -7261,7 +7253,7 @@ The size component should be replaced with a valid positive integer number which
 
 <tr>
 
-<td>`alki.bat -a "main.alk" -p 2`</td>
+<td>alki.bat -a "main.alk" -p 2</td>
 
 <td>the option will tell the interpreter to allow the compound data values to store at most two elements (Windows)</td>
 
@@ -7269,7 +7261,7 @@ The size component should be replaced with a valid positive integer number which
 
 <tr>
 
-<td>`alki.bat -a "main.alk" -p 2000000000`</td>
+<td>alki.bat -a "main.alk" -p 2000000000</td>
 
 <td>the option will tell the interpreter to allow the compound data values to store at most 2 billion elements (Windows)</td>
 
@@ -7277,7 +7269,7 @@ The size component should be replaced with a valid positive integer number which
 
 <tr>
 
-<td>`alki.bat -a "main.alk"`</td>
+<td>alki.bat -a "main.alk"</td>
 
 <td>the lack of this option will tell the interpreter to allow the compound data values to store at most 1 billion elements (Windows)</td>
 
@@ -7307,7 +7299,7 @@ The exhaustive execution option is a very powerful feature of Alk. It allows the
 
 <tr>
 
-<td>`-e`</td>
+<td>-e</td>
 
 </tr>
 
@@ -7323,7 +7315,7 @@ Note that the output is grouped for each execution, this means that the written 
 
 <tr>
 
-<th>Algorithm in `main.alk`</th>
+<th>Algorithm in main.alk</th>
 
 <th>Command line</th>
 
@@ -7335,11 +7327,11 @@ Note that the output is grouped for each execution, this means that the written 
 
 <tr>
 
-<td>`a = 4;  
+<td>a = 4;  
 choose x in [1..a];  
-print(x);`</td>
+print(x);</td>
 
-<td>`./alki.sh -a "main.alk" -e`</td>
+<td>./alki.sh -a "main.alk" -e</td>
 
 <td>Linux/Mac</td>
 
@@ -7356,12 +7348,12 @@ Note that the executed algorithm is nondeterministic.</td>
 
 <tr>
 
-<td>`choose x in [1..3];  
+<td>choose x in [1..3];  
 for (i=0; i < pow(10, 4) * x; i++)  
    continue;  
-print(x);`</td>
+print(x);</td>
 
-<td>`./alki.sh -a "main.alk" -e`</td>
+<td>./alki.sh -a "main.alk" -e</td>
 
 <td>Linux/Mac</td>
 
@@ -7376,11 +7368,11 @@ Note that the executed algorithm is nondeterministic.</td>
 
 <tr>
 
-<td>`a = 4;  
+<td>a = 4;  
 choose x in [1..a];  
-print(x);`</td>
+print(x);</td>
 
-<td>`alki.bat -a "main.alk" -e`</td>
+<td>alki.bat -a "main.alk" -e</td>
 
 <td>Windows</td>
 
@@ -7397,12 +7389,12 @@ Note that the executed algorithm is nondeterministic.</td>
 
 <tr>
 
-<td>`choose x in [1..3];  
+<td>choose x in [1..3];  
 for (i=0; i < pow(10, 4) * x; i++)  
    continue;  
-print(x);`</td>
+print(x);</td>
 
-<td>`alki.bat -a "main.alk" -e`</td>
+<td>alki.bat -a "main.alk" -e</td>
 
 <td>Windows</td>
 
@@ -7439,13 +7431,13 @@ The help and version options are used in order to retrieve some information not 
 
 <tr>
 
-<td>`-h`</td>
+<td>-h</td>
 
 </tr>
 
 <tr>
 
-<td>`-v`</td>
+<td>-v</td>
 
 </tr>
 
@@ -7469,7 +7461,7 @@ The help and version options are used in order to retrieve some information not 
 
 <tr>
 
-<td>`./alki.sh -h`</td>
+<td>./alki.sh -h</td>
 
 <td>this will show the list of options and how they should be used (Linux/Mac)</td>
 
@@ -7477,7 +7469,7 @@ The help and version options are used in order to retrieve some information not 
 
 <tr>
 
-<td>`./alki.sh -v`</td>
+<td>./alki.sh -v</td>
 
 <td>this will show the version of the used Alk (Linux/Mac)</td>
 
@@ -7485,7 +7477,7 @@ The help and version options are used in order to retrieve some information not 
 
 <tr>
 
-<td>`alki.bat -h`</td>
+<td>alki.bat -h</td>
 
 <td>this will show the list of options and how they should be used (Windows)</td>
 
@@ -7493,7 +7485,7 @@ The help and version options are used in order to retrieve some information not 
 
 <tr>
 
-<td>`alki.bat -v`</td>
+<td>alki.bat -v</td>
 
 <td>this will show the version of the used Alk (Windows)</td>
 
