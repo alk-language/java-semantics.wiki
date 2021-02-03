@@ -19,7 +19,7 @@
                 *   [2.3.1b.1 Array](#231b1-array)
                 *   [2.3.1b.2 List](#231b2-list)
                 *   [2.3.1b.3 Set](#231b3-set)
-                *   [2.3.1b.3 Structure](#231b3-structure)
+                *   [2.3.1b.4 Structure](#231b4-structure)
         *   [2.3.2 Data type operators](#232-data-type-operators)
             *   [2.3.2.1 Unary](#2321-unary)
             *   [2.3.2.2 Increment/Decrement](#2322-increment-decrement)
