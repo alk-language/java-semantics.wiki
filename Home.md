@@ -4,7 +4,7 @@
 
 *   [1 Introduction](#1-introduction)
     *   [1.1 Language motivation](#11-language-motivation)
-    *   [1.2 Configuration Principle](#12-configuration-priciple)
+    *   [1.2 Configuration Principle](#12-configuration-principle)
 *   [2 Language](#2-language)
     *   [2.1 Keywords](#21-keywords)
     *   [2.2 Preprocessing](#22-preprocessing)
