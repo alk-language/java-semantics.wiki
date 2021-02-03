@@ -2,14 +2,14 @@
 
 <div id="toc_container">
 
-*   [1 Introduction](#introduction)
-    *   [1.1 Language motivation](#introduction_1)
-    *   [1.2 Configuration Principle](#introduction_2)
-*   [2 Language](#language)
-    *   [2.1 Keywords](#keywords)
-    *   [2.2 Preprocessing](#preprocessing)
-    *   [2.3 Expressions](#expressions)
-        *   [2.3.1 Data type values](#data-types)
+*   [1 Introduction](#1-introduction)
+    *   [1.1 Language motivation](#11-introduction)
+    *   [1.2 Configuration Principle](#12-introduction)
+*   [2 Language](#2-language)
+    *   [2.1 Keywords](#21-keywords)
+    *   [2.2 Preprocessing](#22-preprocessing)
+    *   [2.3 Expressions](#23-expressions)
+        *   [2.3.1 Data type values](#231-data-types)
             *   [2.3.1a Simple data type values](#simple-types)
                 *   [2.3.1a.1 Integer](#integer)
                 *   [2.3.1a.2 Float](#float)
