@@ -3131,7 +3131,7 @@ Note than any kind of value is valid for the print function as all data types do
 
 <td>String</td>
 
-<td>print("abc") prints true</td>
+<td>print("abc") prints "abc"</td>
 
 </tr>
 
