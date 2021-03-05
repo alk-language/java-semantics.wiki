@@ -33,8 +33,7 @@
             *   [2.3.3.2 Conversion](#2332-conversion)
             *   [2.3.3.3 String based](#2333-string-based)
             *   [2.3.3.4 IO](#2334-io)
-            *   [2.3.3.5 Probabilistic](#2335-probabilistic)
-            *   [2.3.3.6 Structural](#2336-structural)
+            *   [2.3.3.5 Structural](#2335-structural)
         *   [2.3.4 Builtin Methods](#234-builtin-methods)
             *   [2.3.4.1 Query](#2341-query)
             *   [2.3.4.2 Update](#2342-update)
@@ -66,12 +65,11 @@
             *   [2.6.4.4 For instruction](#2644-for-instruction)
             *   [2.6.4.5 Foreach instruction](#2645-foreach-instruction)
             *   [2.6.4.6 Break and continue instructions](#2646-break-and-continue-instruction)
-        *   [2.6.5 Nondeterministic instructions](#265-nondeterministic-instructions)
+        *   [2.6.5 Nondeterministic statements](#265-nondeterministic-instructions)
             *   [2.6.5.1 Choose/s.t. instruction](#2651-choosesuch-that-instruction)
             *   [2.6.5.2 Success and failure instructions](#2652-success-and-failure-instructions)
         *   [2.6.6 Probabilistic instructions](#266-probabilistic-instructions)
-            *   [2.6.6.1 Random builtin function](#2661-random-builtin-function)
-            *   [2.6.6.2 Uniform instruction](#2662-uniform-instruction)
+            *   [2.6.6.1 Uniform instruction](#2661-uniform-instruction)
 *   [3 Options](#3-options)
     *   [3.1 Setting the algorithm to be run](#31-setting-the-algorithm-to-be-run)
     *   [3.2 Setting the initial configuration](#32-setting-the-initial-configuration)
@@ -3175,70 +3173,10 @@ Note than any kind of value is valid for the print function as all data types do
 
 <section id="probabilistic-functions">
 
-#### 2.3.3.5 Probabilistic
-
-There is only one probabilistic function which is used to randomly generate an integer value using an uniform distribution. The table below explains the behavior of the probabilistic builtin function when the integer value a is used.
-
-<table border="1">
-
-<tbody>
-
-<tr>
-
-<th>Builtin Function</th>
-
-<th>Representation</th>
-
-<th>Description</th>
-
-</tr>
-
-<tr>
-
-<td>Random</td>
-
-<td>random(a)</td>
-
-<td>Returns a random integer number which is strictly less than a and greater than or equal to 0</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-Note than only integer values are valid for the operand. Also, the use of this function triggers an probabilistic execution.  
-**Examples:**
-
-<table border="1">
-
-<tbody>
-
-<tr>
-
-<th>Data type</th>
-
-<th>Print</th>
-
-</tr>
-
-<tr>
-
-<td>Integer</td>
-
-<td>random(4) returns a value in {0, 1, 2, 3} with uniform probability</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-</section>
 
 <section id="structural-functions">
 
-#### 2.3.3.6 Structural
+#### 2.3.3.5 Structural
 
 There is only one structural function which is used to compute a set containing a single element. The table below explains the behavior of the structural builtin function when the value a is used.
 
@@ -6553,92 +6491,13 @@ x |-> -2</td>
 
 ### 2.6.6 Probabilistic instructions
 
-<section id="random-function">
 
-#### 2.6.6.1 Random builtin function
-
-Beside the classic [builtin functions](#builtin-functions), which are used in deterministic executions, the random builtin function is the main way to trigger a probabilistic execution. It is used to get a number in a specified range with uniform distribution. That being said, this is a returning function so it should be used inside expressions.  
-
-<table border="1">
-
-<tbody>
-
-<tr>
-
-<th>Syntax</th>
-
-</tr>
-
-<tr>
-
-<td>random(right-limit)</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-**Right-limit**  
-This limit represents the upper bound of the selection interval. Note that the lower bound is always 1.  
-**Examples:**
-
-<table border="1">
-
-<tbody>
-
-<tr>
-
-<th>Initial configuration</th>
-
-<th>Random Function</th>
-
-<th>Final configuration (nondeterministic)</th>
-
-</tr>
-
-<tr>
-
-<td></td>
-
-<td>x = random(5);</td>
-
-<td>x |-> 1 with 20% probability</td>
-
-</tr>
-
-<tr>
-
-<td></td>
-
-<td>x = random(5);</td>
-
-<td>x |-> 4 with 20% probability</td>
-
-</tr>
-
-<tr>
-
-<td>a |-> 1</td>
-
-<td>c = random(a);</td>
-
-<td>a |-> 1  
-c |-> 1 with 100% probability</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-</section>
 
 <section id="uniform-instruction">
 
-#### 2.6.6.2 Uniform instruction
+#### 2.6.6.1 Uniform instruction
 
-The uniform instruction is the probabilistic version of the nondeterministic choose statement. The uniform instruction itself has the same syntax as the choose statement, but it used the uniform keyword in the beginning. The major difference is that this uniform statement returns a number from the given source with uniform distribution.  
+The uniform instruction is the probabilistic version of the nondeterministic choose statement. The uniform instruction itself has the same syntax as the choose statement, but it used the uniform keyword in the beginning. The major difference is that this uniform statement returns a number from the given source with uniform probabilistic distribution.  
 
 <table border="1">
 
@@ -7108,16 +6967,14 @@ Note that the executed algorithm is nondeterministic.</td>
 
 <tr>
 
-<td>a = 8;  
-x = random(a);  
+<td> uniform x from {0..7};  
 print(x);</td>
 
 <td>./alki.sh -a "main.alk" -m</td>
 
 <td>Linux/Mac</td>
 
-<td>5  
-a |-> 8  
+<td>5    
 x |-> 5  
 Note that the executed algorithm is probabilistic.  
 The probability for this execution is: 0.125</td>
@@ -7161,8 +7018,7 @@ Note that the executed algorithm is nondeterministic.</td>
 
 <tr>
 
-<td>a = 8;  
-x = random(a);  
+<td>uniform x from {0..7};  
 print(x);</td>
 
 <td>alki.bat -a "main.alk" -m</td>
@@ -7170,7 +7026,6 @@ print(x);</td>
 <td>Windows</td>
 
 <td>5  
-a |-> 8  
 x |-> 5  
 Note that the executed algorithm is probabilistic.  
 The probability for this execution is: 0.125</td>
