@@ -33,7 +33,8 @@
             *   [2.3.3.2 Conversion](#2332-conversion)
             *   [2.3.3.3 String based](#2333-string-based)
             *   [2.3.3.4 IO](#2334-io)
-            *   [2.3.3.5 Structural](#2335-structural)
+            *   [2.3.3.5 Probabilistic](#2335-probabilistic)
+            *   [2.3.3.6 Structural](#2336-structural)
         *   [2.3.4 Builtin Methods](#234-builtin-methods)
             *   [2.3.4.1 Query](#2341-query)
             *   [2.3.4.2 Update](#2342-update)
@@ -69,7 +70,8 @@
             *   [2.6.5.1 Choose/s.t. instruction](#2651-choosesuch-that-instruction)
             *   [2.6.5.2 Success and failure instructions](#2652-success-and-failure-instructions)
         *   [2.6.6 Probabilistic instructions](#266-probabilistic-instructions)
-            *   [2.6.6.1 Uniform instruction](#2661-uniform-instruction)
+            *   [2.6.6.1 UniformNat builtin function](#2661-uniformNat-builtin-function)
+            *   [2.6.6.2 Uniform instruction](#2662-uniform-instruction)
 *   [3 Options](#3-options)
     *   [3.1 Setting the algorithm to be run](#31-setting-the-algorithm-to-be-run)
     *   [3.2 Setting the initial configuration](#32-setting-the-initial-configuration)
@@ -3176,7 +3178,69 @@ Note than any kind of value is valid for the print function as all data types do
 
 <section id="structural-functions">
 
-#### 2.3.3.5 Structural
+#### 2.3.3.5 Probabilistic
+
+There is only one probabilistic function which is used to randomly generate an integer value using an uniform distribution. The table below explains the behavior of the probabilistic builtin function when the integer value a is used.
+
+<table border="1">
+
+<tbody>
+
+<tr>
+
+<th>Builtin Function</th>
+
+<th>Representation</th>
+
+<th>Description</th>
+
+</tr>
+
+<tr>
+
+<td>UniformNat</td>
+
+<td>uniformNat(a)</td>
+
+<td>Returns a random integer number which is strictly less than a and greater than or equal to 0</td>
+
+</tr>
+
+</tbody>
+
+</table>
+
+Note than only integer values are valid for the operand. Also, the use of this function triggers an probabilistic execution.  
+**Examples:**
+
+<table border="1">
+
+<tbody>
+
+<tr>
+
+<th>Data type</th>
+
+<th>Print</th>
+
+</tr>
+
+<tr>
+
+<td>Integer</td>
+
+<td>uniformNat(4) returns a value in {0, 1, 2, 3} with uniform probability</td>
+
+</tr>
+
+</tbody>
+
+</table>
+
+</section>
+
+
+#### 2.3.3.6 Structural
 
 There is only one structural function which is used to compute a set containing a single element. The table below explains the behavior of the structural builtin function when the value a is used.
 
@@ -6491,11 +6555,90 @@ x |-> -2</td>
 
 ### 2.6.6 Probabilistic instructions
 
+<section id="uniformNat-function">
 
+#### 2.6.6.1 UniformNat builtin function
+
+Beside the classic [builtin functions](#builtin-functions), which are used in deterministic executions, the random builtin function is the main way to trigger a probabilistic execution. It is used to get a number in a specified range with uniform distribution. That being said, this is a returning function so it should be used inside expressions.  
+
+<table border="1">
+
+<tbody>
+
+<tr>
+
+<th>Syntax</th>
+
+</tr>
+
+<tr>
+
+<td>uniformNat(right-limit)</td>
+
+</tr>
+
+</tbody>
+
+</table>
+
+**Right-limit**  
+This limit represents the upper bound of the selection interval. Note that the lower bound is always 1.  
+**Examples:**
+
+<table border="1">
+
+<tbody>
+
+<tr>
+
+<th>Initial configuration</th>
+
+<th>UniformNat Function</th>
+
+<th>Final configuration (nondeterministic)</th>
+
+</tr>
+
+<tr>
+
+<td></td>
+
+<td>x = uniformNat(5);</td>
+
+<td>x |-> 1 with 20% probability</td>
+
+</tr>
+
+<tr>
+
+<td></td>
+
+<td>x = uniformNat(5);</td>
+
+<td>x |-> 4 with 20% probability</td>
+
+</tr>
+
+<tr>
+
+<td>a |-> 1</td>
+
+<td>c = uniformNat(a);</td>
+
+<td>a |-> 1  
+c |-> 1 with 100% probability</td>
+
+</tr>
+
+</tbody>
+
+</table>
+
+</section>
 
 <section id="uniform-instruction">
 
-#### 2.6.6.1 Uniform instruction
+#### 2.6.6.2 Uniform instruction
 
 The uniform instruction is the probabilistic version of the nondeterministic choose statement. The uniform instruction itself has the same syntax as the choose statement, but it used the uniform keyword in the beginning. The major difference is that this uniform statement returns a number from the given source with uniform probabilistic distribution.  
 
