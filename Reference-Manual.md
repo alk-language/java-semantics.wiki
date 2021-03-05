@@ -6527,7 +6527,7 @@ The uniform instruction is the probabilistic version of the nondeterministic cho
 
 We can consider the first syntax version as a sugar syntax for the case when one doesn't want to put constraints on the selected element: uniform id in iterable s.t. true; is equivalent to uniform id in iterable;  
 **Id:**  
-The id is the component which defines the variable which will be used to store the value selected by the uniform statement from the iterable value.  
+The id is the component which defines the variable which will be used to store a value uniformly selected from the iterable value.  
 **Iterable:**  
 The iterable is a compound data type value which can be normally iterated and is valid for such operation: array, list and set. The data type used for this is totally irrelevant. However, an empty iterable will always cause a failure in the execution. For the uniform to succeed, one should provide a non-empty iterable which eventually has at least one element satisfying the such that clause.  
 **Expression:**  
