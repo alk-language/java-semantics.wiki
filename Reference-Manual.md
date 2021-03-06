@@ -6328,13 +6328,13 @@ The choose statement is the main tool to trigger a nondeterministic execution. A
 
 <tr>
 
-<td>choose id from iterable;</td>
+<td>choose exp-name from iterable;</td>
 
 </tr>
 
 <tr>
 
-<td>choose id from iterable s.t. expression;</td>
+<td>choose exp-name from iterable s.t. exp-cond;</td>
 
 </tr>
 
@@ -6343,12 +6343,12 @@ The choose statement is the main tool to trigger a nondeterministic execution. A
 </table>
 
 We can consider the first syntax version as a sugar syntax for the case when one doesn't want to put constraints on the selected element: choose id in iterable s.t. true; is equivalent to choose id in iterable;  
-**Id:**  
-The id is the component which defines the variable which will be used to store the chosen value selected by the choose statement from the iterable value.  
+**Exp-name:**  
+The exp-name is an expression that denotes the component which defines the variable which will be used to store the chosen value selected by the choose statement from the iterable value (e.g., x, a[i], p.x, p.x[i], ...).  
 **Iterable:**  
 The iterable is a compound data type value which can be normally iterated and is valid for such operation: array, list and set. The data type used for this is totally irrelevant. However, an empty iterable will always cause a failure in the execution. For the choose to succeed, one should provide a non-empty iterable which eventually has at least one element satisfying the such that clause.  
-**Expression:**  
-The expression is not mandatory as it can be seen in the first syntax version. If such expression is defined, the choose statement will only assign the given variable a value which also makes the expression evaluate to true. If the expression invalidates all the elements from the list, the execution will fail.  
+**Exp-cond:**  
+The expression exp-cond is not mandatory as it can be seen in the first syntax version. If such expression is defined, the choose statement will only assign the given variable a value which also makes the expression exp-cond evaluate to true. If the expression invalidates all the elements from the list, the execution will fail.  
 **Examples:**
 
 <table border="1">
@@ -6654,13 +6654,13 @@ The uniform instruction is the probabilistic version of the nondeterministic cho
 
 <tr>
 
-<td>uniform id from iterable;</td>
+<td>uniform exp-name from iterable;</td>
 
 </tr>
 
 <tr>
 
-<td>uniform id from iterable s.t. expression;</td>
+<td>uniform exp-name from iterable s.t. exp-cond;</td>
 
 </tr>
 
@@ -6668,13 +6668,13 @@ The uniform instruction is the probabilistic version of the nondeterministic cho
 
 </table>
 
-We can consider the first syntax version as a sugar syntax for the case when one doesn't want to put constraints on the selected element: uniform id in iterable s.t. true; is equivalent to uniform id in iterable;  
+We can consider the first syntax version as a sugar syntax for the case when one doesn't want to put constraints on the selected element: uniform exp-name from iterable s.t. true; is equivalent to uniform id in iterable;  
 **Id:**  
-The id is the component which defines the variable which will be used to store a value uniformly selected from the iterable value.  
+The exp-name expression should denote the component which defines the variable which will be used to store a value uniformly selected from the iterable value (e.g., x, a[i], p.x, p.x[i], ...).  
 **Iterable:**  
-The iterable is a compound data type value which can be normally iterated and is valid for such operation: array, list and set. The data type used for this is totally irrelevant. However, an empty iterable will always cause a failure in the execution. For the uniform to succeed, one should provide a non-empty iterable which eventually has at least one element satisfying the such that clause.  
+The iterable should evaluate to a compound data type value, which can be normally iterated and is valid for such operation: array, list and set. The data type used for this is totally irrelevant. However, an empty iterable will always cause a failure in the execution. For the uniform to succeed, one should provide a non-empty iterable which eventually has at least one element satisfying the such that clause.  
 **Expression:**  
-The expression is not mandatory as it can be seen in the first syntax version. If such expression is defined, the uniform statement will only assign the given variable a value which also makes the expression evaluate to true. If the expression invalidates all elements from the list, the execution will fail.  
+The expression exp-cond is not mandatory as it can be seen in the first syntax version. If such expression is defined, the uniform statement will only assign the given variable a value that also makes the expression evaluate to true. If the expression invalidates all elements from the list, the execution will fail.  
 **Examples:**
 
 <table border="1">
