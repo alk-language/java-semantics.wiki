@@ -6658,23 +6658,14 @@ The uniform instruction is the probabilistic version of the nondeterministic cho
 
 </tr>
 
-<tr>
-
-<td>uniform exp-name from iterable s.t. exp-cond;</td>
-
-</tr>
-
 </tbody>
 
 </table>
 
-We can consider the first syntax version as a sugar syntax for the case when one doesn't want to put constraints on the selected element: uniform exp-name from iterable s.t. true; is equivalent to uniform id in iterable;  
 **Id:**  
 The exp-name expression should denote the component which defines the variable which will be used to store a value uniformly selected from the iterable value (e.g., x, a[i], p.x, p.x[i], ...).  
 **Iterable:**  
 The iterable should evaluate to a compound data type value, which can be normally iterated and is valid for such operation: array, list and set. The data type used for this is totally irrelevant. However, an empty iterable will always cause a failure in the execution. For the uniform to succeed, one should provide a non-empty iterable which eventually has at least one element satisfying the such that clause.  
-**Expression:**  
-The expression exp-cond is not mandatory as it can be seen in the first syntax version. If such expression is defined, the uniform statement will only assign the given variable a value that also makes the expression evaluate to true. If the expression invalidates all elements from the list, the execution will fail.  
 **Examples:**
 
 <table border="1">
@@ -6685,7 +6676,7 @@ The expression exp-cond is not mandatory as it can be seen in the first syntax v
 
 <th>Initial configuration</th>
 
-<th>Uniform/such that instruction</th>
+<th>Uniform instruction</th>
 
 <th>Final configuration (probabilistic)</th>
 
@@ -6709,26 +6700,6 @@ The expression exp-cond is not mandatory as it can be seen in the first syntax v
 
 <td>A |-> [1, 2, 3, 4, 5]  
 x |-> 1 with 20% probability</td>
-
-</tr>
-
-<tr>
-
-<td></td>
-
-<td>uniform x from <1..10> s.t. x % 2 == 0;</td>
-
-<td>x |-> 6 with 20% probability</td>
-
-</tr>
-
-<tr>
-
-<td></td>
-
-<td>uniform x from <1..10> s.t. x % 2 == 1;</td>
-
-<td>x |-> 5 with 20% probability</td>
 
 </tr>
 
