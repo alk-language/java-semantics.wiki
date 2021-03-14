@@ -591,7 +591,7 @@ To represent a set, one should choose out of the four possible ways to define an
 *   [Filter specification](#filter-representation): {x from [1..5] | x % 2 == 1}
 *   [Map specification](#map-representation): {2 * x | x from [1..5]}
 *   Empty set: emptySet
-*   Empty set with _open/close_ syntax: {}
+*   Empty set with open/close syntax: {}
 
 </section>
 
@@ -605,6 +605,8 @@ To represent a structure, one should enclose in curly braces a sequence of space
 
 **Examples:**
 
+*   Empty structure: emptyStructure
+*   Empty structure with open/close syntax: {->}
 *   Simple structure with two components: {x -> 2 y -> 5}
 *   Complex structure: {a -> 0.5 b -> [1, 2, 3, 4, 5] c -> < "a", "b" > d -> {0.5, 0.6} e -> {x -> 2 y -> 3} x -> 1 y -> "abc" z -> true}
 
