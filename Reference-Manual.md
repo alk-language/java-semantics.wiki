@@ -333,6 +333,12 @@ Below there is a table of all the keywords which can be interpreted. Alongside, 
 
 </tr>
 
+<td>uses</td>
+
+<td>Used to represent global references inside functions</td>
+
+</tr>
+
 <tr>
 
 <td>until</td>
@@ -4468,6 +4474,12 @@ Functions can be declared anywhere inside the algorithm and their score is globa
 
 <tr>
 
+<td>function-name(param-list) uses global-list</td>
+
+</tr>
+
+<tr>
+
 <td>function-name(param-list)</td>
 
 </tr>
@@ -4481,6 +4493,12 @@ Functions can be declared anywhere inside the algorithm and their score is globa
 <tr>
 
 <td>function-name() modifies global-list</td>
+
+</tr>
+
+<tr>
+
+<td>function-name() uses global-list</td>
 
 </tr>
 
