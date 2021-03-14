@@ -223,6 +223,14 @@ Below there is a table of all the keywords which can be interpreted. Alongside, 
 
 <tr>
 
+<td>emptyStructure</td>
+
+<td>Used to defined empty structure</td>
+
+</tr>
+
+<tr>
+
 <td>for</td>
 
 <td>Part of the for statement</td>
@@ -4437,6 +4445,20 @@ There are several ways to instantiate an empty iterable data type value. Note th
 <td>a = emptySet;</td>
 
 <td>a |-> {}</td>
+
+</tr>
+
+<tr>
+
+<td>a = emptyStructure;</td>
+
+<td>a |-> {->}</td>
+
+</tr>
+
+<td>a = {->};</td>
+
+<td>a |-> {->}</td>
 
 </tr>
 
