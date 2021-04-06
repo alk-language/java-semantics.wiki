@@ -6413,7 +6413,7 @@ The expression exp-cond is not mandatory as it can be seen in the first syntax v
 
 <td></td>
 
-<td>choose x in {1, 2, 3} U {2, 3, 4};</td>
+<td>choose x from {1, 2, 3} U {2, 3, 4};</td>
 
 <td>x |-> 3</td>
 
@@ -6425,7 +6425,7 @@ The expression exp-cond is not mandatory as it can be seen in the first syntax v
 
 <td></td>
 
-<td>choose x in {};</td>
+<td>choose x from {};</td>
 
 <td></td>
 
@@ -6437,7 +6437,7 @@ The expression exp-cond is not mandatory as it can be seen in the first syntax v
 
 <td>A |-> [1, 2, 3, 4, 5]</td>
 
-<td>choose x in A;</td>
+<td>choose x from A;</td>
 
 <td>A |-> [1, 2, 3, 4, 5]  
 x |-> 1</td>
@@ -6450,7 +6450,7 @@ x |-> 1</td>
 
 <td></td>
 
-<td>choose x in <1..10> s.t. x % 2 == 0;</td>
+<td>choose x from <1..10> s.t. x % 2 == 0;</td>
 
 <td>x |-> 6</td>
 
@@ -6462,7 +6462,7 @@ x |-> 1</td>
 
 <td></td>
 
-<td>choose x in {1, 3, 5, 7} s.t. x % 2 == 0;</td>
+<td>choose x from {1, 3, 5, 7} s.t. x % 2 == 0;</td>
 
 <td></td>
 
@@ -6474,7 +6474,7 @@ x |-> 1</td>
 
 <td></td>
 
-<td>choose x in <1..10> s.t. x % 2 == 1;</td>
+<td>choose x from <1..10> s.t. x % 2 == 1;</td>
 
 <td>x |-> 5</td>
 
@@ -6486,7 +6486,7 @@ x |-> 1</td>
 
 <td></td>
 
-<td>choose x in [4, 3, 2, 1] s.t. x > 4;</td>
+<td>choose x from [4, 3, 2, 1] s.t. x > 4;</td>
 
 <td></td>
 
