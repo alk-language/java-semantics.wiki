@@ -155,11 +155,11 @@ popular programming languages:
 
 The execution of the above algorithm produces an output as expected:
 
-    > alki -a scalars.alk
-    234
-    true
-    21.468
-    john
+    > alki -a scalars.alk -m
+    isEven |-> true
+    name |-> "john"
+    index |-> 234
+    radius |-> 21.468
 
 ### Arrays
 
