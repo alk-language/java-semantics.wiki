@@ -42,10 +42,10 @@
         *   [2.4.1 Default initialization values](#241-default-initialization-values)
         *   [2.4.2 Dynamic allocation](#242-dynamic-allocation)
         *   [2.4.3 Iterable data types definition](#243-iterable-data-types-definition)
-            *   [2.4.3.1 Expression based definition](#2431-expression-based-definition)
-            *   [2.4.3.2 Interval based definition](#2432-interval-based-definition)
-            *   [2.4.3.3 Filter specification based definition](#2433-filter-specification-based-definition)
-            *   [2.4.3.4 Map specification based definition](#2434-map-specification-based-definition)
+            *   [2.4.3.1 Expression-based definition](#2431-expression-based-definition)
+            *   [2.4.3.2 Interval-based definition](#2432-interval-based-definition)
+            *   [2.4.3.3 Filter-based specification](#2433-filter-specification-based-definition)
+            *   [2.4.3.4 Mapping-based specification](#2434-map-specification-based-definition)
             *   [2.4.3.5 Empty definition](#2435-empty-definition)
     *   [2.5 Functions](#25-functions)
         *   [2.5.1 Function declaration](#251-function-declaration)
@@ -557,10 +557,10 @@ To represent an array, one should choose out of the four possible ways to define
 
 **Examples:**
 
-*   [Expression based representation](#expression-representation): [1, "abc", true, 0.5, [1..5], < "a", "b" >, {0.5, 0.6}, {x -> 2 y -> 3}]
-*   [Interval based representation](#interval-representation): [1..5]
-*   [Filter specification](#filter-representation): [x from [1..5] | x % 2 == 1]
-*   [Map specification](#map-representation): [2 * x | x from [1..5]]
+*   [Expression-based representation](#expression-representation): [1, "abc", true, 0.5, [1..5], < "a", "b" >, {0.5, 0.6}, {x -> 2 y -> 3}]
+*   [Interval-based representation](#interval-representation): [1..5]
+*   [Filter-based specification](#filter-representation): [x from [1..5] | x % 2 == 1]
+*   [Mapping-based specification](#map-representation): [2 * x | x from [1..5]]
 *   Empty array: []
 
 </section>
@@ -575,10 +575,10 @@ To represent a list, one should choose out of the four possible ways to define a
 
 **Examples:**
 
-*   [Expression based representation](#expression-representation): < 1, "abc", true, 0.5, [1..5], < "a", "b" >, {0.5, 0.6}, {x -> 2 y -> 3} >
-*   [Interval based representation](#interval-representation): < 1..5 >
-*   [Filter specification](#filter-representation): < x from [1..5] | x % 2 == 1 >
-*   [Map specification](#map-representation): < 2 * x | x from [1..5] >
+*   [Expression-based representation](#expression-representation): < 1, "abc", true, 0.5, [1..5], < "a", "b" >, {0.5, 0.6}, {x -> 2 y -> 3} >
+*   [Interval-based representation](#interval-representation): < 1..5 >
+*   [Filter-based specification](#filter-representation): < x from [1..5] | x % 2 == 1 >
+*   [Mapping-based specification](#map-representation): < 2 * x | x from [1..5] >
 *   Empty list: emptyList
 *   Empty list with _open/close_ syntax: < >
 
@@ -594,10 +594,10 @@ To represent a set, one should choose out of the four possible ways to define an
 
 **Examples:**
 
-*   [Expression based representation](#expression-representation): {1, "abc", true, 0.5, [1..5], < "a", "b" >, {0.5, 0.6}, {x -> 2 y -> 3}}
-*   [Interval based representation](#interval-representation): {1..5}
-*   [Filter specification](#filter-representation): {x from [1..5] | x % 2 == 1}
-*   [Map specification](#map-representation): {2 * x | x from [1..5]}
+*   [Expression-based representation](#expression-representation): {1, "abc", true, 0.5, [1..5], < "a", "b" >, {0.5, 0.6}, {x -> 2 y -> 3}}
+*   [Interval-based representation](#interval-representation): {1..5}
+*   [Filter-based specification](#filter-representation): {x from [1..5] | x % 2 == 1}
+*   [Mapping-based specification](#map-representation): {2 * x | x from [1..5]}
 *   Empty set: emptySet
 *   Empty set with open/close syntax: {}
 
@@ -4342,7 +4342,7 @@ This type of representation is well suited in scenarios in which one wants to ap
 
 <section id="map-representation">
 
-#### 2.4.3.4 Map specification based definition
+#### 2.4.3.4 Mapping-based specification 
 
 This type of representation is well suited in scenarios in which one wants to apply a certain mapping function over all elements in a source value. The mapping process has an expression whose resulting values will be contained inside the final value.  
 **Examples:**
