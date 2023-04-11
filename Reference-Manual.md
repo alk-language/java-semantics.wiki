@@ -6668,7 +6668,7 @@ This limit represents the upper bound of the selection interval. Note that the l
 <td>c = uniformNat(a);</td>
 
 <td>a |-> 1  
-c |-> 1 with 100% probability</td>
+c |-> 0 with 100% probability</td>
 
 </tr>
 
