@@ -6624,7 +6624,7 @@ Beside the classic [builtin functions](#builtin-functions), which are used in de
 </table>
 
 **Right-limit**  
-This limit represents the upper bound of the selection interval. Note that the lower bound is always 1.  
+This limit represents the upper bound of the selection interval. Note that the lower bound is always 0.  
 **Examples:**
 
 <table border="1">
